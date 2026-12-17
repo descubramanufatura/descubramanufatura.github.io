@@ -242,5 +242,22 @@ const G=[
 document.getElementById('grupos').innerHTML=G.map(([t,l])=>`<div class="src-grp"><h2>${esc(t)}</h2><div class="links">${l.map(([n,d,u])=>`<a href="${encodeURI(u)}"><b>${esc(n)}</b><span>${esc(d)}</span><small>${esc(u.replace(/^https?:\/\//,'').slice(0,70))}${u.length>78?'…':''}</small></a>`).join('')}</div></div>`).join('');
 }
 </script>
+<!-- ga:start -->
+<style>#ck{position:fixed;left:16px;bottom:16px;z-index:60;max-width:340px;background:#0C0C0C;color:#e8e2da;font:14px/1.45 Inter,system-ui,sans-serif;padding:14px 16px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.25)}#ck p{margin:0 0 10px}#ck div{display:flex;gap:8px}#ck button{font:600 13.5px Inter,system-ui,sans-serif;border-radius:999px;padding:7px 16px;cursor:pointer;border:1px solid rgba(255,255,255,.25)}#ck .a{background:#BC1626;border-color:#BC1626;color:#fff}#ck .r{background:transparent;color:#fff}#ck button:focus-visible{outline:2px solid #E83444;outline-offset:2px}@media(max-width:520px){#ck{left:10px;right:10px;bottom:10px;max-width:none}}</style>
+<script>
+(function(){if(location.hostname!=='descubramanufatura.github.io')return;
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;
+var k='dm-consent',c=null;try{c=localStorage.getItem(k)}catch(e){}
+gtag('consent','default',{analytics_storage:c==='yes'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-Z4VKFEJXKD');
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-Z4VKFEJXKD';document.head.appendChild(s);
+if(c)return;
+var b=document.createElement('div');b.id='ck';b.setAttribute('role','region');b.setAttribute('aria-label','Aviso de cookies');
+b.innerHTML='<p>Usamos cookies do Google Analytics só para contar as visitas e melhorar o site.</p><div><button class="a" type="button">Aceitar</button><button class="r" type="button">Recusar</button></div>';
+function done(v){try{localStorage.setItem(k,v)}catch(e){}if(v==='yes')gtag('consent','update',{analytics_storage:'granted'});b.remove()}
+b.querySelector('.a').onclick=function(){done('yes')};b.querySelector('.r').onclick=function(){done('no')};
+document.body.appendChild(b)})();
+</script>
+<!-- ga:end -->
 </body>
 </html>
