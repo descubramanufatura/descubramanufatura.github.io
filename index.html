@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engenharia de Manufatura na Unicamp | Descubra Manufatura</title>
+<meta name="claude:search" content="Site de apresentação do curso de Engenharia de Manufatura da Unicamp, em Limeira, escrito para quem vai prestar vestibular. Reúne o que é o curso, grade, laboratórios, salário, empresas, vida no campus, intercâmbio, como entrar e perguntas frequentes. Visual claro em off-white, vermelho e preto, com fotos do campus.">
+<meta name="description" content="Tudo sobre Engenharia de Manufatura na Unicamp (FCA, Limeira): o que faz o engenheiro, grade, laboratórios, salário, onde trabalham os egressos, como entrar e diferença para Produção e Mecânica.">
+<meta property="og:title" content="Engenharia de Manufatura na Unicamp">
+<meta property="og:description" content="O que é, grade, laboratórios, carreira, salário e como entrar. Em linguagem de vestibulando.">
+<meta property="og:image" content="img/fotos/fca-aerea.webp">
+<link rel="icon" href="img/icon-light-hi.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#BC1626;--red2:#E83444;--ink:#0C0C0C;--bg:#FAF7F2;--mut:#5b5652;--line:#e3ddd4;--card:#fff;--pink:#fdecee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.big{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.08;margin:0}
+h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.2vw,46px);letter-spacing:-.015em;margin-bottom:14px}
+h3{font-size:20px;line-height:1.2;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:var(--red)}
+img{display:block;max-width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+.tag{display:inline-block;background:var(--red);color:#fff;font:700 13px "Space Grotesk",sans-serif;letter-spacing:.04em;padding:5px 11px;border-radius:6px;text-transform:uppercase;margin-bottom:16px}
+.lead{font-size:18.5px;color:var(--mut);max-width:62ch}
+.src{font-size:13px;color:var(--mut);margin-top:18px}
+.red{color:var(--red)}
+section{padding:84px 0;border-top:1px solid var(--line)}
+section.dark{background:var(--ink);color:#fff;border:0}
+section.dark .lead,section.dark .src{color:#bdb6ae}
+section.dark .red{color:var(--red2)}
+section.redbg{background:var(--red);color:#fff;border:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.g2{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+.card{background:var(--card);border:2px solid var(--ink);border-left:8px solid var(--red);border-radius:12px;padding:18px 20px}
+.card p{margin:0;color:var(--mut);font-size:15.5px}
+.dark .card{background:#1b1919;border-color:#333;border-left-color:var(--red2)}
+.dark .card p{color:#c9c2ba}
+.card.hl{background:var(--pink)}
+.photo{position:relative;border-radius:16px;overflow:hidden;background:#ddd}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .cr{position:absolute;right:8px;bottom:6px;font-size:11.5px;color:#fff;text-shadow:0 1px 3px #000}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 15px/1 "Space Grotesk",sans-serif;flex:none}
+.brand img{height:40px}
+.brand b{display:block;color:var(--red)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:500;font-size:14.5px;padding:10px 10px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:#efe9e0}
+.ig{flex:none;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px}
+@media(max-width:860px){header .w{flex-wrap:wrap;height:auto;padding-top:10px;gap:4px 12px}nav{order:3;width:100%;margin:0 -10px;padding-bottom:4px}.ig{margin-left:auto}}
+
+/* hero */
+.hero{padding:56px 0 0;border:0}
+.hero .g2{align-items:center}
+.hero h1 span{color:var(--red)}
+.hero .lead{font-size:19.5px;margin:20px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:600}
+.btn.o{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,.ig:focus-visible,nav a:focus-visible,summary:focus-visible{outline:3px solid var(--red2);outline-offset:2px}
+.hero .photo{aspect-ratio:4/3.1;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));margin-top:56px;background:var(--ink);color:#fff;border-radius:16px;overflow:hidden}
+.facts div{padding:22px 22px;border-right:1px solid #2a2828}
+.facts .big{font-size:34px;color:#fff}
+.facts span{font-size:14px;color:#bdb6ae}
+
+/* flow */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:26px 0}
+.flow b{background:var(--card);border:2px solid var(--ink);border-radius:999px;padding:10px 18px;font-family:"Space Grotesk";font-size:18px}
+.flow b.on{background:var(--red);border-color:var(--red);color:#fff}
+.flow i{font-style:normal;font-size:22px;color:var(--red)}
+.steps{counter-reset:s;display:grid;gap:12px}
+.steps .card{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:start}
+.steps .card::before{counter-increment:s;content:counter(s);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px "Space Grotesk"}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips span{font-size:13px;font-weight:600;background:#f1ece4;border-radius:999px;padding:4px 10px;color:var(--ink)}
+
+/* bars */
+.bar{margin:14px 0}
+.bar .lbl{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.bar .t{height:18px;background:#e9e3da;border-radius:99px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--red);border-radius:99px}
+.dark .bar .t{background:#2a2828}
+.dark .bar .t i{background:var(--red2)}
+
+/* grade */
+.sem{display:grid;grid-template-columns:62px minmax(0,1fr) 64px;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.sem .n{font:700 26px "Space Grotesk";width:54px;height:54px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.sem{align-items:start}.sem .ds{display:flex;flex-wrap:wrap;gap:6px}.ds span{font-size:13.5px;line-height:1.3;padding:5px 9px;border-radius:7px}.ds .c{background:#ece6dc}.ds .m{background:var(--card);border:1.5px solid var(--red);color:var(--red);font-weight:600}.ds .e{color:var(--mut);font-style:italic;padding-left:2px}
+.gh{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:34px}.gh h3{font-size:24px;margin:0}
+.seg{display:inline-flex;background:#ece6dc;border-radius:12px;padding:4px}.seg button{font:600 15px Inter,sans-serif;border:0;background:none;color:var(--ink);min-height:44px;padding:0 16px;border-radius:9px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:#fff}.seg button:focus-visible{outline:3px solid var(--red2);outline-offset:2px}
+.ds .pr{background:var(--card);border:1.5px solid var(--ink);font-weight:600}
+#sems.m .ds .m{background:#ece6dc;border:0;color:var(--ink);font-weight:400}#sems.mp .cr{visibility:hidden}
+.key[hidden]{display:none}
+.key{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;margin:6px 0 4px}.key span{padding:4px 9px;border-radius:7px}
+.sem .cr{font-size:13px;color:var(--mut);text-align:right}
+.p1{background:#0C0C0C}.p2{background:#5b5652}.p3{background:var(--red)}.p4{background:var(--red2)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 8px;font-size:14px;font-weight:600}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.only{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:24px}
+.only ul{margin:8px 0 0;padding-left:18px}
+.only li{margin:3px 0}
+
+/* labs */
+.labs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.lab{background:#1b1919;border:1px solid #333;border-radius:14px;padding:22px}
+.lab .code{font:700 28px "Space Grotesk";color:var(--red2)}
+.lab h3{font-size:17px;color:#fff}
+.lab p{color:#c9c2ba;font-size:15px}
+.lab ul{margin:0;padding-left:18px;color:#c9c2ba;font-size:14.5px}
+.labphotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:30px 0}
+.labphotos .photo{aspect-ratio:3/2}
+@media(max-width:600px){.labphotos{grid-template-columns:1fr 1fr}.labphotos .photo:last-child{display:none}}
+
+/* money */
+.money{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin:24px 0}
+.money .card .big{font-size:40px;color:var(--red)}
+.money .card .k{font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:4px 0 6px}
+.logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.logos img{width:84px;height:56px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px}
+.egs{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.eg{flex:0 0 calc((100% - 36px)/4);margin:0;background:#fff;border-radius:12px;padding:14px 10px 10px;display:flex;flex-direction:column;align-items:center;gap:8px}
+@media(min-width:1000px){.eg{flex-basis:calc((100% - 84px)/8)}}
+.eg img{width:100%;height:46px;object-fit:contain}
+.eg figcaption{font-size:12px;color:#6b6560;text-align:center;line-height:1.2}
+.sector h3{font-size:15px;color:var(--red);text-transform:uppercase;letter-spacing:.04em}
+
+/* orgs */
+.orgs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.org{display:grid;grid-template-columns:64px 1fr;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.org img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 1px var(--line),0 2px 6px rgba(0,0,0,.08)}
+.org h3{font-size:17px;margin:0}
+.org small{display:block;color:var(--red);font-weight:600;font-size:12.5px;margin-bottom:4px}
+.org p{margin:0;font-size:14.5px;color:var(--mut)}
+
+/* table */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:2px solid var(--ink);border-radius:12px;overflow:hidden;font-size:15.5px}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-family:"Space Grotesk"}
+tbody th{font-weight:600;color:var(--mut);width:24%}
+td small{display:block;color:var(--mut);font-size:13px}
+
+/* entrar */
+.vagas{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:24px 0}
+.vagas>div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:20px}
+.vagas .big{font-size:52px}
+.redbg .card{color:var(--ink)}
+.cal{position:relative;display:grid;grid-template-columns:repeat(6,1fr);margin-top:26px}.cal:before{content:"";position:absolute;left:8.33%;right:8.33%;top:11px;height:3px;background:rgba(255,255,255,.4);border-radius:2px}.cal div{position:relative;text-align:center;padding:0 8px}.cal i{display:block;width:24px;height:24px;margin:0 auto 14px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.22)}.cal b{display:block;font-family:"Space Grotesk";font-size:18px;color:#fff;line-height:1.2}.cal span{display:block;font-size:14.5px;color:#ffe3e6;margin-top:4px}.cal em{display:inline-block;margin-top:8px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.18);color:#fff;padding:3px 9px;border-radius:99px}@media(max-width:760px){.cal{grid-template-columns:1fr}.cal:before{left:11px;right:auto;top:12px;bottom:30px;width:3px;height:auto}.cal div{text-align:left;padding:0 0 22px 44px}.cal i{position:absolute;left:0;top:0;margin:0}}
+
+/* faq */
+details{background:var(--card);border:2px solid var(--ink);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:16px 50px 16px 20px;font:700 18px/1.3 "Space Grotesk";position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:12px;font-size:26px;color:var(--red)}
+details[open] summary::after{content:"–"}
+details>div{padding:0 20px 16px;color:var(--mut)}
+
+.yt{position:relative;display:block;width:100%;aspect-ratio:16/9;margin-top:12px;padding:0;border:0;border-radius:16px;overflow:hidden;background:#000;cursor:pointer}
+.yt img{width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .3s}.yt:hover img{opacity:.6}
+.yt .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--red);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.yt .play::after{content:"";position:absolute;left:33px;top:25px;border-style:solid;border-width:17px 0 17px 28px;border-color:transparent transparent transparent #fff}
+.yt .yt-t{position:absolute;left:20px;bottom:16px;color:#fff;font:700 20px "Space Grotesk",sans-serif;text-shadow:0 2px 8px rgba(0,0,0,.6);text-align:left}
+.yt:focus-visible{outline:3px solid var(--red2);outline-offset:3px}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ilu{display:block;width:72px;height:60px;margin-bottom:10px}.ilu svg{width:100%;height:100%;display:block}.card.ic{display:flex;align-items:center;gap:18px}.card.ic .ilu{flex:none;width:64px;height:54px;margin:0}.banner{aspect-ratio:3/1;margin:26px 0 30px}
+.vg{display:flex;align-items:center;gap:14px;padding:12px 16px}.vg .vl{flex:none;width:84px;height:44px;background:#fff;border:1px solid rgba(12,12,12,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;padding:5px}.vg .vl img{max-width:100%;max-height:100%;object-fit:contain}.vg .vl b{font-family:"Space Grotesk",sans-serif;color:#9a948e;font-size:18px}.card.cmp .ilu{width:96px;height:72px}.insts{display:flex;gap:10px;align-items:center;margin:4px 0 14px}.insts img{height:56px;width:auto;background:#fff;border:1px solid rgba(12,12,12,.08);border-radius:10px;padding:8px 12px}footer{background:var(--ink);color:#c9c2ba;padding:56px 0 40px;font-size:14.5px}
+footer .g2{gap:30px}
+footer img{height:84px;background:var(--bg);border-radius:14px;padding:8px}
+footer .slogan{font:700 26px "Space Grotesk";color:#fff;margin:14px 0 6px}
+footer a{color:#fff}
+footer .note{border-top:1px solid #333;margin-top:30px;padding-top:18px;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="w">
+    <a class="brand" href="#inicio"><img src="img/icon-light-hi.png" alt=""><span>DESCUBRA<b>MANUFATURA</b></span></a>
+    <nav aria-label="Seções">
+      <a href="#o-que-e">O curso</a>
+      <a href="#grade">Grade</a>
+      <a href="#laboratorios">Laboratórios</a>
+      <a href="#carreira">Carreira</a>
+      <a href="#egressos-sec">Egressos</a>
+      <a href="#campus">Campus</a>
+      <a href="#oportunidades">IC e intercâmbio</a>
+      <a href="#como-entrar">Como entrar</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="fontes.html">Fontes</a>
+    </nav>
+    <a class="ig" href="https://www.instagram.com/descubramanufatura/">@descubramanufatura</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="w">
+    <div class="g2">
+      <div>
+        <span class="tag">Unicamp · FCA Limeira</span>
+        <h1>Engenharia de Manufatura: <span>do projeto ao produto real</span></h1>
+        <p class="lead">Na Unicamp, a Engenharia de Manufatura ensina a transformar matéria-prima em produto: escolher o material, definir como fabricar, planejar as máquinas e garantir qualidade com custo viável. Curso presencial, em período integral, no campus de Limeira (SP).</p>
+        <div class="btns"><a class="btn" href="#como-entrar">Como entrar</a><a class="btn o" href="#o-que-e">Conhecer o curso</a></div>
+      </div>
+      <div class="photo"><img src="img/fotos/fca-aerea.webp" alt="Vista aérea da Faculdade de Ciências Aplicadas (FCA) da Unicamp, em Limeira"></div>
+    </div>
+    <div class="facts">
+      <div><div class="big">10</div><span>semestres, no mínimo (máximo de 16)</span></div>
+      <div><div class="big">3.840 h</div><span>de carga horária, 256 créditos</span></div>
+      <div><div class="big">até 60</div><span>vagas por ano, somando as formas de ingresso</span></div>
+      <div><div class="big">270 h</div><span>de estágio obrigatório</span></div>
+      <div><div class="big">R$ 0</div><span>de mensalidade: universidade pública</span></div>
+    </div>
+    <p class="src">Fonte: Projeto Pedagógico do Curso (PPC 2023) e Comvest.</p>
+  </div>
+</section>
+
+<section id="o-que-e">
+  <div class="w">
+    <span class="tag">O que é</span>
+    <div class="g2">
+      <div>
+        <h2>Transformar matéria-prima em produto</h2>
+        <p class="lead">O engenheiro de manufatura liga o projeto à fábrica. Ele garante que o produto saia como foi projetado, com as propriedades certas e com custo viável.</p>
+        <div class="flow"><b>Matéria-prima</b><i>→</i><b class="on">Processo</b><i>→</i><b>Produto</b></div>
+        <h3 style="margin-top:26px">Quatro frentes de estudo</h3>
+        <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px">
+          <div class="card"><span class="ilu"><svg aria-hidden="true" focusable="false" viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg"><g class="b1"><polygon points="20,130 42,108 122,108 100,130" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="20" y="130" width="80" height="30" fill="#C9C9C9" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="100,130 122,108 122,138 100,160" fill="#AFAFAF" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g class="b2"><polygon points="104,130 126,108 206,108 184,130" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="104" y="130" width="80" height="30" fill="#C9C9C9" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="184,130 206,108 206,138 184,160" fill="#AFAFAF" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g class="b3"><polygon points="60,82 82,60 162,60 140,82" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="60" y="82" width="80" height="30" fill="#C9C9C9" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="140,82 162,60 162,90 140,112" fill="#AFAFAF" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></svg></span><h3>Materiais</h3><p>Propriedades de metais, polímeros e cerâmicas.</p></div>
+          <div class="card"><span class="ilu"><svg aria-hidden="true" focusable="false" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="10" width="160" height="26" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="36" y="36" width="12" height="150" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="152" y="36" width="12" height="150" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <g class="ram"><rect x="88" y="36" width="24" height="26" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="62,62 138,62 128,96 72,96" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <path d="M60 186 L60 146 L78 154 L122 154 L140 146 L140 186 Z" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="18" y="186" width="164" height="16" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg></span><h3>Processos</h3><p>Usinagem, fundição, soldagem, conformação.</p></div>
+          <div class="card"><span class="ilu"><svg aria-hidden="true" focusable="false" viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="190" width="100" height="18" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <g class="l1"><line x1="50" y1="180" x2="90" y2="70" stroke="#141414" stroke-width="34" stroke-linecap="round"/><line x1="50" y1="180" x2="90" y2="70" stroke="#E6E6E6" stroke-width="22" stroke-linecap="round"/>
+      <g class="l2"><line x1="90" y1="70" x2="180" y2="96" stroke="#141414" stroke-width="34" stroke-linecap="round"/><line x1="90" y1="70" x2="180" y2="96" stroke="#E6E6E6" stroke-width="22" stroke-linecap="round"/>
+        <g class="grip"><line x1="180" y1="96" x2="180" y2="140" stroke="#141414" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><line x1="180" y1="140" x2="164" y2="164" stroke="#141414" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><line x1="180" y1="140" x2="196" y2="164" stroke="#141414" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></g>
+        <circle cx="180" cy="96" r="14" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
+      <circle cx="90" cy="70" r="16" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><circle cx="50" cy="180" r="16" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg></span><h3>Máquinas</h3><p>Equipamentos, automação e controle.</p></div>
+          <div class="card"><span class="ilu"><svg aria-hidden="true" focusable="false" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg"><path d="M100 14 L176 42 L172 120 Q160 178 100 206 Q40 178 28 120 L24 42 Z" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path class="draw" d="M62 108 L92 138 L146 76" fill="none" stroke="#BC1626" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Qualidade</h3><p>Medição, custo, prazo e melhoria.</p></div>
+        </div>
+      </div>
+      <div>
+        <h3>Na prática, da matéria-prima ao produto pronto</h3>
+        <div class="steps" style="margin-top:12px">
+          <div class="card"><h3>Projetar e simular antes de fabricar</h3><p>Desenha a peça em 3D (CAD), testa por simulação e prepara o programa da máquina (CAM).</p></div>
+          <div class="card"><h3>Escolher o material certo</h3><p>Metal, plástico ou cerâmica? Cada um muda resistência, peso, custo e durabilidade.</p></div>
+          <div class="card"><h3>Definir como fabricar</h3><p>A mesma peça pode ser usinada, conformada ou injetada, e cada caminho muda custo e qualidade.</p></div>
+          <div class="card"><h3>Planejar as máquinas</h3><p>Escolhe equipamentos e automatiza etapas para produzir com precisão e em escala.</p></div>
+          <div class="card"><h3>Garantir qualidade com custo viável</h3><p>Entregar a peça com as propriedades do projeto, no prazo e por um preço que faça sentido.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="comparar">
+  <div class="w">
+    <span class="tag">Comparativo</span>
+    <h2>Mecânica, Manufatura ou Produção?</h2>
+    <p class="lead">Três engenharias que se cruzam na indústria, com a mesma base de Cálculo, Física e Materiais. O que muda é o foco.</p>
+    <div class="photo banner"><img src="img/fotos/faiscas.webp" alt="Faíscas saindo de uma peça metálica sendo cortada" loading="lazy"><span class="cr">Foto: Clayton Cardinalli / Unsplash</span></div>
+        <div class="g2" style="margin-top:30px">
+      <div>
+        <h3>Disciplinas obrigatórias em comum com Manufatura</h3>
+        <div class="bar"><div class="lbl"><span>Engenharia de Produção (Unicamp)</span><span>78%</span></div><div class="t"><i style="width:78%"></i></div></div>
+        <div class="bar"><div class="lbl"><span>Engenharia Mecânica (Unicamp)</span><span>cerca de 70%</span></div><div class="t"><i style="width:70%"></i></div></div>
+        <div class="card" style="margin-top:22px;border-left-color:#fff"><h3>Manufatura e Produção dividem a sala</h3><p>Manufatura e Produção têm 42 disciplinas obrigatórias iguais, oferecidas no mesmo semestre nos dois cursos. Por isso, alunos de Manufatura e de Produção assistem a essas aulas juntos, na mesma sala. Os três primeiros semestres são iguais, e os cursos começam a se diferenciar a partir do 4º.</p></div>
+        <p class="src">Produção: disciplinas iguais nos dois cursos (166 de 214 créditos obrigatórios). Mecânica: estimativa por equivalência. Fontes: PPC 2023 (Manufatura e Produção) e PPC 2024 (Mecânica).</p>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr;gap:10px">
+        <div class="card ic cmp"><span class="ilu"><svg aria-hidden="true" focusable="false" viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg"><g class="spin"><path d="M197.3 139.8L220.0 150.0L219.1 163.1L195.3 170.2L192.1 179.8L206.6 200.0L199.3 210.9L175.2 205.2L167.5 211.9L170.0 236.6L158.3 242.4L140.2 225.3L130.2 227.3L120.0 250.0L106.9 249.1L99.8 225.3L90.2 222.1L70.0 236.6L59.1 229.3L64.8 205.2L58.1 197.5L33.4 200.0L27.6 188.3L44.7 170.2L42.7 160.2L20.0 150.0L20.9 136.9L44.7 129.8L47.9 120.2L33.4 100.0L40.7 89.1L64.8 94.8L72.5 88.1L70.0 63.4L81.7 57.6L99.8 74.7L109.8 72.7L120.0 50.0L133.1 50.9L140.2 74.7L149.8 77.9L170.0 63.4L180.9 70.7L175.2 94.8L181.9 102.5L206.6 100.0L212.4 111.7L195.3 129.8L197.3 139.8Z" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="120" cy="150" r="26" fill="#FAF7F2" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g class="spin2"><path d="M275.5 55.7L290.0 62.0L289.2 70.7L273.8 74.3L271.2 80.0L278.3 94.1L272.1 100.3L258.0 93.2L252.3 95.8L248.7 111.2L240.0 112.0L233.7 97.5L227.7 95.8L215.0 105.3L207.9 100.3L212.4 85.1L208.8 80.0L193.0 79.1L190.8 70.7L204.0 62.0L204.5 55.7L193.0 44.9L196.7 37.0L212.4 38.9L216.9 34.4L215.0 18.7L222.9 15.0L233.7 26.5L240.0 26.0L248.7 12.8L257.1 15.0L258.0 30.8L263.1 34.4L278.3 29.9L283.3 37.0L273.8 49.7L275.5 55.7Z" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="240" cy="62" r="13" fill="#FAF7F2" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g class="spark" stroke="#BC1626" stroke-width="7" stroke-linecap="round"><line x1="8" y1="72" x2="24" y2="60"/><line x1="2" y1="104" x2="20" y2="96"/><line x1="38" y1="36" x2="46" y2="54"/></g></svg></span><div><h3>Mecânica projeta máquinas e sistemas</h3><p>Gosta de projetar máquinas, motores e estruturas e entender por que funcionam? Mecânica.</p></div></div>
+        <div class="card ic cmp"><span class="ilu"><svg aria-hidden="true" focusable="false" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg"><g class="sq" data-i="0"><rect x="10" y="20" width="80" height="80" rx="8" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="60" r="12" fill="#BC1626"/></g><g class="sq" data-i="1"><rect x="160" y="20" width="80" height="80" rx="8" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="200" cy="60" r="12" fill="#BC1626"/></g><g class="sq" data-i="2"><rect x="310" y="20" width="80" height="80" rx="8" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="350" cy="60" r="12" fill="#BC1626"/></g><line x1="94" y1="60" x2="156" y2="60" stroke="#BC1626" stroke-width="5"/><line x1="244" y1="60" x2="306" y2="60" stroke="#BC1626" stroke-width="5"/></svg></span><div><h3>Produção organiza o sistema produtivo</h3><p>Gosta de planejar, reduzir custos e otimizar operações e pessoas? Produção.</p></div></div>
+        <div class="card ic cmp" style="border-left-color:#fff"><span class="ilu"><svg aria-hidden="true" focusable="false" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="10" width="160" height="26" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="36" y="36" width="12" height="150" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="152" y="36" width="12" height="150" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <g class="ram"><rect x="88" y="36" width="24" height="26" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="62,62 138,62 128,96 72,96" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <path d="M60 186 L60 146 L78 154 L122 154 L140 146 L140 186 Z" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="18" y="186" width="164" height="16" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg></span><div><h3>Manufatura define como fabricar</h3><p>Quer ver como as coisas são feitas, do material à peça pronta, da usinagem à automação? Manufatura.</p></div></div>
+      </div>
+    </div>
+    <div style="margin-top:40px">
+        <h3 style="font-size:24px">Onde Manufatura e Produção se separam</h3>
+        <p style="color:#c9c2ba">Manufatura aprofunda os processos de fabricação. Produção aprofunda a gestão da operação.</p>
+        <div class="only">
+          <div class="card"><h3>Só em Manufatura</h3><ul><li>Usinagem</li><li>Fundição e Soldagem</li><li>Conformação Mecânica</li><li>Materiais Poliméricos e Cerâmicos</li><li>Automação Industrial</li><li>Engenharia Auxiliada por Computador</li><li>Projeto de Ferramentas</li></ul></div>
+          <div class="card" style="border-left-color:#fff"><h3>Só em Produção</h3><ul><li>Planejamento e Controle da Produção</li><li>Projeto de Fábrica</li><li>Cadeia de Suprimentos</li><li>Engenharia Econômica</li><li>Simulação de Sistemas</li><li>Controle Estatístico da Qualidade</li></ul></div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section id="grade">
+  <div class="w">
+    <span class="tag">A grade</span>
+    <div class="g2">
+      <div>
+        <h2>10 semestres, do cálculo ao estágio</h2>
+        <p class="lead">Os primeiros semestres dão a base de exatas. Depois vêm os processos de fabricação, a gestão e, no fim, o estágio e o TCC.</p>
+        <div class="legend"><span style="--c:#0C0C0C">Fundamentos</span><span style="--c:#5b5652">Base de engenharia</span><span style="--c:#BC1626">Manufatura e gestão</span><span style="--c:#E83444">Estágio e TCC</span></div>
+      </div>
+      <div>
+        <div class="photo" style="aspect-ratio:3/2"><img src="img/fotos/drawings.webp" alt="Estudante fazendo desenho técnico" loading="lazy"><span class="cr">Foto: ThisisEngineering / Unsplash</span></div>
+      </div>
+    </div>
+    <div class="gh">
+      <h3>Todas as disciplinas obrigatórias, semestre a semestre</h3>
+      <div class="seg" role="group" aria-label="Ver grade">
+        <button type="button" data-v="m" aria-pressed="true">Manufatura</button>
+        <button type="button" data-v="mp" aria-pressed="false">Comparar com Produção</button>
+      </div>
+    </div>
+    <div class="key" id="key" hidden><span class="ds"><span class="c">Nos dois cursos</span></span><span class="ds"><span class="m">Só em Manufatura</span></span><span class="ds"><span class="pr">Só em Produção</span></span></div>
+    <div id="sems"></div>
+    <p class="src" id="semsrc">Créditos por semestre, com os eletivos (256 no total). O TCC (120 horas) é feito a partir do 9º semestre. Fonte: matriz curricular do PPC 2023.</p>
+        <div class="card hl" style="margin-top:26px;max-width:640px"><h3>Você monta parte do caminho</h3><p>São 214 créditos obrigatórios e 42 eletivos. Dá para tirar certificados de estudos de 20 créditos, como Pesquisa Operacional e Manufatura e Materiais Avançados.</p></div>
+  </div>
+</section>
+
+<section class="dark" id="laboratorios">
+  <div class="w">
+    <span class="tag">Laboratórios</span>
+    <h2>Onde a manufatura sai do papel</h2>
+    <p class="lead">Alguns dos laboratórios da FCA ligados ao curso, usados em aulas, projetos e iniciação científica.</p>
+    <div class="labphotos">
+      <div class="photo"><img src="img/fotos/lab-mill.webp" alt="Fresadora CNC usinando uma peça" loading="lazy"></div>
+      <div class="photo"><img src="img/fotos/printer3d.webp" alt="Impressora 3D imprimindo uma peça" loading="lazy"><span class="cr">Foto: Osman Talha Dikyar / Unsplash</span></div>
+      <div class="photo"><img src="img/fotos/laser.webp" alt="Máquina de corte a laser" loading="lazy"><span class="cr">Foto: Zoshua Colah / Unsplash</span></div>
+    </div>
+    <div class="labs" id="labs"></div>
+    <p class="src">Fontes: site da FCA e PPC 2023. Fotos ilustrativas de processos de fabricação.</p>
+  </div>
+</section>
+
+<section id="carreira">
+  <div class="w">
+    <span class="tag">Carreira</span>
+    <h2>O cargo de engenheiro de manufatura</h2>
+    <p class="lead">Quanto ganha e quem contrata.</p>
+    <div class="photo banner"><img src="img/fotos/fabrica.webp" alt="Linha de montagem de carros com robôs industriais" loading="lazy"><span class="cr">Foto: Lenny Kuhne / Unsplash</span></div>
+    <div class="money">
+      <div class="card"><div class="big">R$ 8.500</div><div class="k">Mediana mensal</div><p>Vagas.com</p></div>
+      <div class="card"><div class="big">R$ 11.580</div><div class="k">Média mensal de admissões</div><p>Novo CAGED, últimos 12 meses</p></div>
+      <div class="card"><div class="big">R$ 9.726</div><div class="k">Piso da engenharia</div><p>Lei 4.950-A/66, jornada de 6 h</p></div>
+    </div>
+    <div style="max-width:640px">
+        <h3>Quanto muda com a experiência</h3>
+        <div class="bar"><div class="lbl"><span>Início</span><span>abaixo de R$ 7.100</span></div><div class="t"><i style="width:60%;background:#9a948e"></i></div></div>
+        <div class="bar"><div class="lbl"><span>Mediana</span><span>R$ 8.500</span></div><div class="t"><i style="width:72%"></i></div></div>
+        <div class="bar"><div class="lbl"><span>Experiente</span><span>acima de R$ 10.000</span></div><div class="t"><i style="width:86%;background:var(--ink)"></i></div></div>
+        <p class="src">Fonte: Vagas.com. Valores brutos, só de referência.</p>
+    </div>
+    <h3 style="margin-top:40px;font-size:24px">Quem anunciou vagas para o cargo em 2026</h3>
+    <div class="grid" style="gap:10px;margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))" id="vagas"></div>
+    <p class="src">Fonte: Jooble, Glassdoor, Vagas.com e SEESP. Não indica parceria com o curso.</p>
+  </div>
+</section>
+
+<section class="dark" id="egressos-sec">
+  <div class="w">
+    <span class="tag">Egressos</span>
+    <h2>Onde estão os formados do curso</h2>
+    <p class="lead">A formação vai além do cargo de engenheiro de manufatura. Segundo o PPC, o egresso pode atuar em qualquer campo que produza bens, e muitos formados também seguem para tecnologia, finanças, consultoria e consumo.</p>
+    <div class="photo banner"><img src="img/fotos/equipe.webp" alt="Dois engenheiros discutindo um projeto diante de um quadro" loading="lazy"><span class="cr">Foto: ThisisEngineering / Unsplash</span></div>
+        <div class="chips" style="margin:18px 0 8px"><span>Aeronáutica</span><span>Automobilística</span><span>Eletroeletrônica</span><span>Têxtil</span><span>Cerâmicas</span><span>Polímeros</span><span>Embalagens</span><span>Brinquedos</span></div>
+    <p class="src" style="margin-top:6px">Campos de atuação previstos no PPC 2023.</p>
+    <div class="egs" id="egressos"></div>
+    <p class="src">Fonte: levantamento de egressos do Descubra Manufatura. A presença de uma empresa não indica parceria com o curso.</p>
+  </div>
+</section>
+
+<section id="campus">
+  <div class="w">
+    <span class="tag">O campus</span>
+    <div class="g2">
+      <div>
+        <div class="insts"><img src="img/unicamp.webp" alt="Unicamp"><img src="img/fca.webp" alt="FCA Unicamp Limeira"></div>
+        <h2>FCA: a Unicamp em Limeira</h2>
+        <p class="lead">A Faculdade de Ciências Aplicadas foi inaugurada em 2 de março de 2009, já com a primeira turma. Fica a 55 km de Campinas e a cerca de 150 km de São Paulo.</p>
+        <div class="money" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))">
+          <div class="card"><div class="big">485 mil m²</div><p>de área de campus</p></div>
+          <div class="card"><div class="big">~3 mil</div><p>alunos</p></div>
+          <div class="card"><div class="big">6</div><p>cursos de graduação em 3 áreas</p></div>
+        </div>
+        <p style="color:var(--mut)">Administração e Administração Pública, Engenharia de Manufatura e de Produção, Nutrição e Ciências do Esporte. Em 2027 chegam Inteligência Artificial e Ciência de Dados e Relações Internacionais. Endereço: Rua Pedro Zaccaria, 1300, Limeira (SP).</p>
+      </div>
+      <div class="photo" style="aspect-ratio:4/3"><img src="img/fotos/fca-predios.webp" alt="Prédios da FCA Unicamp vistos de cima, com painéis solares" loading="lazy"></div>
+    </div>
+    <div class="video" style="margin-top:40px">
+      <h3 style="font-size:24px">Conheça a FCA em vídeo</h3>
+      <button type="button" class="yt" data-id="qatQOzWjCBo" aria-label="Assistir ao vídeo institucional da FCA">
+        <img src="img/fotos/fca-patio.webp" alt="" loading="lazy">
+        <span class="play" aria-hidden="true"></span>
+        <span class="yt-t">Vídeo institucional da FCA Unicamp</span>
+      </button>
+      <p class="src">Vídeo da Faculdade de Ciências Aplicadas (Unicamp). <a href="https://www.youtube.com/watch?v=qatQOzWjCBo">Assistir no YouTube</a>.</p>
+    </div>
+    <div class="grid" style="margin-top:36px">
+      <div class="card"><h3>Restaurante universitário</h3><p>Serve café da manhã, almoço e jantar nos campi de Limeira.</p></div>
+      <div class="card"><h3>Circular</h3><p>Liga os dois campi de Limeira: a FCA (campus 2) e a FT e o Cotil (campus 1).</p></div>
+      <div class="card"><h3>Intercamp até Campinas</h3><p>Fretado gratuito para atividades no campus de Barão Geraldo. Alunos de Limeira têm 60 viagens por semestre, até 2 por dia.</p></div>
+    </div>
+    <h3 style="margin-top:50px;font-size:28px">Muito além da sala de aula</h3>
+    <p style="color:var(--mut);max-width:62ch">Organizações estudantis da FCA que você pode conhecer. Algumas delas valem créditos como disciplina de Extensão.</p>
+    <div class="orgs" id="orgs" style="margin-top:18px"></div>
+    <p class="src">Fontes: site da FCA (Organizações Estudantis), Manual do Ingressante da FCA e Prefeitura Universitária de Limeira.</p>
+  </div>
+</section>
+
+<section class="dark" id="oportunidades">
+  <div class="w">
+    <span class="tag">Oportunidades</span>
+    <h2>Pesquisa e intercâmbio já na graduação</h2>
+    <div class="g2" style="margin-top:26px">
+      <div>
+        <div class="photo" style="aspect-ratio:16/10"><img src="img/fotos/microscope.webp" alt="Estudante usando um microscópio" loading="lazy" style="object-position:50% 30%"><span class="cr">Foto: Chidera Faustina Okeke / Unsplash</span></div>
+        <h3 style="margin-top:22px;font-size:24px">Iniciação científica</h3>
+        <p style="color:#c9c2ba">A IC coloca você num projeto de pesquisa de verdade, orientado por um docente. Não é obrigatória, mas enriquece muito a graduação, e os resultados são apresentados no Congresso de IC da Unicamp.</p>
+        <div class="chips"><span>PIBIC · CNPq</span><span>PIBITI · CNPq</span><span>Pesquisa DEAPE/Unicamp</span><span>FAPESP</span><span>IC voluntária</span></div>
+        <div class="steps" style="margin-top:20px">
+          <div class="card"><h3>Escolha uma área</h3><p>Veja o que os docentes e laboratórios pesquisam.</p></div>
+          <div class="card"><h3>Converse com um docente</h3><p>A IC é feita sob a orientação dele.</p></div>
+          <div class="card"><h3>Projeto no edital</h3><p>A Pró-Reitoria de Pesquisa abre editais anuais.</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="photo" style="aspect-ratio:16/10"><img src="img/fotos/plane.webp" alt="Asa de avião sobre as nuvens" loading="lazy"><span class="cr">Foto: Ross Parmly / Unsplash</span></div>
+        <h3 style="margin-top:22px;font-size:24px">Intercâmbio</h3>
+        <p style="color:#c9c2ba">Editais da Unicamp (DERI) e da própria FCA incluem o curso. Há até duplo diploma.</p>
+        <div class="grid" style="grid-template-columns:1fr;gap:10px">
+          <div class="card"><h3>Duplo diploma na França</h3><p>Convênio com a Grenoble INP – UGA, só para Manufatura e Produção. De 3 a 4 semestres, com seleções em 2023, 2025 e 2026.</p></div>
+          <div class="card"><h3>Canadá · UQTR</h3><p>Disciplinas na Université du Québec à Trois-Rivières (edital FCA 01/2024).</p></div>
+          <div class="card"><h3>França · Brafitec e ParisTech</h3><p>Programas em que Manufatura aparece entre os cursos elegíveis.</p></div>
+        </div>
+        <p class="src">Idioma, custos e vagas mudam a cada edital. Contato: intercambio@fca.unicamp.br. Fontes: PPC 2023 (seções 13 e 14), editais PRP, DERI e FCA.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="redbg" id="como-entrar">
+  <div class="w">
+    <span class="tag" style="background:var(--ink)">Ingresso</span>
+    <h2>Como entrar em Engenharia de Manufatura</h2>
+    <p class="lead" style="color:#ffe3e6">A Unicamp tem mais de um caminho para a graduação. As regras abaixo são do Vestibular Unicamp 2027 e mudam a cada edital.</p>
+    <div class="vagas">
+      <div><div class="big">60</div>vagas por ano no total, em período integral</div>
+      <div><div class="big">45</div>no Vestibular Unicamp 2027, com pelo menos 9 reservadas a candidatos pretos e pardos</div>
+      <div><div class="big">6</div>no Enem-Unicamp 2027, de ampla concorrência</div>
+    </div>
+    <h3 style="font-size:24px;margin-top:8px">Concorrência no Vestibular Unicamp</h3>
+    <div class="vagas">
+      <div><div class="big">2,4</div>candidatos por vaga em 2027 (1ª fase, ampla concorrência: 108 inscritos para 45 vagas)</div>
+      <div><div class="big">1,6</div>candidatos por vaga em 2027 nas vagas reservadas a pretos e pardos (14 inscritos para 9 vagas)</div>
+      <div><div class="big">32/72</div>acertos na 1ª fase bastaram para ir à 2ª fase em 2026 (último convocado, sem bônus do PAAIS)</div>
+    </div>
+    <p class="src" style="color:#ffe3e6;margin-top:-8px">Os números mudam a cada ano. Dados da Comvest: <a href="https://www.comvest.unicamp.br/ingresso-2027/vestibular-2027/relacao-candidatos-vaga-1a-fase/" style="color:#fff">relação candidatos/vaga 2027</a> e <a href="https://www.comvest.unicamp.br/ingresso-2026/vestibular-2026/numero-de-acertos-para-2a-fase/" style="color:#fff">acertos para a 2ª fase 2026</a>.</p>
+    <div class="btns" style="margin:4px 0 28px"><a class="btn" style="background:#fff;color:var(--red)" href="https://www.comvest.unicamp.br/cursos/curso-engenharia-de-manufatura/">Ver o curso no site da Comvest</a></div>
+    <div class="g2">
+      <div>
+        <h3 style="font-size:24px">Cinco portas de entrada</h3>
+        <div class="grid" style="grid-template-columns:1fr;gap:10px;margin-top:10px">
+          <div class="card"><h3>Vestibular Unicamp</h3><p>Duas fases. 1ª fase com 72 questões objetivas; 2ª fase com questões dissertativas e redação, em dois dias. Nota final: 1ª fase 15%, redação 20%, 2ª fase 65%.</p></div>
+          <div class="card"><h3>Enem-Unicamp</h3><p>Usa a nota do Enem. Tem vagas de escola pública e cotas.</p></div>
+          <div class="card"><h3>Provão Paulista</h3><p>Para quem fez o ensino médio na rede estadual de São Paulo.</p></div>
+          <div class="card"><h3>Vagas Olímpicas</h3><p>Sem prova: vale o desempenho em olimpíadas do conhecimento.</p></div>
+          <div class="card"><h3>Vestibular Indígena</h3><p>Prova própria para candidatos indígenas.</p></div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:24px">Apoios para ingressar e para estudar</h3>
+        <div class="grid" style="grid-template-columns:1fr;gap:10px;margin-top:10px">
+          <div class="card"><h3>PAAIS</h3><p>Bônus na nota para escola pública: 20 pontos para o fundamental II, 40 para o médio e 60 para os dois.</p></div>
+          <div class="card"><h3>Cotas étnico-raciais</h3><p>No mínimo 15% das vagas de cada curso para candidatos pretos e pardos.</p></div>
+          <div class="card"><h3>Isenção da taxa</h3><p>Em 2027 a taxa foi R$ 230, e 7.915 candidatos tiveram isenção.</p></div>
+          <div class="card"><h3>Permanência</h3><p>Bolsas de auxílio social e transporte, moradia estudantil e isenção no restaurante universitário, por seleção socioeconômica.</p></div>
+        </div>
+      </div>
+    </div>
+    <h3 style="font-size:24px;margin-top:40px">O ano típico do vestibular</h3>
+    <div class="cal" id="cal"></div>
+    <p class="src" style="color:#ffe3e6">Confira sempre o edital do ano em <a href="https://www.comvest.unicamp.br/" style="color:#fff">comvest.unicamp.br</a>. Fontes: Manual do Ingresso 2027 (Comvest), editais DEAPE 2026 e PPC.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="w" style="max-width:860px">
+    <span class="tag">Perguntas frequentes</span>
+    <h2>Tire suas dúvidas</h2>
+    <div id="faqs" style="margin-top:20px"></div>
+    <p class="src">Ficou com alguma dúvida? Mande nos comentários ou no direct do <a href="https://www.instagram.com/descubramanufatura/">@descubramanufatura</a>. As mais comuns viram novos posts. Para ler os documentos oficiais, veja a página de <a href="fontes.html">fontes e mais informações</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <div class="g2">
+      <div>
+        <img src="img/logo-light.png" alt="Descubra Manufatura">
+        <div class="slogan">Projete. Fabrique. Transforme.</div>
+        <p>Siga no Instagram: <a href="https://www.instagram.com/descubramanufatura/">@descubramanufatura</a></p>
+      </div>
+      <div>
+        <p><b style="color:#fff">Fontes principais</b><br>Projeto Pedagógico do Curso de Engenharia de Manufatura (PPC 2023, FCA Unicamp), Comvest (Manual do Ingresso 2027), site da FCA, Novo CAGED, Vagas.com e editais da PRP, DERI e DEAPE. Números mudam com o tempo: confira sempre as fontes oficiais.</p>
+        <p><a class="btn" href="fontes.html" style="color:#fff">Ver todas as fontes e links oficiais</a></p>
+        <p>Fotos do campus: FCA Unicamp. Fotos com crédito indicado: Unsplash.</p>
+      </div>
+    </div>
+    <p class="note">O Descubra Manufatura é um projeto de divulgação independente e não é um site oficial da Unicamp ou da FCA.</p>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const C='c'; // c = aula em comum com Produção (mesmo código, mesmo semestre)
+const sems=[
+ ['p1',26,[['Desenho Técnico Assistido por Computador',C],['Cálculo I',C],['Introdução à Engenharia',C],['Geometria Analítica e Álgebra Linear',C],['Química Geral',C],['Natureza e Tecnologia na Sociedade Contemporânea',C]]],
+ ['p1',28,[['Física Geral I',C],['Física Experimental I',C],['Cálculo II',C],['Algoritmos e Programação de Computadores',C],['Mecânica Geral',C],['Introdução à Ciência dos Dados e à Informação',C]],4],
+ ['p2',32,[['Oficinas',C],['Cálculo III',C],['Física Geral II',C],['Física Experimental II',C],['Resistência dos Materiais',C],['Filosofia e Ciências Humanas',C],['Noções de Administração e Gestão',C]],4],
+ ['p2',28,[['Cinemática de Mecanismos'],['Estrutura e Propriedade dos Materiais',C],['Cálculo Numérico',C],['Física Geral III',C],['Física Experimental III',C],['Termodinâmica I',C],['Estatística e Probabilidade para Engenharia',C],['Tecnologia Mecânica',C]],2],
+ ['p2',28,[['Transformação de Fase dos Materiais'],['Automação Industrial'],['Dinâmica de Mecanismos'],['Métodos Numéricos Aplicados à Engenharia'],['Eletrotécnica',C],['Fenômenos de Transporte',C],['Termodinâmica II',C],['Pesquisa Operacional I',C],['Metrologia Industrial',C]],4],
+ ['p3',26,[['Metodologia de Projeto'],['Usinagem de Materiais'],['Usinagem'],['Conformação Mecânica dos Metais'],['Fundição e Soldagem'],['Fundamentos de Finanças e Custos',C],['Operações Unitárias',C]]],
+ ['p3',26,[['Materiais Poliméricos'],['Engenharia Auxiliada por Computador'],['Metalurgia do Pó, Materiais Cerâmicos e Conjugados'],['Laboratório de Fluidos e Transferência de Calor',C],['Gestão da Qualidade',C],['Gestão de Projetos',C],['Sistemas Produtivos',C]],6],
+ ['p3',26,[['Engenharia de Superfície'],['Laboratório de Materiais e Manufatura'],['Seleção de Materiais para Engenharia'],['Manutenção Industrial',C],['Ergonomia e Saúde no Trabalho',C],['Gestão do Desenvolvimento de Produto',C]],8],
+ ['p4',26,[['Projeto de Ferramentas para Fabricação'],['Estágio em Engenharia I',C]],14],
+ ['p4',10,[['Estágio em Engenharia II',C]]]];
+const prodOnly={3:['Economia para Engenharia'],4:['Inteligência Artificial Aplicada à Engenharia'],5:['Gestão Sustentável','Noções Gerais dos Processos de Manufatura','Pesquisa Operacional II','Planejamento e Controle da Produção'],6:['Simulação de Sistemas','Engenharia Econômica','Aplicação dos Materiais em Engenharia','Estratégia e Planejamento'],7:['Projeto de Fábrica','Controle Estatístico da Qualidade','Gestão da Cadeia de Suprimentos'],8:['Planejamento de Experimento e Otimização de Processos']};
+const semEl=document.getElementById('sems');
+const drawSems=v=>{semEl.className=v;document.getElementById('key').hidden=v!=='mp';
+document.getElementById('semsrc').textContent=v==='mp'?'Em cinza, as disciplinas obrigatórias que os dois cursos têm no mesmo semestre. Fonte: matriz curricular do PPC 2023 de Engenharia de Manufatura e de Produção.':'Créditos por semestre, com os eletivos (256 no total). O TCC (120 horas) é feito a partir do 9º semestre. Fonte: matriz curricular do PPC 2023.';
+semEl.innerHTML=sems.map(([c,cr,l,el],i)=>`<div class="sem"><div class="n ${c}">${i+1}º</div><div class="ds">${l.map(([d,k])=>`<span class="${k?'c':'m'}">${esc(d)}</span>`).join('')}${v==='mp'?(prodOnly[i]||[]).map(d=>`<span class="pr">${esc(d)}</span>`).join(''):''}${el&&v==='m'?`<span class="e">+ ${el} créditos eletivos</span>`:''}</div><div class="cr">${cr} cr.</div></div>`).join('');};
+const segB=[...document.querySelectorAll('.seg button')];
+segB.forEach(b=>b.addEventListener('click',()=>{segB.forEach(x=>x.setAttribute('aria-pressed',x===b));drawSems(b.dataset.v)}));
+drawSems('m');
+
+const labs=[
+ ['SIMAUT','Simulação e Automação','Estuda máquinas e sistemas de forma integrada, verificando partes mecânicas, elétricas e eletrônicas.',['Controle: CLPs, microcontroladores e eletrônica embarcada','Simulação multifísica, multicorpos e elementos finitos']],
+ ['LAMADI','Manufatura Digital','Constrói protótipos conceituais e funcionais em pequena escala.',['Fresadoras de pequeno porte, corte a laser e impressão 3D','Softwares CAD e CAM','Torno CNC e routers para geometrias complexas']],
+ ['LMETAL','Metalurgia','Planeja e executa processos de manufatura e tratamentos térmicos.',['Propriedades de metais, ligas e compósitos','Fornos mufla e de sinterização por micro-ondas','Prensa e máquina de ensaio de tração e compressão']],
+ ['LEP','Engenharia de Processos','Produz e amplia o conhecimento científico e tecnológico em manufatura.',['Corpos de prova para ensaios de corrosão','Produção e caracterização de biodiesel','Grafeno e materiais bidimensionais']],
+ ['LSNANO','Simulação de Nanosistemas','Estuda, com simulações numéricas, propriedades eletrônicas e ópticas de sistemas de baixa dimensionalidade.',['Grafeno e outros materiais 2D','Poços quânticos e supercondutividade','Fotodetectores e células solares']],
+ ['LAD2','Análise de Dados e Apoio à Decisão','Desenvolve e aplica métodos guiados por dados para apoiar decisões, inclusive em indústrias inteligentes.',['Inteligência artificial e aprendizado de máquina','Apoio à decisão multicritério e decisão em grupo','Otimização para análise de dados']],
+ ['MIO','Modelagem Industrial e Otimização','Faz pesquisa aplicada e extensão em pesquisa operacional, com foco em problemas da indústria e da agroindústria.',['Modelagem de problemas industriais','Otimização e pesquisa operacional','Soluções para diversos setores da economia']]];
+document.getElementById('labs').innerHTML=labs.map(([c,n,d,l])=>`<div class="lab"><div class="code">${c}</div><h3>${esc(n)}</h3><p>${esc(d)}</p><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const eg=[['Indústria e engenharia',[['bosch','Bosch'],['hyundai','Hyundai'],['maxion','Maxion Wheels'],['trw','TRW'],['siemens','Siemens'],['boeing','Boeing'],['embraer','Embraer']]],
+ ['Tecnologia',[['oracle','Oracle'],['ifood','iFood'],['99','99']]],
+ ['Finanças',[['itau','Itaú'],['nubank','Nubank']]],
+ ['Consultoria',[['aem','Alvarez & Marsal']]],
+ ['Consumo',[['ambev','Ambev'],['boticario','O Boticário'],['unilever','Unilever']]]];
+document.getElementById('egressos').innerHTML=eg.flatMap(([sec,l])=>l.map(([f,n])=>`<figure class="eg"><img src="img/empresas/${f}.webp" alt="${esc(n)}" loading="lazy"><figcaption>${esc(sec.split(' e ')[0])}</figcaption></figure>`)).join('');
+
+const vagas=[['Emerson','Engenheiro(a) de Manufatura','São Paulo, SP'],['GM','Engenheiro(a) de Manufatura','São José dos Campos, SP'],['BorgWarner','Engenheiro de Manufatura','Montagem e testes de baterias'],['Camaco','Eng. de Manufatura Avançada','Atibaia, SP'],['Bosch','Estágio em Eng. de Manufatura','Sorocaba, SP'],['ZF','Engenheiro(a) de Processos','Limeira, SP'],['Benteler','Estágio em Eng. de Manufatura','Campinas, SP'],['GE Vernova','Eng. de Processos Industriais','Campinas, SP']];
+const vlogo={'Emerson':'v_emerson','GM':'v_gm','BorgWarner':'v_borgwarner','Bosch':'bosch','ZF':'v_zf','Benteler':'v_benteler','GE Vernova':'v_gevernova'};document.getElementById('vagas').innerHTML=vagas.map(([e,c,l])=>`<div class="card vg"><span class="vl">${vlogo[e]?`<img src="img/empresas/${vlogo[e]}.webp" alt="${esc(e)}" loading="lazy">`:`<b>${esc(e.slice(0,1))}</b>`}</span><div><h3 style="font-size:17px;margin:0">${esc(e)}</h3><p>${esc(c)} · ${esc(l)}</p></div></div>`).join('');
+
+const orgs=[['camp','C.A.M.P.','Centro acadêmico','Centro Acadêmico de Manufatura e Produção. Representa os alunos e divulga os cursos em escolas públicas.'],
+ ['baja','Equipe Torque Baja','Competição','Projeta e constrói veículos off-road para competições Baja SAE há mais de 15 anos.'],
+ ['aaaki','AAAKI','Atlética','Associação Atlética Acadêmica Kamal Ismail: esporte, jogos universitários e eventos.'],
+ ['integra','Integra','Empresa júnior','Consultoria em engenharia e gestão, com mais de 70 projetos realizados.'],
+ ['esf','Engenheiros Sem Fronteiras','Comunidade','Primeiro núcleo do ESF no estado de São Paulo, com projetos para a comunidade de Limeira.'],
+ ['enactus','Enactus','Empreendedorismo social','Projetos de negócio para melhorar a vida da comunidade.'],
+ ['liga','Liga do Mercado Financeiro','Liga acadêmica','Palestras, cursos e networking com o mercado financeiro.'],
+ ['ds','Liga de Data Science','Liga acadêmica','Programação, análise de dados e inteligência artificial.'],
+ ['mte','MTE','Desenvolvimento profissional','Mercado de Trabalho em Engenharia: workshops, palestras e visitas técnicas.']];
+document.getElementById('orgs').innerHTML=orgs.map(([f,n,k,d])=>`<div class="org"><img src="img/orgs/${f}.webp" alt="" loading="lazy"><div><small>${esc(k)}</small><h3>${esc(n)}</h3><p>${esc(d)}</p></div></div>`).join('');
+
+const cal=[['Maio e junho','Pedido de isenção da taxa'],['Agosto','Inscrições do Vestibular'],['Outubro','1ª fase e inscrição no Enem-Unicamp'],['Fim de novembro','2ª fase, em dois dias'],['Janeiro','1ª chamada e matrícula'],['Fevereiro','Início das aulas']];
+document.getElementById('cal').innerHTML=cal.map(([m,t],i)=>`<div><i></i><b>${esc(m)}</b><span>${esc(t)}</span>${i===4?'<em>Ano seguinte</em>':''}</div>`).join('');
+
+const faq=[
+ ['O que faz um engenheiro de manufatura?','Atua nos processos que transformam matéria-prima em produto: conhece os materiais, planeja o maquinário e define rotas de fabricação eficientes, do projeto de um novo produto até a produção em série.'],
+ ['Qual a diferença para Engenharia de Produção?','Os dois cursos têm 78% das disciplinas obrigatórias em comum, e os alunos de Manufatura e Produção assistem a essas aulas juntos, na mesma sala. Produção foca no sistema produtivo e na interface com as pessoas; Manufatura foca nas máquinas e nos processos de transformação. Os dois podem atuar como integradores de equipes.'],
+ ['Quanto tempo dura o curso?','10 semestres (5 anos), em período integral, com aulas entre 8h e 18h. O prazo máximo é de 16 semestres. São 256 créditos, ou 3.840 horas.'],
+ ['O curso é pago?','Não. A Unicamp é uma universidade pública estadual e não cobra mensalidade.'],
+ ['Tem estágio e TCC?','Sim. O estágio obrigatório tem 270 horas, no 9º e no 10º semestre, e o TCC tem 120 horas, a partir do 9º. Também é possível fazer estágio não obrigatório durante o curso.'],
+ ['Onde fica o curso?','Na FCA, o campus 2 da Unicamp em Limeira (SP), na Rua Pedro Zaccaria, 1300. Fica a 55 km de Campinas e a cerca de 150 km de São Paulo.'],
+ ['Dá para fazer pesquisa e intercâmbio?','Sim. Há bolsas de iniciação científica (PIBIC, PIBITI, DEAPE e FAPESP) e editais de intercâmbio da DERI e da FCA, incluindo duplo diploma com a Grenoble INP, na França.'],
+ ['Como é a vida no campus?','Tem restaurante universitário com três refeições, circular entre os campi de Limeira, ônibus Intercamp até Campinas e várias organizações estudantis: centro acadêmico, atlética, empresa júnior, equipe Baja, ligas e mais.']];
+document.querySelectorAll('.yt').forEach(b=>b.addEventListener('click',()=>{if(b.querySelector('iframe'))return;const ok=/^https?:$/.test(location.protocol)&&location.origin!=='null'&&!/claude/.test(location.hostname);if(!ok){window.open('https://www.youtube.com/watch?v='+b.dataset.id,'_blank','noopener');return}const f=document.createElement('iframe');f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0&origin='+encodeURIComponent(location.origin);f.title='Vídeo institucional da FCA';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.append(f)}));
+document.getElementById('faqs').innerHTML=faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><div>${esc(a)}</div></details>`).join('');
+}
+</script>
+<style>
+/* animações */
+@media (prefers-reduced-motion:no-preference){
+.js-anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js-anim .rv.in{opacity:1;transform:none}
+.js-anim .bar .t i{transition:width 1.3s cubic-bezier(.2,.7,.2,1) .15s}
+.hero .photo img{animation:kb 18s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:no-preference){.cmp .spin,.cmp .spin2{transform-box:fill-box;transform-origin:center}.cmp .spin{animation:cg 9s linear infinite}.cmp .spin2{animation:cg 4.5s linear infinite reverse}@keyframes cg{to{transform:rotate(360deg)}}.cmp .spark line{animation:csp .45s steps(1) infinite}.cmp .spark line:nth-child(2){animation-delay:-.15s}.cmp .spark line:nth-child(3){animation-delay:-.3s}@keyframes csp{0%{opacity:1}60%{opacity:.15}}.cmp .ram{animation:cram 1.6s ease-in-out infinite}@keyframes cram{0%{transform:none}35%,50%{transform:translateY(24px)}100%{transform:none}}.cmp .sq rect{animation:csq 2.1s steps(1) infinite}.cmp .sq[data-i="1"] rect{animation-delay:.7s}.cmp .sq[data-i="2"] rect{animation-delay:1.4s}@keyframes csq{0%{fill:#F6C9CD}33.33%,100%{fill:#E6E6E6}}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08) translate(-1.5%,-1%)}}
+.hero h1,.hero .lead,.hero .btns,.hero .tag{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .lead{animation-delay:.15s}.hero .btns{animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.flow b.on{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(188,22,38,.45)}50%{box-shadow:0 0 0 10px rgba(188,22,38,0)}}
+.flow i{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translateX(5px)}}
+.card,.lab,.org,.eg,.links a{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover,.lab:hover,.org:hover,.eg:hover{transform:translateY(-4px);box-shadow:0 14px 28px -16px rgba(0,0,0,.35)}
+.btn{transition:transform .2s ease,box-shadow .2s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px -10px rgba(188,22,38,.6)}
+header{transition:box-shadow .3s ease}header.sh{box-shadow:0 6px 18px -12px rgba(0,0,0,.35)}
+}
+</style>
+<script>
+{
+const ok=matchMedia('(prefers-reduced-motion:no-preference)').matches&&'IntersectionObserver' in window;
+if(ok){
+document.documentElement.classList.add('js-anim');
+const sel='section:not(.hero) h2,section:not(.hero) .lead,.facts>div,.card,.lab,.org,.eg,.sem,.photo:not(.hero .photo),.vagas>div,.cal>div,details,.labphotos .photo,.bar,.chips,.gh,.legend';
+const els=[...document.querySelectorAll(sel)];
+const cnt=new Map();
+els.forEach(e=>{e.classList.add('rv');const p=e.parentElement;const n=cnt.get(p)||0;cnt.set(p,n+1);e.style.setProperty('--d',Math.min(n*0.07,.5)+'s')});
+// barras começam em 0
+const bars=[...document.querySelectorAll('.bar .t i')];bars.forEach(i=>{i.dataset.w=i.style.width;i.style.width='0'});
+// números que contam
+const fmt=n=>n.toLocaleString('pt-BR');
+const nums=[...document.querySelectorAll('.big')].map(el=>{const m=el.textContent.match(/^(\D*?)(\d[\d.]*)(.*)$/);if(!m||/^,\d/.test(m[3]))return null;const v=+m[2].replace(/\./g,'');if(!v)return null;el.textContent=m[1]+'0'+m[3];return{el,a:m[1],v,b:m[3]}}).filter(Boolean);
+const run=o=>{const t0=performance.now(),D=1400;const f=t=>{const k=Math.min((t-t0)/D,1),e=1-Math.pow(1-k,3);o.el.textContent=o.a+fmt(Math.round(o.v*e))+o.b;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const t=x.target;io.unobserve(t);
+ if(t.classList.contains('rv'))t.classList.add('in');
+ if(t.matches('.bar .t i'))t.style.width=t.dataset.w;
+ const n=nums.find(o=>o.el===t);if(n)run(n);
+}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+els.forEach(e=>io.observe(e));bars.forEach(e=>io.observe(e));nums.forEach(o=>io.observe(o.el));
+const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('sh',scrollY>10),{passive:true});
+}
+}
+</script>
+</body>
+</html>
