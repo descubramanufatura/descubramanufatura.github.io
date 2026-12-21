@@ -206,6 +206,34 @@ footer .slogan{font:700 26px "Space Grotesk";color:#fff;margin:14px 0 6px}
 footer a{color:#fff}
 footer .note{border-top:1px solid #333;margin-top:30px;padding-top:18px;font-size:13px}
 </style>
+<style id="hab-css">
+.hab-wrap{margin-top:18px}
+.hab-list{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.hab-it{background:#FAF7F2;color:#141414;border-radius:14px;padding:16px 10px 14px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hab-ic{display:block;width:96px;height:80px}.hab-ic svg{width:100%;height:100%;display:block;overflow:visible}
+.hab-it b{font:600 15px/1.3 Inter,sans-serif;margin-top:10px}
+.hab-bars{margin-top:10px;display:grid;gap:8px}
+.hab-bar{border-radius:10px;padding:12px 16px;display:flex;align-items:baseline;gap:12px;color:#fff}
+.hab-bar span{font:700 18px "Space Grotesk",sans-serif}.hab-bar small{font-size:13.5px;opacity:.95}
+.hab-bar.hm{background:linear-gradient(90deg,#BC1626 0%,#BC1626 38%,rgba(188,22,38,.12) 100%)}
+.hab-bar.hp{background:linear-gradient(90deg,rgba(250,247,242,.08) 0%,#6b6b6b 62%,#FAF7F2 100%);justify-content:flex-end}
+.hab-bar.hp span{color:#141414}.hab-bar.hp small{color:#141414}
+.hab-it .hs{display:none}
+@media (max-width:700px){
+.hab-list{gap:5px}
+.hab-it{padding:10px 3px 9px;border-radius:10px}
+.hab-ic{width:52px;height:44px}
+.hab-it b{font-size:11.5px;margin-top:6px;line-height:1.2}
+.hab-it .hl{display:none}.hab-it .hs{display:inline}
+.hab-bar{padding:10px 12px;flex-wrap:wrap;gap:2px 10px}
+.hab-bar span{font-size:16px}.hab-bar small{font-size:12px}
+.hab-bar.hp{text-align:right}
+}
+@media (prefers-reduced-motion:no-preference){.hab .spin{transform-box:fill-box;transform-origin:center;animation:cg 9s linear infinite}.hab .spark line{animation:csp .45s steps(1) infinite}.hab .spark line:nth-child(2){animation-delay:-.15s}.hab .spark line:nth-child(3){animation-delay:-.3s}
+.hab .pf{animation:hpf 2.4s linear infinite}.hab .pf[data-i="1"]{animation-delay:-.8s}.hab .pf[data-i="2"]{animation-delay:-1.6s}@keyframes hpf{0%{transform:translate(0,0);opacity:1}100%{transform:translate(-10px,-16px);opacity:.15}}
+.hab .orb,.hab .sat{transform-box:view-box;transform-origin:120px 100px}.hab .sat{animation:hsat 6s linear infinite}@keyframes hsat{to{transform:rotate(360deg)}}
+@keyframes cg{to{transform:rotate(360deg)}}@keyframes csp{0%{opacity:1}60%{opacity:.15}}}
+</style>
 </head>
 <body>
 
@@ -309,6 +337,31 @@ footer .note{border-top:1px solid #333;margin-top:30px;padding-top:18px;font-siz
     <g class="ram"><rect x="88" y="36" width="24" height="26" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="62,62 138,62 128,96 72,96" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
     <path d="M60 186 L60 146 L78 154 L122 154 L140 146 L140 186 Z" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="18" y="186" width="164" height="16" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg></span><div><h3>Manufatura define como fabricar</h3><p>Quer ver como as coisas são feitas, do material à peça pronta, da usinagem à automação? Manufatura.</p></div></div>
       </div>
+    </div>
+    <div class="hab" style="margin-top:40px">
+        <h3 style="font-size:24px">Da ideia ao negócio: onde cada uma tem o foco</h3>
+        <p style="color:#c9c2ba">As habilidades de um engenheiro numa indústria que transforma matéria-prima em produto, em sequência.</p>
+        <div class="hab-wrap">
+          <div class="hab-list"><div class="hab-it"><span class="hab-ic"><svg aria-hidden="true" focusable="false" viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="30" width="212" height="150" rx="8" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect><g stroke="#D2D2D2" stroke-width="2"><line x1="44" y1="34" x2="44" y2="176"></line><line x1="74" y1="34" x2="74" y2="176"></line><line x1="104" y1="34" x2="104" y2="176"></line><line x1="134" y1="34" x2="134" y2="176"></line><line x1="164" y1="34" x2="164" y2="176"></line><line x1="194" y1="34" x2="194" y2="176"></line><line x1="18" y1="60" x2="222" y2="60"></line><line x1="18" y1="90" x2="222" y2="90"></line><line x1="18" y1="120" x2="222" y2="120"></line><line x1="18" y1="150" x2="222" y2="150"></line></g>
+    <path class="draw" d="M117.5 99.8L128.0 105.0L127.4 111.9L116.2 115.3L114.0 120.0L118.6 130.7L113.7 135.6L103.0 131.0L98.3 133.2L94.9 144.4L88.0 145.0L82.8 134.5L77.7 133.2L68.0 139.6L62.3 135.6L65.0 124.3L62.0 120.0L50.4 118.7L48.6 111.9L58.0 105.0L58.5 99.8L50.4 91.3L53.4 85.0L65.0 85.7L68.7 82.0L68.0 70.4L74.3 67.4L82.8 75.5L88.0 75.0L94.9 65.6L101.7 67.4L103.0 79.0L107.3 82.0L118.6 79.3L122.6 85.0L116.2 94.7L117.5 99.8Z" fill="none" stroke="#BC1626" stroke-width="4"></path><path class="draw" d="M160 62 L192 62 M176 62 L176 150 M160 150 L192 150" fill="none" stroke="#BC1626" stroke-width="5"></path></svg></span><b><span class="hl">Como desenvolver o produto</span><span class="hs">Produto</span></b></div><div class="hab-it"><span class="hab-ic"><svg aria-hidden="true" focusable="false" viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg"><g class="spin"><path d="M195.2 109.7L216.0 120.0L214.9 133.5L192.8 140.4L188.8 150.0L199.6 170.5L190.8 180.8L168.8 173.4L160.0 178.8L156.6 201.8L143.5 204.9L130.0 186.0L119.7 185.2L103.4 201.8L91.0 196.6L91.2 173.4L83.3 166.7L60.4 170.5L53.4 159.0L67.2 140.4L64.8 130.3L44.0 120.0L45.1 106.5L67.2 99.6L71.2 90.0L60.4 69.5L69.2 59.2L91.2 66.6L100.0 61.2L103.4 38.2L116.5 35.1L130.0 54.0L140.3 54.8L156.6 38.2L169.0 43.4L168.8 66.6L176.7 73.3L199.6 69.5L206.6 81.0L192.8 99.6L195.2 109.7Z" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="130" cy="120" r="26" fill="#FAF7F2" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></circle></g><g class="spark" stroke="#BC1626" stroke-width="6" stroke-linecap="round"><line x1="30" y1="40" x2="40" y2="58"></line><line x1="10" y1="80" x2="30" y2="88"></line><line x1="60" y1="20" x2="62" y2="40"></line></g></svg></span><b><span class="hl">Como fazer os componentes</span><span class="hs">Peças</span></b></div><div class="hab-it"><span class="hab-ic"><svg aria-hidden="true" focusable="false" viewBox="0 -16 240 216" xmlns="http://www.w3.org/2000/svg"><g class="smoke" fill="#D9D9D9" stroke="#141414" stroke-width="4"><circle class="pf" data-i="0" cx="186" cy="34" r="13" transform="translate(3.4 -4.3)" opacity="0.81"></circle><circle class="pf" data-i="1" cx="166" cy="22" r="10" transform="translate(8.0 -10.3)" opacity="0.54"></circle><circle class="pf" data-i="2" cx="148" cy="12" r="7" transform="translate(12.7 -16.3)" opacity="0.27"></circle></g>
+    <rect x="176" y="50" width="26" height="80" fill="#C9C9C9" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect>
+    <path d="M20 180 L20 100 L60 74 L60 100 L100 74 L100 100 L140 74 L140 100 L176 76 L176 180 Z" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
+    <rect x="176" y="120" width="46" height="60" fill="#C9C9C9" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect>
+    <g class="win"><rect class="w" data-i="0" x="36" y="122" width="28" height="22" fill="#E83444" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect><rect class="w" data-i="1" x="82" y="122" width="28" height="22" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect><rect class="w" data-i="2" x="128" y="122" width="28" height="22" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect></g>
+    <rect x="12" y="178" width="218" height="10" fill="#141414"></rect></svg></span><b><span class="hl">Como organizar a fábrica</span><span class="hs">Fábrica</span></b></div><div class="hab-it"><span class="hab-ic"><svg aria-hidden="true" focusable="false" viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg"><line x1="20" y1="184" x2="226" y2="184" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></line>
+    <rect class="cb" data-i="0" x="34" y="140" width="34" height="44" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect><rect class="cb" data-i="1" x="82" y="110" width="34" height="74" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect><rect class="cb" data-i="2" x="130" y="80" width="34" height="104" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect><rect class="cb" data-i="3" x="178" y="50" width="34" height="134" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></rect>
+    <path class="draw" d="M28 128 L84 104 L130 76 L196 30" fill="none" stroke="#BC1626" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+    <polygon class="tip" points="206,22 180,26 198,46" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></polygon></svg></span><b><span class="hl">Como gerenciar o negócio</span><span class="hs">Negócio</span></b></div><div class="hab-it"><span class="hab-ic"><svg aria-hidden="true" focusable="false" viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="gl"><circle cx="120" cy="100" r="78"></circle></clipPath></defs>
+    <circle cx="120" cy="100" r="78" fill="#E6E6E6" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></circle>
+    <g clip-path="url(#gl)"><g class="mer" stroke="#AFAFAF" stroke-width="3" fill="none"><ellipse class="m" data-i="-2" cx="120" cy="100" rx="53.7" ry="78"></ellipse><ellipse class="m" data-i="-1" cx="120" cy="100" rx="74.8" ry="78"></ellipse><ellipse class="m" data-i="0" cx="120" cy="100" rx="75.8" ry="78"></ellipse><ellipse class="m" data-i="1" cx="120" cy="100" rx="56.6" ry="78"></ellipse><ellipse class="m" data-i="2" cx="120" cy="100" rx="22.2" ry="78"></ellipse><ellipse class="m" data-i="3" cx="120" cy="100" rx="18.2" ry="78"></ellipse></g>
+    <g stroke="#AFAFAF" stroke-width="3"><line x1="40" y1="60" x2="200" y2="60"></line><line x1="40" y1="100" x2="200" y2="100"></line><line x1="40" y1="140" x2="200" y2="140"></line></g></g>
+    <circle cx="120" cy="100" r="78" fill="none" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></circle>
+    <ellipse class="orb" cx="120" cy="100" rx="112" ry="30" fill="none" stroke="#BC1626" stroke-width="6" transform="rotate(-18 120 100)"></ellipse>
+    <circle class="sat" cx="218.8" cy="82.5" r="10" fill="#BC1626" stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></circle></svg></span><b><span class="hl">Contexto global da atividade</span><span class="hs">Contexto global</span></b></div></div>
+          <div class="hab-bars"><div class="hab-bar hm"><span>Manufatura</span><small>foco no produto e em como fabricar</small></div><div class="hab-bar hp"><small>foco na fábrica e no negócio</small><span>Produção</span></div></div>
+        </div>
+        <div class="card" style="margin-top:18px"><h3>As duas passam por todas as etapas</h3><p>A Engenharia de Manufatura se concentra nas primeiras etapas: como projetar o produto e definir as rotas de fabricação. A Engenharia de Produção, nas últimas: a organização da fábrica e a gestão do negócio. Mas ambas percorrem todas as habilidades, com um entendimento sólido de toda a indústria.</p></div>
+        <p class="src">Fonte: PPC 2023 de Engenharia de Manufatura (Unicamp), figura 2, adaptada do Institute for Manufacturing, Universidade de Cambridge.</p>
     </div>
     <div style="margin-top:40px">
         <h3 style="font-size:24px">Onde Manufatura e Produção se separam</h3>
