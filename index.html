@@ -234,6 +234,16 @@ footer .note{border-top:1px solid #333;margin-top:30px;padding-top:18px;font-siz
 .hab .orb,.hab .sat{transform-box:view-box;transform-origin:120px 100px}.hab .sat{animation:hsat 6s linear infinite}@keyframes hsat{to{transform:rotate(360deg)}}
 @keyframes cg{to{transform:rotate(360deg)}}@keyframes csp{0%{opacity:1}60%{opacity:.15}}}
 </style>
+<style id="venn-css">
+.venn-card{background:#FAF7F2;border-radius:16px;padding:18px;margin-top:18px;max-width:760px}
+.venn-card svg{width:100%;height:auto;display:block}
+.venn-list{display:none}
+@media (max-width:700px){.venn-card{padding:6px}
+.venn-list{display:grid;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.venn-list li{background:#1b1919;border:1px solid #333;border-left:4px solid #8a8580;border-radius:10px;padding:10px 14px}
+.venn-list li.vm{border-left-color:var(--red2)}
+.venn-list b{display:block;font-size:15px;color:#fff}.venn-list span{font-size:14px;color:#c9c2ba}}
+</style>
 </head>
 <body>
 
@@ -362,6 +372,13 @@ footer .note{border-top:1px solid #333;margin-top:30px;padding-top:18px;font-siz
         </div>
         <div class="card" style="margin-top:18px"><h3>As duas passam por todas as etapas</h3><p>A Engenharia de Manufatura se concentra nas primeiras etapas: como projetar o produto e definir as rotas de fabricação. A Engenharia de Produção, nas últimas: a organização da fábrica e a gestão do negócio. Mas ambas percorrem todas as habilidades, com um entendimento sólido de toda a indústria.</p></div>
         <p class="src">Fonte: PPC 2023 de Engenharia de Manufatura (Unicamp), figura 2, adaptada do Institute for Manufacturing, Universidade de Cambridge.</p>
+    </div>
+    <div class="venn-b" style="margin-top:40px">
+        <h3 style="font-size:24px">Onde cada uma atua</h3>
+        <p style="color:#c9c2ba">Áreas de atuação de três engenharias afins. O centro é comum às três; as bordas são de cada uma.</p>
+        <div class="venn-card"><svg viewBox="130 -15 820 800" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><style>.t{font:600 19px Inter,sans-serif;fill:#141414;text-anchor:middle;dominant-baseline:middle}.c{font:700 19px Inter,sans-serif;fill:#BC1626;text-anchor:middle;dominant-baseline:middle}.lb{font:700 22px "Space Grotesk",SG,sans-serif;text-anchor:middle;dominant-baseline:middle}</style><circle class="vc vp" cx="395.0" cy="250" r="250" fill="rgba(20,20,20,.045)" stroke="#141414" stroke-width="4"/><circle class="vc vm" cx="685.0" cy="250" r="250" fill="rgba(20,20,20,.045)" stroke="#141414" stroke-width="4"/><circle class="vc vf" cx="540" cy="501.1" r="250" fill="rgba(188,22,38,.10)" stroke="#BC1626" stroke-width="6"/><g class="vg" data-i="0"><text x="290" y="186" class="t">Otimização</text><text x="290" y="209" class="t">Modelagem</text><text x="290" y="231" class="t">Controle estatístico</text><text x="290" y="254" class="t">Interface humana</text></g><g class="vg" data-i="1"><text x="778" y="178" class="t">Design de máquinas</text><text x="778" y="201" class="t">Calor</text><text x="778" y="224" class="t">Movimento</text><text x="778" y="247" class="t">Dureza</text><text x="778" y="270" class="t">Fluidos</text></g><g class="vg" data-i="2"><text x="538" y="197" class="t">Confiabilidade</text><text x="538" y="219" class="t">Manutenção</text></g><g class="vg" data-i="3"><text x="538" y="294" class="c">Ciências</text><text x="538" y="317" class="c">Negócios</text><text x="538" y="339" class="c">Matemática</text><text x="538" y="362" class="c">Design</text></g><g class="vg" data-i="4"><text x="402" y="386" class="t">Operações</text><text x="402" y="409" class="t">Gerenciamento</text><text x="402" y="431" class="t">Qualidade</text><text x="402" y="454" class="t">Estudo do trabalho</text></g><g class="vg" data-i="5"><text x="682" y="394" class="t">Materiais</text><text x="682" y="417" class="t">Automação</text><text x="682" y="439" class="t">Controle</text><text x="682" y="462" class="t">Junções</text></g><g class="vg" data-i="6"><text x="538" y="590" class="t">Processos de fabricação</text><text x="538" y="613" class="t">Máquinas</text><text x="538" y="635" class="t">Equipamentos</text><text x="538" y="658" class="t">Manuseio</text></g><g class="vl"><rect x="143" y="51" width="150" height="44" rx="12" fill="#141414"/><text x="218" y="74" class="lb" fill="#fff">Produção</text></g><g class="vl"><rect x="787" y="51" width="150" height="44" rx="12" fill="#141414"/><text x="862" y="74" class="lb" fill="#fff">Mecânica</text></g><g class="vl"><rect x="454" y="729" width="172" height="44" rx="12" fill="#BC1626"/><text x="540" y="752" class="lb" fill="#fff">Manufatura</text></g></svg></div>
+        <ul class="venn-list"><li class="vm"><b>Comum às três</b><span>Ciências, Negócios, Matemática e Design</span></li><li><b>Produção + Mecânica</b><span>Confiabilidade e Manutenção</span></li><li class="vm"><b>Produção + Manufatura</b><span>Operações, Gerenciamento, Qualidade e Estudo do trabalho</span></li><li class="vm"><b>Mecânica + Manufatura</b><span>Materiais, Automação, Controle e Junções</span></li><li class="vm"><b>Só Manufatura</b><span>Processos de fabricação, Máquinas, Equipamentos e Manuseio</span></li><li><b>Só Produção</b><span>Otimização, Modelagem, Controle estatístico e Interface humana</span></li><li><b>Só Mecânica</b><span>Design de máquinas, Calor, Movimento, Dureza e Fluidos</span></li></ul>
+        <p class="src">Adaptado do PPC 2023 de Engenharia de Manufatura (Unicamp), figura 1, que se baseia em Todd et al. (2001).</p>
     </div>
     <div style="margin-top:40px">
         <h3 style="font-size:24px">Onde Manufatura e Produção se separam</h3>
