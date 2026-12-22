@@ -82,10 +82,9 @@ header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}
 .hero .w{min-height:min(660px,calc(100vh - 170px));display:flex;align-items:center;position:relative}
 .hero .t{width:44%;padding-block:40px;position:relative;z-index:1}
 #cut{position:absolute;inset:0;width:100%;height:100%}
-.cv{display:block;max-width:520px;margin-top:24px;padding:16px 20px;border-radius:12px;background:var(--deep);text-decoration:none}
-.cv b{display:block;font:700 clamp(20px,1.7vw,23px)/1.25 "Space Grotesk",sans-serif;letter-spacing:-.01em;text-wrap:balance}
-.cv span{display:inline-block;margin-top:8px;font-size:15.5px;text-decoration:underline;text-underline-offset:4px}.cv span::after{content:" ↓"}
-.cv:hover{background:#7d0c18}
+.cv{display:flex;flex-wrap:wrap;gap:0 24px;max-width:520px;margin-top:24px;padding:16px 20px 10px;border-radius:12px;background:var(--deep)}
+.cv p{flex:1 0 100%;margin:0;font:700 clamp(20px,1.7vw,23px)/1.25 "Space Grotesk",sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.cv a{padding:8px 0;font-size:15.5px;text-underline-offset:4px}.cv a::after{content:" ↓"}.cv a:hover{text-decoration-thickness:2px}
 .facts{background:#fff}
 .facts .w{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:20px 28px;padding-block:28px}
 .facts .n{color:var(--red);font-size:clamp(26px,2.5vw,34px);white-space:nowrap}
@@ -284,7 +283,7 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 <canvas id="cut" role="img" aria-label="Desenho animado: uma fresa corta os dentes de uma engrenagem em um disco de metal. O disco é a matéria-prima, o corte é o processo e a engrenagem pronta é o produto."></canvas>
 <div class="w"><div class="t"><h1>Engenharia de Manufatura: do projeto ao produto real</h1>
 <p class="lead">Na Unicamp, a Engenharia de Manufatura ensina a transformar matéria-prima em produto: escolher o material, definir como fabricar, planejar as máquinas e garantir qualidade com custo viável. Curso presencial, em período integral, no campus de Limeira (SP).</p>
-<a class="cv" href="#concorrencia"><b>Tem muito em comum com Produção e Mecânica e é bem menos concorrido.</b><span>Ver a comparação</span></a>
+<div class="cv"><p>Tem muito em comum com Produção e Mecânica e é bem menos concorrido.</p><a href="#comparar">Comparar os cursos</a><a href="#concorrencia">Ver a concorrência</a></div>
 <div class="btns"><a class="btn i" href="#como-entrar">Como ingressar</a><a class="btn o" href="#o-que-e">Conhecer o curso</a></div></div></div>
 </section>
 <div class="facts"><div class="w">
