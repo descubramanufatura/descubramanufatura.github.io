@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="application-name" content="Descubra Manufatura">
 <meta name="apple-mobile-web-app-title" content="Descubra Manufatura">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Os cursos de engenharia da Unicamp", "description": "Lista dos 14 cursos de engenharia da Unicamp, em Campinas e Limeira, com faculdade e período, e dicas para escolher a sua engenharia, de Mecânica a Manufatura.", "inLanguage": "pt-BR", "mainEntityOfPage": "https://descubramanufatura.github.io/engenharias-da-unicamp.html", "image": "https://descubramanufatura.github.io/img/fotos/drawings.webp", "dateModified": "2026-12-22", "author": {"@type": "Organization", "@id": "https://descubramanufatura.github.io/#org", "name": "Descubra Manufatura", "url": "https://descubramanufatura.github.io/", "logo": {"@type": "ImageObject", "url": "https://descubramanufatura.github.io/img/favicon-512.png"}}, "publisher": {"@type": "Organization", "@id": "https://descubramanufatura.github.io/#org", "name": "Descubra Manufatura", "url": "https://descubramanufatura.github.io/", "logo": {"@type": "ImageObject", "url": "https://descubramanufatura.github.io/img/favicon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Os cursos de engenharia da Unicamp", "description": "Lista dos 14 cursos de engenharia da Unicamp, em Campinas e Limeira, com faculdade e período, e dicas para escolher a sua engenharia, de Mecânica a Manufatura.", "inLanguage": "pt-BR", "mainEntityOfPage": "https://descubramanufatura.github.io/engenharias-da-unicamp.html", "image": "https://descubramanufatura.github.io/img/fotos/drawings.webp", "dateModified": "2026-12-23", "author": {"@type": "Organization", "@id": "https://descubramanufatura.github.io/#org", "name": "Descubra Manufatura", "url": "https://descubramanufatura.github.io/", "logo": {"@type": "ImageObject", "url": "https://descubramanufatura.github.io/img/favicon-512.png"}}, "publisher": {"@type": "Organization", "@id": "https://descubramanufatura.github.io/#org", "name": "Descubra Manufatura", "url": "https://descubramanufatura.github.io/", "logo": {"@type": "ImageObject", "url": "https://descubramanufatura.github.io/img/favicon-512.png"}}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Engenharia de Manufatura na Unicamp", "item": "https://descubramanufatura.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Engenharias da Unicamp: lista de cursos", "item": "https://descubramanufatura.github.io/engenharias-da-unicamp.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [{"@type": "Question", "name": "Quantos cursos de engenharia tem a Unicamp?", "acceptedAnswer": {"@type": "Answer", "text": "São 14 cursos de engenharia, segundo o Anuário Estatístico da Unicamp 2026: Agrícola, Ambiental, Alimentos, Civil, Computação, Controle e Automação, Elétrica, Física, Manufatura, Mecânica, Produção, Química, Telecomunicações e Transportes."}}, {"@type": "Question", "name": "Quais engenharias a Unicamp tem em Limeira?", "acceptedAnswer": {"@type": "Answer", "text": "Na FCA ficam Engenharia de Manufatura e Engenharia de Produção. Na FT ficam Engenharia Ambiental, Engenharia de Telecomunicações e Engenharia de Transportes."}}, {"@type": "Question", "name": "A Unicamp tem engenharia noturna?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Têm turma noturna Engenharia de Alimentos, Elétrica e Química (que também têm turma diurna), além de Controle e Automação, Ambiental e Transportes."}}, {"@type": "Question", "name": "A Unicamp tem Engenharia de Produção?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Engenharia de Produção fica na FCA, em Limeira, em período integral, ao lado de Engenharia de Manufatura."}}]}</script>
 <!-- seo:end -->
@@ -298,6 +298,12 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 .card p{margin-top:5px;color:var(--mut);line-height:1.45}
 .card.i{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:center;padding:16px 20px 16px 14px}
 .card.i canvas{width:104px;height:94px}
+.area{font-size:19px;margin-top:34px;padding-bottom:10px;border-bottom:1px solid var(--line)}.art h2+.area{margin-top:26px}
+.engs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;margin-top:20px}.engs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.eng canvas{width:112px;height:100px;margin-bottom:12px}
+.eng h4{margin:0;font:700 18px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em}.art .eng h4 a{color:inherit;text-decoration-color:var(--cinza);text-underline-offset:4px}.art .eng h4 a:hover{color:var(--red)}
+.eng p{margin-top:6px;font-size:15px;line-height:1.45;color:var(--mut)}.engs+.src{margin-top:26px}
+@media(min-width:1021px) and (max-width:1180px){.engs{column-gap:16px}.eng h4{font-size:16px}}
 .card.hl{background:var(--rosa);margin-top:28px;padding:26px}.card.hl p{color:#4b2b2e}
 .rola+p:not(.src){margin-top:22px}
 .rola{overflow-x:auto;margin-top:22px;border-radius:12px}
@@ -327,6 +333,7 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 @media(max-width:700px){
 .gh .w,.fim,.grid,.more{grid-template-columns:minmax(0,1fr)}
 .kpis{grid-template-columns:minmax(0,1fr);gap:18px}
+.engs,.engs.n3{grid-template-columns:minmax(0,1fr);gap:20px}.eng{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center}.eng canvas{width:92px;height:82px;margin:0}
 .tbl{font-size:13.5px}.tbl th,.tbl td{padding:10px 7px}.tbl th{font-size:13.5px}
 .lista,.lista tbody{display:block}.lista tr{display:grid;grid-template-columns:4fr 4fr 5fr;padding:10px 12px;border-bottom:1px solid var(--line);gap:2px 8px}
 .lista th,.lista td{padding:0!important;border:0!important}.lista td{color:var(--mut)}.lista td:first-child{grid-column:1/-1;font-size:15.5px;font-weight:600;color:var(--ink)}
@@ -368,14 +375,11 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 </table></div>
 <p class="src">Fonte: Anuário Estatístico da Unicamp 2026 (base 2025, AEPLAN). Em Engenharia Física, o ingresso é pela entrada conjunta com Física e Matemática. Cursos, vagas e períodos podem mudar: confira o edital da Comvest.</p>
 <h2 id="por-onde-comecar-o-que-voce-gosta-de-fazer">Por onde começar: o que você gosta de fazer</h2>
-<div class="grid">
-<div class="card i"><canvas data-i="motor"></canvas><div><h3>Máquinas e fabricação</h3><p>Mecânica, Controle e Automação e <a href="index.html">Manufatura</a>.</p></div></div>
-<div class="card i"><canvas data-i="linha"></canvas><div><h3>Gestão, processos, operação e qualidade</h3><p><a href="engenharia-de-producao-unicamp.html">Produção</a> e <a href="index.html">Manufatura</a>.</p></div></div>
-<div class="card i"><canvas data-i="chip"></canvas><div><h3>Energia, eletrônica e computação</h3><p>Elétrica, Computação e Telecomunicações.</p></div></div>
-<div class="card i"><canvas data-i="predio"></canvas><div><h3>Construção, cidades e meio ambiente</h3><p>Civil, Transportes e Ambiental.</p></div></div>
-<div class="card i"><canvas data-i="prato"></canvas><div><h3>Química, alimentos e campo</h3><p>Química, Alimentos e Agrícola.</p></div></div>
-<div class="card i"><canvas data-i="cristal"></canvas><div><h3>Ciência aplicada</h3><p>Física.</p></div></div>
-</div>
+<h3 class="area">Máquinas, fabricação e gestão</h3><div class="engs n4"><div class="eng"><canvas data-i="robo"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-de-controle-e-automacao/">Controle e Automação</a></h4><p>Integra mecânica, eletrônica e computação para automatizar processos industriais.</p></div></div><div class="eng"><canvas data-i="motor"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-mecanica/">Mecânica</a></h4><p>Projeta, desenvolve e aperfeiçoa máquinas e sistemas mecânicos para diferentes setores.</p></div></div><div class="eng"><canvas data-i="fresa"></canvas><div><h4><a href="index.html">Manufatura</a></h4><p>Define como fabricar um produto: materiais, processos, projeto e gestão da produção.</p></div></div><div class="eng"><canvas data-i="linha"></canvas><div><h4><a href="engenharia-de-producao-unicamp.html">Produção</a></h4><p>Planeja e melhora sistemas produtivos, unindo pessoas, tecnologia e recursos financeiros.</p></div></div></div>
+<h3 class="area">Energia, eletrônica, computação e física</h3><div class="engs n4"><div class="eng"><canvas data-i="eletrica"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-eletrica-inegral/">Elétrica</a></h4><p>Trabalha com energia elétrica, eletrônica, automação e engenharia biomédica.</p></div></div><div class="eng"><canvas data-i="chip"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-de-computacao/">Computação</a></h4><p>Desenvolve sistemas que unem hardware e software e automatiza processos.</p></div></div><div class="eng"><canvas data-i="telecom"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-de-telecomunicacoes/">Telecomunicações</a></h4><p>Projeta redes e equipamentos de comunicação, sistemas eletrônicos e aplicativos.</p></div></div><div class="eng"><canvas data-i="fisica"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-curso-51/">Física</a></h4><p>Aplica a física moderna a novas tecnologias, entre a pesquisa e a indústria.</p></div></div></div>
+<h3 class="area">Construção, cidades e meio ambiente</h3><div class="engs n3"><div class="eng"><canvas data-i="civil"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-civil/">Civil</a></h4><p>Projeta e constrói edifícios, rodovias, portos, barragens e redes de saneamento.</p></div></div><div class="eng"><canvas data-i="transportes"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-de-transportes/">Transportes</a></h4><p>Planeja a mobilidade urbana, a logística e a infraestrutura de transporte de cargas e pessoas.</p></div></div><div class="eng"><canvas data-i="ambiental"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-ambiental/">Ambiental</a></h4><p>Avalia impactos no meio ambiente e atua em saneamento, resíduos e controle da poluição.</p></div></div></div>
+<h3 class="area">Química, alimentos e campo</h3><div class="engs n3"><div class="eng"><canvas data-i="quimica"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-quimica-integral/">Química</a></h4><p>Projeta e opera processos que transformam materiais, do laboratório à escala industrial.</p></div></div><div class="eng"><canvas data-i="alimentos"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-de-alimentos-integral/">Alimentos</a></h4><p>Desenvolve produtos e controla a industrialização, a qualidade e a embalagem dos alimentos.</p></div></div><div class="eng"><canvas data-i="agricola"></canvas><div><h4><a href="https://www.comvest.unicamp.br/cursos/curso-engenharia-agricola/">Agrícola</a></h4><p>Aplica tecnologia à produção, ao armazenamento e ao processamento de produtos agrícolas.</p></div></div></div>
+<p class="src">Resumos feitos a partir da <a href="https://www.comvest.unicamp.br/cursos/">página de cada curso na Comvest</a>.</p>
 <h2 id="a-engenharia-que-pouca-gente-conhece-manufatura">A engenharia que pouca gente conhece: Manufatura</h2>
 <p>A Engenharia de Manufatura ensina a transformar matéria-prima em produto: escolher o material, definir como fabricar, planejar as máquinas e garantir a qualidade com custo viável. Fica na Faculdade de Ciências Aplicadas (FCA), em Limeira, ao lado de Engenharia de Produção. Os dois cursos têm 78% dos créditos obrigatórios em comum e assistem a essas aulas juntos, na mesma sala.</p>
 <p>No Vestibular Unicamp 2027, Manufatura teve 2,4 candidatos por vaga na ampla concorrência. Veja <a href="o-que-faz-engenheiro-de-manufatura.html">o que faz um engenheiro de manufatura</a> e <a href="engenharia-de-manufatura-ou-producao.html">a diferença para Produção</a>.</p>
@@ -400,8 +404,11 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 import { use, g, clamp } from './desenhos/lib2d.js';
 import { lathe } from './desenhos/parts.js';
 import { I, linha } from './desenhos/cenas.js';
+import { E } from './desenhos/engenharias.js';
 const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const arte = {
+  eletrica: { w: 560, h: 390, f: t => E.eletrica(t) },
+  telecom: { h: 410, f: t => E.telecom(t) },
   torno: { w: 1000, h: 640, f: t => { const u = t % 4.4; g(0, 285, 1, 0, () => lathe(t, u < 3.4 ? clamp(u / 3.4) : 1 - clamp((u - 3.4) / .9))); } },
   linha: { w: 640, h: 440, f: t => { g(70, -90, .62, 0, () => I.gestao(t, 5)); linha(t, -310, 310, 140); } },
   motor: { w: 440, h: 500, f: t => g(0, 25, 1, 0, () => I.motor(t)) },
@@ -410,7 +417,7 @@ const arte = {
   desenho: { f: t => I.desenho(t, parado ? 5 : t % 5) },
 };
 const telas = [...document.querySelectorAll('canvas[data-i]')].map(el => {
-  const n = el.dataset.i, a = { w: 480, h: 430, f: t => I[n](t, 5), ...arte[n] };
+  const n = el.dataset.i, a = { w: 480, h: 430, f: t => (I[n] || E[n])(t, 5), ...arte[n] };
   el.setAttribute('aria-hidden', 'true');
   return { el, a, x: el.getContext('2d'), vis: true, w: 0, h: 0 };
 });

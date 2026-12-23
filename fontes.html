@@ -295,6 +295,12 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 .card p{margin-top:5px;color:var(--mut);line-height:1.45}
 .card.i{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:center;padding:16px 20px 16px 14px}
 .card.i canvas{width:104px;height:94px}
+.area{font-size:19px;margin-top:34px;padding-bottom:10px;border-bottom:1px solid var(--line)}.art h2+.area{margin-top:26px}
+.engs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;margin-top:20px}.engs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.eng canvas{width:112px;height:100px;margin-bottom:12px}
+.eng h4{margin:0;font:700 18px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em}.art .eng h4 a{color:inherit;text-decoration-color:var(--cinza);text-underline-offset:4px}.art .eng h4 a:hover{color:var(--red)}
+.eng p{margin-top:6px;font-size:15px;line-height:1.45;color:var(--mut)}.engs+.src{margin-top:26px}
+@media(min-width:1021px) and (max-width:1180px){.engs{column-gap:16px}.eng h4{font-size:16px}}
 .card.hl{background:var(--rosa);margin-top:28px;padding:26px}.card.hl p{color:#4b2b2e}
 .rola+p:not(.src){margin-top:22px}
 .rola{overflow-x:auto;margin-top:22px;border-radius:12px}
@@ -324,6 +330,7 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 @media(max-width:700px){
 .gh .w,.fim,.grid,.more{grid-template-columns:minmax(0,1fr)}
 .kpis{grid-template-columns:minmax(0,1fr);gap:18px}
+.engs,.engs.n3{grid-template-columns:minmax(0,1fr);gap:20px}.eng{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center}.eng canvas{width:92px;height:82px;margin:0}
 .tbl{font-size:13.5px}.tbl th,.tbl td{padding:10px 7px}.tbl th{font-size:13.5px}
 .lista,.lista tbody{display:block}.lista tr{display:grid;grid-template-columns:4fr 4fr 5fr;padding:10px 12px;border-bottom:1px solid var(--line);gap:2px 8px}
 .lista th,.lista td{padding:0!important;border:0!important}.lista td{color:var(--mut)}.lista td:first-child{grid-column:1/-1;font-size:15.5px;font-weight:600;color:var(--ink)}

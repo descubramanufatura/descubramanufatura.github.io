@@ -601,8 +601,11 @@ document.fonts?.ready.then(()=>{if(still){a(7.7);b(3)}});
 import { use, g, clamp } from './desenhos/lib2d.js';
 import { lathe } from './desenhos/parts.js';
 import { I, linha } from './desenhos/cenas.js';
+import { E } from './desenhos/engenharias.js';
 const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const arte = {
+  eletrica: { w: 560, h: 390, f: t => E.eletrica(t) },
+  telecom: { h: 410, f: t => E.telecom(t) },
   torno: { w: 1000, h: 640, f: t => { const u = t % 4.4; g(0, 285, 1, 0, () => lathe(t, u < 3.4 ? clamp(u / 3.4) : 1 - clamp((u - 3.4) / .9))); } },
   linha: { w: 640, h: 440, f: t => { g(70, -90, .62, 0, () => I.gestao(t, 5)); linha(t, -310, 310, 140); } },
   motor: { w: 440, h: 500, f: t => g(0, 25, 1, 0, () => I.motor(t)) },
@@ -611,7 +614,7 @@ const arte = {
   desenho: { f: t => I.desenho(t, parado ? 5 : t % 5) },
 };
 const telas = [...document.querySelectorAll('canvas[data-i]')].map(el => {
-  const n = el.dataset.i, a = { w: 480, h: 430, f: t => I[n](t, 5), ...arte[n] };
+  const n = el.dataset.i, a = { w: 480, h: 430, f: t => (I[n] || E[n])(t, 5), ...arte[n] };
   el.setAttribute('aria-hidden', 'true');
   return { el, a, x: el.getContext('2d'), vis: true, w: 0, h: 0 };
 });
