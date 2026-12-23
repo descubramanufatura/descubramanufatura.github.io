@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- seo:start -->
+<title>Desafio de Usinagem: regule o torno | Descubra Manufatura</title>
+<meta name="description" content="Escolha a velocidade de corte e o avanço de um torno e veja o efeito na ferramenta, no acabamento da peça e no prazo.">
+<link rel="canonical" href="https://descubramanufatura.github.io/desafio-usinagem.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#BC1626">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Descubra Manufatura">
+<meta property="og:url" content="https://descubramanufatura.github.io/desafio-usinagem.html">
+<meta property="og:title" content="Desafio de Usinagem: regule o torno">
+<meta property="og:description" content="Escolha a velocidade de corte e o avanço de um torno e veja o efeito na ferramenta, no acabamento da peça e no prazo.">
+<meta property="og:image" content="https://descubramanufatura.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Engenharia de Manufatura na Unicamp, com a vista aérea da FCA em Limeira">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Desafio de Usinagem: regule o torno">
+<meta name="twitter:description" content="Escolha a velocidade de corte e o avanço de um torno e veja o efeito na ferramenta, no acabamento da peça e no prazo.">
+<meta name="twitter:image" content="https://descubramanufatura.github.io/img/og.jpg">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="application-name" content="Descubra Manufatura">
+<meta name="apple-mobile-web-app-title" content="Descubra Manufatura">
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--red:#BC1626;--deep:#8E0E1B;--hot:#E83444;--ink:#0C0C0C;--paper:#FAF7F2;--sand:#EDE6DC;--mut:#57514b;--line:#e4dccf;--rosa:#F6DADD;--cinza:#d3c9ba}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img,svg,canvas{display:block;max-width:100%}
+h1,h2,h3,.n,.code{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.1vw,56px)}
+h2{font-size:clamp(28px,3.1vw,40px);max-width:22ch}
+h4{font:600 17px/1.3 "Space Grotesk",sans-serif;margin:0}
+h3{font-size:19px;line-height:1.2;letter-spacing:-.01em}
+.h{font-size:clamp(22px,2vw,27px);margin-top:clamp(56px,7vw,96px)}.s{margin-top:44px}
+p{margin:8px 0 0;max-width:66ch}
+.lead{font-size:clamp(18px,1.5vw,20px);line-height:1.5;margin-top:18px;max-width:58ch}
+.src{font-size:14px;color:var(--mut);margin-top:18px;max-width:80ch}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+section,footer{padding-block:clamp(64px,9vw,128px)}
+.w{max-width:1240px;margin:auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.k{background:var(--ink);color:#fff}.k p,.k li{color:#d6cfc6}.k .src{color:#aaa29a}
+.alt{background:var(--paper)}
+.r{background:var(--red);color:#fff}.r .src{color:#ffdfe2}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:start}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--red);color:#fff}
+.btn:hover{background:var(--deep)}
+.btn.i{background:#fff;color:var(--red)}.btn.i:hover{background:var(--sand)}
+.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.o:hover{background:#ffffff22}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+figure{margin:0;position:relative}
+figure img{width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;right:0;bottom:0;background:#0c0c0ccc;color:#fff;font-size:13px;padding:3px 10px}
+.full{height:clamp(220px,32vw,460px)}.faixa{height:clamp(200px,24vw,320px);margin-top:clamp(64px,9vw,128px);border-radius:16px;overflow:hidden}
+
+header{position:sticky;top:0;z-index:20;background:#fff}
+header .w{display:flex;align-items:center;gap:22px;height:68px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font:700 15px/1 "Space Grotesk",sans-serif;margin-right:auto}
+.brand img{height:42px}.brand b{display:block;color:var(--red)}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;font-size:15px;font-weight:500;padding:12px 10px;border-radius:6px}
+nav a:hover{background:var(--sand)}
+@media(max-width:1100px){nav{gap:0}nav a{padding:12px 7px}}
+header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}header .btn{white-space:nowrap;min-height:44px;padding:8px 18px;font-size:15px}
+.menu{display:none}
+
+.hero{padding:0;overflow:hidden;position:relative}
+.hero .w{min-height:min(660px,calc(100vh - 170px));display:flex;align-items:center;position:relative}
+.hero .t{width:44%;padding-block:40px;position:relative;z-index:1}
+#cut{position:absolute;inset:0;width:100%;height:100%}
+.cv{display:flex;flex-wrap:wrap;gap:0 24px;max-width:520px;margin-top:24px;padding:16px 20px 10px;border-radius:12px;background:var(--deep)}
+.cv p{flex:1 0 100%;margin:0;font:700 clamp(20px,1.7vw,23px)/1.25 "Space Grotesk",sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.cv a{padding:8px 0;font-size:15.5px;text-underline-offset:4px}.cv a::after{content:" ↓"}.cv a:hover{text-decoration-thickness:2px}
+.facts{background:#fff}
+.facts .w{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:20px 28px;padding-block:28px}
+.facts .n{color:var(--red);font-size:clamp(26px,2.5vw,34px);white-space:nowrap}
+.facts span{display:block;font-size:15px;line-height:1.35;color:var(--mut);max-width:20ch;margin-top:6px}
+.facts .src{grid-column:1/-1;margin:0}
+
+.make{margin-top:36px}
+.fluxo{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.fluxo li{position:relative}
+.fluxo li:not(:last-child)::before,.fluxo li:not(:last-child)::after{content:"";position:absolute;background:var(--cinza);transition:background .3s}
+.fluxo li:not(:last-child)::before{top:28px;left:66px;right:14px;height:4px;border-radius:2px}
+.fluxo li:not(:last-child)::after{top:21px;right:4px;width:14px;height:18px;clip-path:polygon(0 0,100% 50%,0 100%)}
+.fluxo li.ok::before,.fluxo li.ok::after{background:var(--red)}
+.fluxo button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-radius:14px;padding:6px 18px 12px 6px;cursor:pointer}
+.fluxo i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 3px var(--cinza);color:var(--mut);font:700 19px "Space Grotesk",sans-serif;margin-bottom:14px;transition:background .3s,color .3s}
+.fluxo .ok i{background:var(--rosa);box-shadow:inset 0 0 0 3px var(--red);color:var(--red)}
+.fluxo [aria-pressed=true] i{background:var(--red);box-shadow:0 0 0 6px var(--rosa);color:#fff}
+.fluxo h3{font-size:17px}.fluxo [aria-pressed=true] h3,.fluxo button:hover h3{color:var(--red)}
+.fluxo span{display:block;margin-top:6px;font-size:15px;line-height:1.45;color:var(--mut)}
+.stage{background:#EFE8DC;border-radius:16px;overflow:hidden;height:440px;position:relative}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.abre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px)}
+.vids{display:flex;flex-wrap:wrap;gap:clamp(20px,4vw,48px);margin-top:36px}.vids .vd{width:290px}
+.vd{aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--sand);box-shadow:0 24px 60px -28px #0c0c0c66}
+.vd video{display:block;width:100%;height:100%;object-fit:cover}
+.vd button{position:absolute;inset:0;border:0;padding:22px;cursor:pointer;background:linear-gradient(#0000 58%,#0c0c0ce6);color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:end;font:600 17px/1.3 "Space Grotesk",sans-serif}
+.vd button::before{content:"";width:58px;height:58px;margin-bottom:14px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19v26l22-13z' fill='%23fff'/%3E%3C/svg%3E")}
+.vd button:hover::before{background-color:var(--hot)}
+.vd small{font:500 14px Inter,sans-serif;margin-top:5px}.vd.on button{display:none}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;margin-top:20px}
+.four>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center}
+.four canvas{width:96px;height:88px}.four p{margin-top:3px;color:var(--mut);font-size:15.5px;line-height:1.45}
+
+.trio{margin-top:30px;display:grid;gap:10px}
+.trio>div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:26px;align-items:center;background:var(--paper);border-radius:16px;padding:14px 24px 14px 14px}
+.trio>.on{background:var(--rosa)}.trio canvas{width:100%;height:130px}.trio p{margin-top:5px;color:var(--mut)}.trio .on p{color:#4b2b2e}
+.parte{display:flex;align-items:center;gap:14px;font-size:clamp(23px,2.2vw,29px);margin-top:clamp(56px,7vw,96px);padding-top:28px;border-top:1px solid var(--line)}
+.parte span{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:10px;background:var(--red);color:#fff;font-size:20px}
+.parte+.s{margin-top:28px}.s{font-size:21px}
+.tres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);margin-top:64px;align-items:center}
+.tres .trio{margin:0}.tres .bar{grid-template-columns:minmax(0,1fr)}
+.sala{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;background:var(--rosa);border-radius:16px;padding:26px 32px;margin-top:24px}
+.sala .n{font-size:clamp(52px,6vw,80px);color:var(--red)}.sala p{max-width:80ch}
+.venn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center;margin-top:28px}
+.venn ul{list-style:none;margin:0;padding:0}
+.venn li{padding:12px 0;border-top:1px solid var(--line);cursor:default;color:var(--mut)}
+.venn li b{display:block;color:var(--ink)}.venn li.m b{color:var(--red)}
+.vg{transition:opacity .2s}.venn.f .vg:not(.h1){opacity:.18}
+.vk,.lt{display:none}
+.bars{margin-top:24px}
+.bar{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:6px 24px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.bar small{display:block;font-size:14px;line-height:1.4;color:var(--mut)}
+.bar i{display:flex;align-items:center;justify-content:flex-end;height:38px;border-radius:0 8px 8px 0;background:var(--red);color:#fff;font:700 17px "Space Grotesk",sans-serif;padding-inline:12px;white-space:nowrap}
+.bar i.g{background:#6b645d}.bar i.b{background:var(--ink)}
+.dupla{margin-top:26px}.dupla p{color:var(--mut);margin-top:4px;min-height:3.2em}.conc{margin-top:12px}
+.conc .bar{grid-template-columns:104px minmax(0,1fr);gap:14px}.conc .bar>div{display:grid;grid-template-columns:minmax(0,1fr) 46px;gap:12px;align-items:center}.conc .bar b{font:700 20px "Space Grotesk",sans-serif}.conc .bar i{padding:0}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px}
+.split{gap:10px}.split>div{padding:28px;border-radius:16px}
+.split ul{list-style:none;padding:0;margin:14px 0 0;columns:2 180px;column-gap:28px}.split li{break-inside:avoid}.split li{padding:6px 0}
+.split .a{background:var(--rosa)}.split .p{background:var(--sand)}
+.idea{margin-top:28px}
+.idea ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.idea li{background:var(--paper);border-radius:14px;padding:16px;font-weight:600;line-height:1.3}
+.idea canvas{width:100%;height:104px;margin-bottom:12px}.idea .hs{display:none}
+.fo{display:flex;align-items:center;min-height:50px;margin-top:10px;border-radius:10px;padding:8px 16px;font-weight:600;gap:14px}
+.fo.m{background:linear-gradient(90deg,var(--red) 45%,#bc162618);color:#fff}
+.fo.q{background:linear-gradient(270deg,#2f3a4a 45%,#2f3a4a18);color:#fff;justify-content:flex-end;text-align:right}
+
+.gt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-top:44px}
+.seg{display:flex;background:var(--sand);border-radius:10px;padding:4px}
+.seg button{font:600 15px Inter,sans-serif;min-height:44px;border:0;background:none;color:var(--ink);padding:8px 16px;border-radius:7px;cursor:pointer}
+.seg [aria-pressed=true]{background:var(--ink);color:#fff}
+.leg{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;margin-top:18px}
+.leg span::before{content:"";display:inline-block;width:14px;height:14px;background:var(--c);margin-right:8px;vertical-align:-2px}
+#sems{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 12px;margin-top:22px}
+.sem .top{display:flex;justify-content:space-between;align-items:baseline;color:#fff;background:var(--c);padding:7px 14px;border-radius:8px}
+.sem .top .n{font-size:23px}.sem .top span{font-size:14px}
+.sem ul{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.35}
+.sem li{padding:9px 2px;border-bottom:1px solid var(--line)}
+.sem .e{color:var(--mut)}
+.mp li.c{color:#6d665f}.mp li.m,.mp li.pr{padding-inline:10px;border-radius:6px;margin-top:3px}.mp li.m{background:var(--red);color:#fff;font-weight:600}.mp li.pr{background:var(--ink);color:#fff;font-weight:600}
+.note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:72px;background:var(--rosa);border-radius:16px;overflow:hidden}
+.note>div{padding:clamp(26px,4vw,56px);align-self:center}.note figure{min-height:280px}.note figure img{position:absolute;inset:0}
+
+.lab{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) minmax(0,1fr);gap:10px 36px;padding:26px 0;border-top:1px solid var(--line)}
+.lab .code{font-size:24px;color:var(--red)}.lab p,.lab ul{color:var(--mut)}.lab ul{margin:0;padding-left:18px}
+.ph3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin-top:40px}.ph3 figure{height:clamp(200px,24vw,320px);border-radius:14px;overflow:hidden}
+
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}
+.job{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.job>span{width:64px;height:48px;background:#fff;display:grid;place-items:center;padding:6px;border-radius:6px;font:700 22px "Space Grotesk"}
+.job img{max-height:36px;object-fit:contain}.job p{margin:2px 0 0;color:var(--mut);font-size:16px}
+
+.egs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;margin-top:44px}
+.egs div{border:1px solid var(--line);border-radius:12px;padding:12px 3px 10px;text-align:center}.egs img{padding-inline:6px}
+.egs img{width:100%;height:66px;object-fit:contain}.egs small{display:block;margin-top:8px;font-size:13px;color:var(--mut)}
+
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 28px;margin-top:34px}
+.nums .n{font-size:clamp(28px,2.8vw,38px);color:var(--red);white-space:nowrap}.nums p{margin-top:4px;line-height:1.4}
+.sob{margin-top:28px;gap:20px;grid-template-columns:1.35fr 1fr 1fr}.sob .n{font-size:clamp(26px,2.4vw,32px)}.apos{margin-top:26px;color:var(--mut)}
+.inst{height:54px;width:auto;margin-bottom:22px;mix-blend-mode:multiply}
+.vid{display:block;position:relative;text-decoration:none;color:#fff;margin-top:26px}
+.vid img{width:100%;height:clamp(240px,42vw,560px);object-fit:cover}
+.vid::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#0000,#000c)}
+.vid b{position:absolute;left:24px;bottom:22px;z-index:1;display:flex;align-items:center;gap:16px;font:700 clamp(19px,2vw,26px)/1.2 "Space Grotesk"}
+.vid b::before{content:"";flex:none;width:64px;height:64px;border-radius:50%;background:var(--red) conic-gradient(from 60deg at 68% 50%,#0000 60deg,#0000 0) ;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19v26l22-13z' fill='%23fff'/%3E%3C/svg%3E")}
+.yt{margin-top:26px;aspect-ratio:16/9;background:var(--ink);border-radius:16px;overflow:hidden}.yt iframe{display:block;width:100%;height:100%;border:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 36px;margin-top:40px}
+.three>div{border-top:2px solid var(--red);padding-top:16px}
+.orgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 36px;margin-top:30px}
+.org{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px}.org img{width:84px;height:84px;border-radius:50%}
+.cargos{gap:34px 36px;margin-top:30px}@media(min-width:701px){.cargos{grid-template-columns:repeat(6,minmax(0,1fr))}.cargos>div{grid-column:span 2}.cargos>div:nth-child(n+4){grid-column:span 3}}
+.cargos .gr{font-size:15px;line-height:1.45;color:var(--mut)}.cargos .gr b{font-weight:600}
+.org .q{margin-top:8px}.org .q b{color:var(--red);font-weight:600}
+.org small{color:var(--red);font-weight:600;font-size:14px}.org p{font-size:16px;line-height:1.45;margin-top:4px}
+
+.op figure{height:clamp(240px,28vw,380px);margin-bottom:26px}
+.op .n{font-size:25px}.op figure,.two figure{border-radius:16px;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1.5px solid currentColor;border-radius:99px;padding:5px 14px;font-size:15px}
+.rows{margin-top:22px}.rows>div{border-top:1px solid var(--line);padding:16px 0}.rows p{margin-top:4px}
+.path{counter-reset:p}.path>div{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px}.path>div::before{counter-increment:p;content:counter(p);grid-row:1/3;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px "Space Grotesk"}
+
+.seats{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:clamp(3px,.5vw,7px);margin-top:36px}
+.seats i{aspect-ratio:1;border-radius:3px;box-shadow:inset 0 0 0 2px #ffffff99}
+.seats .v,.sk .v::before{background:#fff}.seats .c,.sk .c::before{background:radial-gradient(circle,var(--red) 0 30%,#fff 34%)}.seats .e,.sk .e::before{background:#ff97a1;box-shadow:none}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 36px;margin-top:22px}
+.sk .n{font-size:clamp(28px,2.8vw,38px)}section:not(.r) .sk .n{color:var(--red)}.sk p{margin-top:4px}
+.sk .x::before{content:"";display:inline-block;width:16px;height:16px;border-radius:3px;margin-right:8px;vertical-align:-2px}
+.nota{display:flex;margin-top:14px;color:var(--ink);font-weight:600;font-size:14px;line-height:1.25}.nota span{background:var(--rosa);padding:10px;border-right:3px solid #fff}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:30px}
+.cal div{border-top:3px solid var(--red);padding:20px 14px 0 0;position:relative}
+.cal div::before{content:"";position:absolute;top:-12px;left:0;width:20px;height:20px;border-radius:50%;background:var(--red)}
+.cal b{display:block;font:700 19px/1.2 "Space Grotesk"}.cal span{display:block;margin-top:6px;line-height:1.4}.cal em{font-size:14px;font-style:normal;color:var(--mut)}
+.loc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,5vw,64px);margin-top:28px;align-items:start}
+.loc ul{list-style:none;margin:10px 0 0;padding:0}.loc h4{margin-top:20px}.loc>div:last-child ul{columns:3 170px;column-gap:24px}.loc>div:last-child li{padding:4px 0 4px 20px;position:relative;break-inside:avoid}
+.loc>div:last-child li::before{content:"";position:absolute;left:1px;top:12px;width:9px;height:9px;border-radius:50%;background:var(--red)}.loc .so li::before{background:none!important;box-shadow:inset 0 0 0 2px var(--red)}
+.fora{background:var(--paper);border-radius:16px;padding:26px}.fora ul{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-top:18px}.fora b{display:block;font-size:14px;font-weight:500;color:var(--mut)}.fora li{font-weight:600}
+
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.ask{background:var(--rosa);border-radius:16px;padding:26px;margin-top:32px}
+summary{cursor:pointer}
+.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;font:600 19px/1.3 "Space Grotesk";padding:19px 44px 19px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;font-weight:500;color:var(--red)}
+.faq [open] summary::after{content:"–"}.faq details p{margin:0 0 22px}
+footer{font-size:16px}footer a{color:#fff}
+.slo{font:700 clamp(28px,3.6vw,46px)/1.05 "Space Grotesk";letter-spacing:-.02em;margin-bottom:44px}
+.gl a{display:block;padding:7px 0}
+.off{border-top:1px solid #3a3633;padding-top:20px;margin-top:40px;max-width:none}
+
+.desa .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,56px);align-items:center}
+.dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.dg a{background:var(--paper);border-radius:16px;overflow:hidden;text-decoration:none;padding-bottom:18px}
+.dg video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#EFE8DC}.dg b{display:block;font:700 20px/1.2 "Space Grotesk",sans-serif;padding:16px 16px 0}.dg span{display:block;padding:4px 16px 0;font-size:15px;line-height:1.4;color:var(--mut)}.dg a:hover b{color:var(--red)}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:1020px){
+.abre,.tres,.venn,.desa .w{grid-template-columns:minmax(0,1fr)}.venn>div{max-width:620px}.egs{grid-template-columns:repeat(4,minmax(0,1fr))}.trio>div{grid-template-columns:120px minmax(0,1fr);gap:14px}.trio canvas{height:100px}
+nav{display:none}.menu{display:block;position:relative}
+.menu summary{list-style:none;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;border-radius:8px;background:var(--sand)}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:56px;background:#fff;box-shadow:0 14px 40px #0004;width:240px;padding:8px}
+.menu a{display:block;padding:12px 14px;text-decoration:none;font-weight:500}
+header .w{gap:10px}.fluxo h3{font-size:15.5px}.fluxo span{font-size:14px;line-height:1.4}.fluxo button{padding-right:8px}.stage{height:380px}
+#sems{grid-template-columns:repeat(2,minmax(0,1fr))}
+.facts .w{grid-template-columns:repeat(3,minmax(0,1fr))}
+.orgs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lab{grid-template-columns:minmax(0,150px) minmax(0,1fr)}.lab ul{grid-column:2}
+}
+@media(max-width:700px){
+body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}header .btn{padding:8px 14px}.brand{font-size:14px}.fo.m{background:linear-gradient(90deg,var(--red) 75%,#bc162640)}.fo.q{background:linear-gradient(270deg,#2f3a4a 85%,#2f3a4a40)}
+.two,.venn,.split,.loc,.note,.jobs,.three,.orgs,.faq,.lab{grid-template-columns:minmax(0,1fr)}
+.lab ul{grid-column:1}
+.hero .w{display:block;min-height:0;padding:0}.hero .t{width:auto;padding:36px 20px 8px}
+#cut{position:static;width:100%;height:350px}
+.facts .w{grid-template-columns:repeat(2,minmax(0,1fr))}
+.make{display:flex;flex-direction:column}.stage{order:-1;height:240px;position:sticky;top:76px;z-index:2;margin-bottom:22px}
+.fluxo{grid-template-columns:minmax(0,1fr);margin:0}.fluxo button{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;padding:0 0 30px}.fluxo i{grid-row:1/3}.fluxo h3{font-size:18px;align-self:end}.fluxo span{font-size:15.5px}
+.fluxo li:not(:last-child)::before{left:22px;right:auto;top:54px;bottom:14px;width:4px;height:auto}.fluxo li:not(:last-child)::after{left:15px;right:auto;top:auto;bottom:4px;width:18px;height:14px;clip-path:polygon(0 0,100% 0,50% 100%)}
+.dg{grid-template-columns:minmax(0,1fr)}.dg a{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:1fr 1fr;padding:0}.dg video{grid-row:1/3;height:112px;aspect-ratio:auto}.dg b{align-self:end}
+.sala{grid-template-columns:minmax(0,1fr);padding:22px}.vids{justify-content:center}
+.four{grid-template-columns:minmax(0,1fr);gap:16px}.loc>div:last-child ul{columns:2 120px}.trio>div{grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px}.trio canvas{height:96px}
+.bar{grid-template-columns:minmax(0,1fr)}.conc .bar{grid-template-columns:88px minmax(0,1fr)}.dupla p{min-height:0}
+.vg{display:none}.lt{display:block}.vk{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;margin-right:9px}
+.idea ol{gap:5px}.idea li{padding:10px 4px;font-size:13px;text-align:center}.idea canvas{height:52px;margin-bottom:6px}.idea .hl{display:none}.idea .hs{display:inline}
+.ph3{grid-template-columns:1fr 1fr}.ph3 figure:first-child{grid-column:1/-1}.ph3 figcaption{font-size:13px;left:0;line-height:1.3}
+.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.seats{grid-template-columns:repeat(12,minmax(0,1fr))}.sk{grid-template-columns:minmax(0,1fr)}
+.cal{grid-template-columns:minmax(0,1fr)}.cal div{border-top:0;border-left:3px solid var(--red);padding:0 0 22px 24px}.cal div::before{top:2px;left:-12px}
+.sem ul{font-size:14px}.sem li{padding:8px 6px}.sem .top{padding:9px 8px;flex-wrap:wrap}
+.seg{width:100%}.seg button{flex:1;padding:8px}
+}
+/* páginas dos desafios: base comum */
+:root{--palco:#EFE8DC}
+[hidden]{display:none!important}
+.btn{border:0;justify-content:center;font:600 16.5px Inter,sans-serif;cursor:pointer}
+.jogo h2,.capa h2,.lista3 h2,.mais h2{max-width:none}
+.volta{margin:0 0 18px;font-size:15px;font-weight:600}.volta a{display:inline-block;padding:8px 0;color:var(--red)}
+.uni .btn.o:hover,.fala .btn.o:hover{background:var(--sand)}
+.jogo{background:var(--paper);padding-block:clamp(48px,6vw,84px)}
+.fala{margin-top:18px;background:#fff;border-radius:14px;padding:18px 22px;min-height:66px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.fala p{margin:0;flex:1 1 320px;max-width:80ch}.fala.bom{background:var(--rosa)}
+@media(max-width:700px){.fim{grid-template-columns:minmax(0,1fr)!important}.fala .btn{width:100%}}
+.fim{margin-top:36px;background:var(--red);color:#fff;border-radius:16px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.uni{background:#fff;color:var(--ink);border-radius:14px;padding:22px 24px;align-self:start}
+.uni h3{color:var(--red);font-size:23px;margin-top:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.jogo{padding-block:clamp(28px,4vw,56px)}
+.fases{list-style:none;display:flex;gap:8px;margin:0 0 22px;padding:0;flex-wrap:wrap}
+.fases li{padding:6px 14px;border-radius:8px;background:#fff;color:var(--mut);font:600 15px "Space Grotesk",sans-serif}
+.fases .on{background:var(--red);color:#fff}.fases .ok{background:var(--rosa);color:var(--red)}
+.mesa{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:12px;margin-top:24px}
+.torno{background:var(--palco);border-radius:16px;overflow:hidden;position:relative}
+.torno canvas{width:100%;height:100%;min-height:340px}
+.conta{position:absolute;left:16px;top:14px;font:600 16px "Space Grotesk",sans-serif}
+.lupas{display:grid;gap:12px}
+.lupa{background:#fff;border-radius:16px;overflow:hidden}.lupa canvas{width:100%;height:122px}
+.lupa p{margin:0;padding:8px 16px 12px;font-size:14px;line-height:1.35;color:var(--mut)}.lupa b{display:block;color:var(--ink);font:700 16px "Space Grotesk",sans-serif}
+.painel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:16px 40px;align-items:end;background:#fff;border-radius:16px;padding:20px 24px;margin-top:12px}
+.reg label{display:flex;justify-content:space-between;gap:12px;font:700 17px "Space Grotesk",sans-serif}.reg output{color:var(--red);white-space:nowrap}
+.reg input{width:100%;height:44px;margin:0;accent-color:var(--red);cursor:pointer}.reg small{display:block;font-size:14px;line-height:1.4;color:var(--mut)}
+.reg input:disabled{cursor:not-allowed;opacity:.45}
+.btn:disabled{background:var(--cinza);color:var(--mut);cursor:default}
+.metas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.metas.d{grid-template-columns:repeat(2,minmax(0,1fr))}
+.meta{background:#fff;border-radius:14px;padding:14px 18px}.meta .n{font-size:26px;margin-top:4px}
+.meta span{display:block;font-size:14.5px;line-height:1.4;color:var(--mut)}.meta em{font:600 14.5px "Space Grotesk",sans-serif;color:var(--red)}
+.meta.ok{background:var(--rosa)}.meta.nao{box-shadow:inset 0 0 0 2px var(--red)}
+.barra{height:10px;margin:8px 0;border-radius:5px;background:var(--line);position:relative}.barra i{display:block;height:100%;border-radius:5px;background:#6d665f}.nao .barra i{background:var(--red)}
+.barra::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.perg{background:#fff;border-radius:16px;padding:22px 24px 24px;margin-top:12px}.perg h2{font-size:clamp(21px,2vw,26px)}.perg p{color:var(--mut)}
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.op{font:600 16.5px/1.4 Inter,sans-serif;text-align:left;color:inherit;background:var(--paper);border:0;border-radius:12px;box-shadow:inset 0 0 0 2px var(--line);padding:16px 18px;cursor:pointer;min-height:56px}
+.op:hover:enabled{box-shadow:inset 0 0 0 2px var(--red)}.op:disabled{cursor:default;color:var(--mut)}.op.minha{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}.op.certa{background:var(--rosa);box-shadow:inset 0 0 0 2px var(--red);color:var(--ink)}
+.op.certa::after{content:"Resposta certa";display:block;margin-top:6px;font-size:14px;color:var(--red)}
+.uni dl{margin:18px 0 0}.uni dt{font:700 16px "Space Grotesk",sans-serif}.uni dd{margin:2px 0 12px;font-size:15px;line-height:1.45;color:var(--mut)}
+.fim ul{margin:18px 0 0;padding-left:20px}.fim li{margin-top:8px}
+@media(max-width:900px){.mesa{grid-template-columns:minmax(0,1fr)}.torno canvas{min-height:0;height:250px}.lupas{grid-template-columns:repeat(2,minmax(0,1fr))}.lupa p{padding-inline:12px}.painel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.painel .btn{grid-column:1/-1}}
+@media(max-width:700px){.painel{grid-template-columns:minmax(0,1fr);padding:18px}.metas,.metas.d,.ops{grid-template-columns:minmax(0,1fr)}.meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px}.meta .n{grid-column:2;grid-row:1;font-size:22px;align-self:center;margin:0}.meta .barra,.meta span:last-child{grid-column:1/-1}.meta span:last-child{white-space:normal}.fases li{padding:5px 10px;font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="brand" href="index.html"><img src="img/icon-light-hi.png" alt="" width="39" height="42"><span>DESCUBRA<b>MANUFATURA</b></span></a>
+<nav aria-label="Seções"><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#campus">Campus</a><a href="index.html#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></nav>
+<a class="btn" href="index.html#como-entrar" aria-label="Como ingressar"><i>Como ingressar</i><u>Ingressar</u></a>
+<details class="menu"><summary>Menu</summary><div><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar engenharias</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#egressos">Egressos</a><a href="index.html#campus">Campus</a><a href="index.html#oportunidades">IC e intercâmbio</a><a href="index.html#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></div></details>
+</div></header>
+<main><section class="jogo"><div class="w">
+<p class="volta"><a href="desafios-de-manufatura.html">← Todos os desafios</a></p>
+<ol class="fases" id="fases"></ol>
+<h1 id="tit" style="font-size:clamp(28px,3.3vw,42px)"></h1><p id="sub" style="max-width:76ch"></p>
+<div class="mesa"><div class="torno"><canvas id="torno" role="img" aria-label="Torno: a barra de aço gira presa na placa e a ferramenta avança, retirando uma camada de metal."></canvas><div class="conta" id="conta"></div></div>
+<div class="lupas"><div class="lupa"><canvas id="ponta" role="img" aria-label="Ponta da ferramenta ampliada"></canvas><p><b>Ponta da ferramenta</b><span id="tponta"></span></p></div>
+<div class="lupa"><canvas id="pele" role="img" aria-label="Superfície da peça ampliada"></canvas><p><b>Superfície da peça</b><span id="tpele"></span></p></div></div></div>
+<div class="perg" id="perg"><h2 id="q"></h2><p>Qual é o seu palpite?</p><div class="ops" id="ops"></div></div>
+<div class="painel" id="painel" hidden><div class="reg"><label for="v">Velocidade de corte<output id="ov" for="v"></output></label><input type="range" id="v" min="60" max="260" step="5"><small id="hv"></small></div>
+<div class="reg"><label for="f">Avanço<output id="of" for="f"></output></label><input type="range" id="f" min="0.05" max="0.35" step="0.01"><small id="hf"></small></div>
+<button class="btn" id="vai" type="button">Usinar</button></div>
+<div class="metas" id="metas"></div>
+<div class="fala" id="fala"><p id="msg" aria-live="polite"></p><button class="btn" id="prox" type="button" hidden>Próxima etapa</button></div>
+<div class="fim" id="fim" hidden tabindex="-1"><div><h2>Pedido entregue: 100 eixos</h2><p id="res"></p>
+<ul><li>Cortar mais rápido encurta o tempo de cada peça, mas o calor gasta a ponta muito mais cedo.</li><li>Avançar mais rápido também economiza tempo, mas deixa sulcos maiores na superfície.</li><li>A melhor regulagem não é a mais rápida nem a mais lenta. Ela depende do pedido.</li></ul></div>
+<div class="uni"><p style="margin:0">Na graduação, você vê isso em</p><h3>Usinagem</h3><p>Disciplina do 6º semestre de Engenharia de Manufatura na Unicamp. A ementa inclui a escolha da ferramenta e das condições de usinagem, além de programação CNC.</p>
+<div class="btns"><a class="btn" href="index.html#como-entrar">Ver como ingressar</a><button class="btn o" id="denovo" type="button">Jogar de novo</button></div></div></div>
+<p class="src">Simulação simplificada: os valores do material, da ferramenta e do pedido são ilustrativos.</p>
+</div></section></main>
+<footer class="k"><div class="w"><div class="slo">Projete. Fabrique. Transforme.</div><div class="two">
+<div class="gl"><h3>Guias</h3><a href="engenharias-da-unicamp.html">Engenharias da Unicamp: lista de cursos</a><a href="engenharia-de-producao-unicamp.html">Engenharia de Produção na Unicamp</a><a href="o-que-faz-engenheiro-de-manufatura.html">O que faz um engenheiro de manufatura</a><a href="engenharia-de-manufatura-ou-producao.html">Manufatura ou Produção: qual a diferença</a><a href="vestibular-unicamp-engenharia-de-manufatura.html">Vestibular Unicamp: vagas e concorrência</a><a href="estudar-na-fca-unicamp-limeira.html">Como é estudar na FCA em Limeira</a></div>
+<div><h3>Fontes principais</h3><p>Projeto Pedagógico do Curso de Engenharia de Manufatura (PPC 2023, FCA Unicamp), Comvest (Manual do Ingresso 2027), site da FCA, Novo CAGED, Vagas.com e editais da PRP, DERI e DEAPE. Números mudam com o tempo: confira sempre as fontes oficiais.</p><p><a href="fontes.html">Ver todas as fontes e links oficiais</a></p><p>Fotos do campus: FCA Unicamp. Fotos com crédito indicado: Unsplash.</p><p>Instagram: <a href="https://www.instagram.com/descubramanufatura/">@descubramanufatura</a></p></div></div>
+<p class="off">O Descubra Manufatura é um projeto de divulgação independente e não é um site oficial da Unicamp ou da FCA.</p></div></footer>
+
+<script>
+{const mn=document.querySelector('.menu');mn.addEventListener('click',e=>{if(e.target.closest('a'))mn.open=false})}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const K='#141414',R='#BC1626',RD='#8E0E1B',AL='#d9dcdf',AL2='#a9aeb3',TAU=Math.PI*2;
+const lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),num=(x,c)=>x.toFixed(c).replace('.',',');
+
+// ---------- modelo: eixo de aço de 50 x 200 mm, ponta com raio de 0,8 mm ----------
+const conta=(V,f)=>{const tc=Math.PI*50*200/(1000*V*f),vida=(300/V)**4,pcs=Math.floor(vida/tc);
+ const ra=f*f/(32*.8)*1000+(V<90?(90-V)*.03:0); // abaixo de 90 m/min o aço gruda na ponta e piora o acabamento
+ const pontas=pcs?Math.ceil(100/pcs):Infinity,total=100*(tc+.5)+(pontas-1)*2; // 0,5 min para trocar a peça e 2 min para trocar a ponta
+ return{tc,vida,pcs,ra,pontas,total}};
+const M={
+ pecas:{n:'Peças com a mesma ponta',m:'Pelo menos 8',v:r=>String(r.pcs),q:r=>r.pcs/8,ok:r=>r.pcs>=8},
+ tempo1:{n:'Tempo de corte por peça',m:'Até 1,1 minuto',q:r=>r.tc/1.1,v:r=>num(r.tc,2)+' min',ok:r=>r.tc<=1.1},
+ fino:{n:'Rugosidade (Ra)',m:'Até 0,8 µm',q:r=>r.ra/.8,v:r=>num(r.ra,2)+' µm',ok:r=>r.ra<=.8},
+ tempo2:{n:'Tempo de corte por peça',m:'Até 2 minutos',q:r=>r.tc/2,v:r=>num(r.tc,2)+' min',ok:r=>r.tc<=2},
+ medio:{n:'Rugosidade (Ra)',m:'Até 1,6 µm',q:r=>r.ra/1.6,v:r=>num(r.ra,2)+' µm',ok:r=>r.ra<=1.6},
+ pontas:{n:'Pontas gastas no lote',m:'Até 8',q:r=>r.pontas/8,v:r=>isFinite(r.pontas)?String(r.pontas):'Não termina',ok:r=>r.pontas<=8},
+ total:{n:'Tempo do lote inteiro',m:'Até 3 horas',q:r=>r.total/180,v:r=>isFinite(r.total)?Math.floor(Math.round(r.total)/60)+' h '+String(Math.round(r.total)%60).padStart(2,'0')+' min':'Não termina',ok:r=>r.total<=180}};
+const fases=[
+ {n:'Velocidade',t:'Quão rápido a peça deve girar?',s:'No torno, a peça gira e a ferramenta tira uma camada de metal. A primeira escolha é a velocidade de corte.',base:[120,.2],demo:[240,.2],
+  q:'Se a peça girar duas vezes mais rápido, o que acontece com a ponta da ferramenta?',
+  ops:['Dura o mesmo, porque a camada retirada é igual.','Dura bem menos, porque esquenta mais.','Dura mais, porque cada peça termina antes.'],certa:1,
+  porque:'O corte rápido esquenta muito a ponta. Neste exemplo, a 120 m/min ela faz 29 peças. A 240 m/min, faz só 3. O cavaco azul é sinal desse calor.',bota:'Escolher a velocidade',
+  tarefa:'Cada peça pode levar até 1,1 minuto, e a mesma ponta precisa fazer pelo menos 8. Rápido demais gasta a ponta, devagar demais atrasa. Encontre o meio-termo.',v:90,f:.2,trava:'f',metas:['pecas','tempo1'],
+  bom:'Boa escolha: rápido o bastante para o prazo, sem queimar a ponta antes da hora.',
+  erro:r=>!M.tempo1.ok(r)?'A ponta aguenta bem, mas cada peça demora demais. O que falta é velocidade.':'O prazo está folgado, mas o calor gasta a ponta cedo demais.'},
+ {n:'Avanço',t:'E quão rápido a ferramenta deve andar?',s:'Avanço é quanto a ferramenta anda a cada volta da peça. A ponta deixa um sulco a cada volta, como o de um disco de vinil.',base:[150,.14],demo:[150,.28],
+  q:'Se o avanço dobrar, como fica a superfície da peça?',
+  ops:['Mais lisa, porque a ferramenta passa menos tempo na peça.','Igual, porque a ponta é a mesma.','Bem mais áspera, porque os sulcos ficam mais afastados e mais altos.'],certa:2,
+  porque:'Com o dobro do avanço, os sulcos ficam quatro vezes mais altos. A altura cresce com o quadrado do avanço.',bota:'Escolher o avanço',
+  tarefa:'Este eixo gira dentro de um rolamento e precisa sair liso, com rugosidade de até 0,8 µm. Só que um avanço pequeno demais também demora, e cada peça pode levar até 2 minutos.',v:150,f:.25,trava:'v',metas:['fino','tempo2'],
+  bom:'Boa! A superfície ficou lisa, e você não perdeu tempo com um avanço menor do que o necessário.',
+  erro:r=>!M.fino.ok(r)?'Os sulcos passam da linha vermelha. O rolamento não aceita essa superfície.':'Está mais liso do que o pedido, e isso custa tempo.'},
+ {n:'O pedido',t:'Agora o pedido é seu: 100 eixos',s:'O cliente aceita rugosidade de até 1,6 µm. Você tem 8 pontas no armário e 3 horas para entregar o lote. Agora os dois ajustes são seus.',base:[150,.1],
+  q:'Por qual ajuste faz mais sentido começar?',
+  ops:['Pelo avanço: uso o maior que o acabamento permite.','Pela velocidade: coloco a máxima para ganhar tempo.','Pelos dois no mínimo, para não errar.'],certa:0,
+  porque:'O acabamento depende quase só do avanço, então ele define o limite. O maior avanço permitido economiza tempo e gasta menos a ponta do que acelerar. Depois você acerta a velocidade.',bota:'Regular o torno',
+  tarefa:'Primeiro leve o avanço até perto do limite de rugosidade. Depois ajuste a velocidade para caber nas 8 pontas e nas 3 horas.',v:200,f:.1,metas:['medio','pontas','total'],bom:'',
+  erro:r=>!M.medio.ok(r)?(r.ra>1.6&&V()<90&&F()<=.2?'Devagar demais, o aço gruda na ponta e estraga a superfície.':'O avanço passou do limite: a superfície ficou áspera para o cliente.'):F()<.19?'O acabamento ainda tem folga. O avanço pode crescer.':!M.pontas.ok(r)?'O avanço está bom. Agora a velocidade está gastando pontas demais.':'O avanço está bom. Agora falta velocidade para entregar em 3 horas.'}];
+
+// ---------- desenhos ----------
+let c;
+const cor=(f,s=K,w=2.2)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin=c.lineCap='round';c.stroke()}};
+const cx=(x,y,w,h,r,f,s,l)=>{c.beginPath();c.roundRect(x,y,w,h,r);cor(f,s,l)};
+const ajusta=el=>{const q=Math.min(devicePixelRatio||1,2),b=el.getBoundingClientRect(),w=Math.round(b.width*q),h=Math.round(b.height*q);if(b.width&&(el.width!==w||el.height!==h)){el.width=w;el.height=h}
+ c=el.getContext('2d');c.setTransform(q,0,0,q,0,0);c.clearRect(0,0,b.width,b.height);return[b.width,b.height]};
+// cavaco de aço: prateado devagar, dourado e depois azul conforme esquenta
+const cavaco=V=>V<120?'#8b9197':V<175?'#b98a2c':'#2f5aa8';
+const torno=(V,f,giro,k,corta,gasto)=>{const[W,H]=ajusta($('torno'));if(!W)return;const u=Math.min(W/760,H/360),y=H*.47,r=54*u,r2=44*u,x0=150*u,x1=W-96*u,xf=x1-6*u-(x1-x0-34*u)*k;
+ // barramento
+ cx(-10,H-64*u,W+20,80*u,0,'#4a4644',K,2);c.fillStyle='#2a2623';c.fillRect(0,H-36*u,W,40*u);
+ // cabeçote e placa
+ cx(-12,y-112*u,92*u,H-64*u-y+112*u,8,R,K,2.4);cx(80*u,y-88*u,44*u,176*u,6,AL2,K,2.4);
+ for(let i=0;i<3;i++){const a=giro+i*TAU/3,yy=Math.sin(a)*66*u;if(Math.cos(a)>-.3)cx(116*u,y+yy-13*u,40*u,26*u,3,'#6d747a',K,2)}
+ // peça: parte já torneada (direita) e parte bruta (esquerda)
+ const g=c.createLinearGradient(0,y-r,0,y+r);g.addColorStop(0,'#a7acb1');g.addColorStop(.35,'#f3f4f5');g.addColorStop(1,'#868c92');
+ const b=c.createLinearGradient(0,y-r,0,y+r);b.addColorStop(0,'#6b6561');b.addColorStop(.35,'#a39b94');b.addColorStop(1,'#4d4845');
+ if(xf<x1){cx(xf,y-r2,x1-xf,r2*2,2,g,K,2.2);c.save();c.beginPath();c.rect(xf,y-r2,x1-xf,r2*2);c.clip();const p=Math.max(3.2,f*46)*u;c.strokeStyle=`rgba(20,20,20,${lim(f*1.3,.08,.4)})`;c.lineWidth=1.2;for(let x=x1+(giro/TAU%1)*p;x>xf-p;x-=p){c.beginPath();c.moveTo(x,y-r2);c.lineTo(x-p*.5,y+r2);c.stroke()}c.restore()}
+ if(xf>x0)cx(x0,y-r,xf-x0,r*2,2,b,K,2.2);
+ c.save();c.beginPath();c.rect(x0,y-r2,x1-x0,r2*2);c.clip();c.fillStyle='rgba(255,255,255,.3)';const ym=y+Math.sin(giro)*r2*.9;if(Math.cos(giro)>0)c.fillRect(x0+6,ym-2.5*u,x1-x0-12,5*u);c.restore();
+ // contraponta
+ c.beginPath();c.moveTo(x1,y);c.lineTo(x1+30*u,y-15*u);c.lineTo(x1+30*u,y+15*u);c.closePath();cor('#6d747a',K,2);cx(x1+30*u,y-36*u,90*u,H-64*u-y+36*u,6,R,K,2.4);
+ // ferramenta
+ const sy=y+r2+(k>0||corta?0:22*u),tx=xf;cx(tx-8*u,sy+22*u,30*u,H-64*u-sy-22*u,3,'#2a2725',K,2);cx(tx-26*u,H-96*u,76*u,34*u,4,RD,K,2.2);
+ c.beginPath();c.moveTo(tx-2*u,sy+gasto*5*u);c.lineTo(tx+28*u,sy+10*u);c.lineTo(tx+20*u,sy+34*u);c.lineTo(tx-9*u,sy+26*u);c.closePath();cor('#d8a92f',K,2);
+ if(corta){const cc=cavaco(V);for(let i=0;i<11;i++){const a=(giro*.11+i/11)%1,q=i*2.4%1;c.globalAlpha=1-a*.85;c.beginPath();c.arc(tx-(12+q*90*a+22*a)*u,sy+(4+a*66)*u-(q*36*a)*u,(4+q*4)*u,a*8+i,a*8+i+4.4);cor(null,cc,2.6*u+.8)}c.globalAlpha=1;
+  if(V>=175){c.beginPath();c.arc(tx-1,sy,9*u,0,TAU);c.fillStyle='rgba(232,52,68,.4)';c.fill()}}};
+const ponta=(V,g)=>{const[W,H]=ajusta($('ponta'));if(!W)return;c.fillStyle='#EFE8DC';c.fillRect(0,0,W,H);const x=W*.5,s=H/122;
+ // contorno da pastilha: o canto superior esquerdo recua com o desgaste
+ c.beginPath();c.moveTo(x-58*s+g*4*s,30*s+g*34*s);c.quadraticCurveTo(x-52*s+g*2*s,24*s+g*14*s,x-40*s+g*34*s,24*s);c.lineTo(x+92*s,24*s);c.lineTo(x+70*s,H+10);c.lineTo(x-34*s,H+10);c.closePath();cor('#d8a92f',K,2.6);
+ if(g>.02){c.beginPath();c.moveTo(x-58*s+g*4*s,30*s+g*34*s);c.quadraticCurveTo(x-52*s+g*2*s,24*s+g*14*s,x-40*s+g*34*s,24*s);c.lineTo(x-30*s+g*46*s,24*s);c.quadraticCurveTo(x-34*s+g*20*s,34*s+g*20*s,x-52*s+g*6*s,44*s+g*36*s);c.closePath();cor(g>.95?R:'#6b5a3a',null)}
+ if(V<90){c.beginPath();c.arc(x-50*s,28*s,9*s,0,TAU);cor(AL2,K,2)}
+ c.beginPath();c.arc(x+34*s,74*s,15*s,0,TAU);cor('#EFE8DC',K,2.4)};
+const pele=(f,V,ra,max)=>{const[W,H]=ajusta($('pele'));if(!W)return;c.fillStyle='#EFE8DC';c.fillRect(0,0,W,H);const p=f*190,esc=26,h=ra*esc,by=H*.8,lx=max?by-max*esc:0;
+ c.beginPath();c.moveTo(-5,H+5);for(let x=-p;x<=W+p;x+=2){const q=((x%p)+p)%p/p*2-1;const aspero=V<90?Math.sin(x*1.7)*Math.sin(x*.61)*(90-V)*.16:0;c.lineTo(x,by-Math.min(h,H)*q*q+aspero)}c.lineTo(W+5,H+5);c.closePath();cor(AL,K,2.4);
+ if(max){c.setLineDash([7,6]);c.beginPath();c.moveTo(0,lx);c.lineTo(W,lx);cor(null,R,2);c.setLineDash([])}};
+
+// ---------- jogo: cada etapa tem uma previsão e depois uma decisão ----------
+let fi=0,giro=0,k=0,gasto=0,roda=null,modo='prever',visivel=true;
+const V=()=>+$('v').value,F=()=>+$('f').value,suave=still?'auto':'smooth';
+const limite=()=>fi===1?.8:fi===2?1.6:0;
+const cumpre=()=>{const r=conta(V(),F());return fases[fi].metas.every(m=>M[m].ok(r))};
+const metas=()=>{const l=fases[fi].metas,r=conta(V(),F());$('metas').className='metas'+(l.length<3?' d':'');
+ $('metas').innerHTML=l.map(m=>{const x=M[m],o=x.ok(r),q=Math.min(100,x.q(r)*50)||100;return`<div class="meta ${o?'ok':'nao'}"><span>${x.n}</span><div class="n">${x.v(r)}</div><div class="barra"><i style="width:${q}%"></i></div><span>${x.m} <em>${o?'Dentro da meta':'Fora da meta'}</em></span></div>`}).join('')};
+const textos=()=>{const v=V(),f=F(),d=modo==='decidir';$('ov').textContent=v+' m/min';$('of').textContent=num(f,2)+' mm por volta';
+ $('hv').textContent=d&&fases[fi].trava==='v'?'Fixa nesta etapa.':`A peça gira a ${Math.round(1000*v/(Math.PI*50))} voltas por minuto.`;$('hf').textContent=d&&fases[fi].trava==='f'?'Fixo nesta etapa.':'Quanto a ferramenta anda a cada volta da peça.';
+ $('tponta').textContent=gasto>.95?'Gasta: hora de trocar':gasto>.4?'Começando a gastar':v<90?'O aço gruda nela':'Afiada';
+ $('tpele').textContent=(f<.12?'Sulcos bem pequenos':f<.21?'Sulcos médios':'Sulcos altos')+(limite()&&d?'. A linha vermelha é o limite.':'.')};
+const desenha=()=>{const v=V(),f=F();torno(v,f,giro,k,!!roda&&k<1,gasto);ponta(v,gasto);pele(f,v,conta(v,f).ra,modo==='decidir'?limite():0)};
+const diz=(t,b)=>{if($('msg').textContent!==t)$('msg').textContent=t;$('fala').classList.toggle('bom',!!b)};
+const segue=t=>{$('prox').textContent=t;$('prox').hidden=false;$('prox').focus({preventScroll:true});if(innerWidth<900)$('fala').scrollIntoView({block:'center',behavior:suave})};
+// liga a animação e chama fim quando ela termina
+const usina=(n,ciclos,fim)=>{const r=conta(V(),F());k=0;gasto=0;roda={r,t:0,dur:4.2,n,ciclos,fim};$('v').disabled=$('f').disabled=$('vai').disabled=true;
+ if(innerWidth<900)document.querySelector('.mesa').scrollIntoView({block:'start',behavior:suave});if(still)termina()};
+const termina=()=>{const x=roda;roda=null;k=1;gasto=x.ciclos>1?.6:lim(x.n/Math.max(x.r.pcs,.5));$('conta').textContent=`${x.n} peças`;textos();desenha();x.fim(x.r)};
+
+const etapa=i=>{fi=i;modo='prever';const x=fases[i];k=0;gasto=0;roda=null;$('v').value=x.base[0];$('f').value=x.base[1];
+ $('fases').innerHTML=fases.map((y,j)=>`<li class="${j===i?'on':j<i?'ok':''}"${j===i?' aria-current="step"':''}>${j+1}. ${y.n}</li>`).join('');
+ $('tit').textContent=x.t;$('sub').textContent=x.s;$('conta').textContent='';$('prox').hidden=$('fim').hidden=$('painel').hidden=$('metas').hidden=$('fala').hidden=true;$('perg').hidden=false;
+ $('q').textContent=x.q;$('ops').innerHTML=x.ops.map((o,j)=>`<button type="button" class="op" data-j="${j}">${o}</button>`).join('');textos();desenha()};
+$('ops').addEventListener('click',e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;const x=fases[fi],j=+b.dataset.j,ok=j===x.certa;
+ [...$('ops').children].forEach(o=>o.disabled=true);b.classList.add('minha');
+ const mostra=()=>{$('ops').children[x.certa].classList.add('certa');$('fala').hidden=false;diz((ok?'Isso mesmo. ':'Não é bem assim. ')+x.porque,ok);segue(x.bota)};
+ if(!x.demo){mostra();return}
+ $('fala').hidden=false;diz('Veja o que acontece no torno...');$('v').value=x.demo[0];$('f').value=x.demo[1];usina(Math.max(2,Math.min(conta(...x.demo).pcs,12)),1,mostra)});
+const decidir=()=>{modo='decidir';const x=fases[fi];k=0;gasto=0;$('conta').textContent='';$('v').value=x.v;$('f').value=x.f;$('perg').hidden=true;$('prox').hidden=true;$('painel').hidden=$('metas').hidden=$('fala').hidden=false;
+ $('v').disabled=x.trava==='v';$('f').disabled=x.trava==='f';$('sub').textContent=x.tarefa;muda();$('tit').scrollIntoView({block:'start',behavior:suave})};
+const muda=()=>{if(roda||modo!=='decidir')return;k=0;gasto=0;metas();textos();desenha();const ok=cumpre();$('vai').disabled=!ok;diz(ok?'Tudo dentro da meta. Pode usinar.':fases[fi].erro(conta(V(),F())),ok)};
+$('v').addEventListener('input',muda);$('f').addEventListener('input',muda);
+$('vai').addEventListener('click',()=>{if(roda||!cumpre())return;diz('Usinando...');
+ usina(fi===2?100:Math.min(conta(V(),F()).pcs,12),fi===2?conta(V(),F()).pontas:1,r=>{
+  if(fi<2){diz(fases[fi].bom,true);modo='feito';segue('Próxima etapa');return}
+  modo='feito';$('fala').hidden=true;$('res').textContent=`Você usou ${V()} m/min e ${num(F(),2)} mm por volta. O lote levou ${M.total.v(r)} e gastou ${r.pontas} pontas, com rugosidade de ${num(r.ra,2)} µm.`;$('fim').hidden=false;$('fim').focus({preventScroll:true});$('fim').scrollIntoView({block:'start',behavior:suave})})});
+$('prox').addEventListener('click',()=>{if(modo==='prever')decidir();else{etapa(fi+1);$('fases').scrollIntoView({block:'start',behavior:suave})}});
+$('denovo').addEventListener('click',()=>{etapa(0);scrollTo({top:0,behavior:suave})});
+
+etapa(0);
+const ro=new ResizeObserver(desenha);for(const i of['torno','ponta','pele'])ro.observe($(i));
+const io=new IntersectionObserver(e=>{visivel=e[0].isIntersecting});io.observe($('torno'));
+if(!still){let u=0;const passo=a=>{const dt=Math.min(.05,(a-u)/1000);u=a;if(modo!=='feito')giro+=dt*V()*.075;
+ if(roda){roda.t+=dt;const x=roda,p=lim(x.t/x.dur);k=p*4%1;gasto=x.ciclos>1?(p*x.ciclos%1)*.98:lim(p*x.n/Math.max(x.r.pcs,.5));
+  const q=Math.max(1,Math.round(p*x.n));$('conta').textContent=`${q} ${q>1?'peças':'peça'}`;textos();if(p>=1)termina()}
+ if(visivel)desenha();requestAnimationFrame(passo)};requestAnimationFrame(passo)}
+}
+</script>
+<!-- ga:start -->
+<style>#ck{position:fixed;left:16px;bottom:16px;z-index:60;max-width:340px;background:#0C0C0C;color:#e8e2da;font:14px/1.45 Inter,system-ui,sans-serif;padding:14px 16px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.25)}#ck p{margin:0 0 10px}#ck div{display:flex;gap:8px}#ck button{font:600 13.5px Inter,system-ui,sans-serif;border-radius:999px;padding:7px 16px;cursor:pointer;border:1px solid rgba(255,255,255,.25)}#ck .a{background:#BC1626;border-color:#BC1626;color:#fff}#ck .r{background:transparent;color:#fff}#ck button:focus-visible{outline:2px solid #E83444;outline-offset:2px}@media(max-width:520px){#ck{left:10px;right:10px;bottom:10px;max-width:none}}</style>
+<script>
+(function(){if(location.hostname!=='descubramanufatura.github.io')return;
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;
+var k='dm-consent',c=null;try{c=localStorage.getItem(k)}catch(e){}
+gtag('consent','default',{analytics_storage:c==='yes'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-Z4VKFEJXKD');
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-Z4VKFEJXKD';document.head.appendChild(s);
+if(c)return;
+var b=document.createElement('div');b.id='ck';b.setAttribute('role','region');b.setAttribute('aria-label','Aviso de cookies');
+b.innerHTML='<p>Usamos cookies do Google Analytics só para contar as visitas e melhorar o site.</p><div><button class="a" type="button">Aceitar</button><button class="r" type="button">Recusar</button></div>';
+function done(v){try{localStorage.setItem(k,v)}catch(e){}if(v==='yes')gtag('consent','update',{analytics_storage:'granted'});b.remove()}
+b.querySelector('.a').onclick=function(){done('yes')};b.querySelector('.r').onclick=function(){done('no')};
+document.body.appendChild(b)})();
+</script>
+<!-- ga:end -->
+</body>
+</html>

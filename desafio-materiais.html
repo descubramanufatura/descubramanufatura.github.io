@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- seo:start -->
+<title>Desafio de Materiais: de que fazer uma bicicleta? | Descubra Manufatura</title>
+<meta name="description" content="Compare aço, alumínio, titânio e fibra de carbono, ajuste o tubo e escolha o melhor material para cada cliente neste desafio de engenharia.">
+<link rel="canonical" href="https://descubramanufatura.github.io/desafio-materiais.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#BC1626">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Descubra Manufatura">
+<meta property="og:url" content="https://descubramanufatura.github.io/desafio-materiais.html">
+<meta property="og:title" content="Desafio de Materiais: de que fazer uma bicicleta?">
+<meta property="og:description" content="Compare aço, alumínio, titânio e fibra de carbono, ajuste o tubo e escolha o melhor material para cada cliente neste desafio de engenharia.">
+<meta property="og:image" content="https://descubramanufatura.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Engenharia de Manufatura na Unicamp, com a vista aérea da FCA em Limeira">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Desafio de Materiais: de que fazer uma bicicleta?">
+<meta name="twitter:description" content="Compare aço, alumínio, titânio e fibra de carbono, ajuste o tubo e escolha o melhor material para cada cliente neste desafio de engenharia.">
+<meta name="twitter:image" content="https://descubramanufatura.github.io/img/og.jpg">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="application-name" content="Descubra Manufatura">
+<meta name="apple-mobile-web-app-title" content="Descubra Manufatura">
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--red:#BC1626;--deep:#8E0E1B;--hot:#E83444;--ink:#0C0C0C;--paper:#FAF7F2;--sand:#EDE6DC;--mut:#57514b;--line:#e4dccf;--rosa:#F6DADD;--cinza:#d3c9ba}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img,svg,canvas{display:block;max-width:100%}
+h1,h2,h3,.n,.code{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.1vw,56px)}
+h2{font-size:clamp(28px,3.1vw,40px);max-width:22ch}
+h4{font:600 17px/1.3 "Space Grotesk",sans-serif;margin:0}
+h3{font-size:19px;line-height:1.2;letter-spacing:-.01em}
+.h{font-size:clamp(22px,2vw,27px);margin-top:clamp(56px,7vw,96px)}.s{margin-top:44px}
+p{margin:8px 0 0;max-width:66ch}
+.lead{font-size:clamp(18px,1.5vw,20px);line-height:1.5;margin-top:18px;max-width:58ch}
+.src{font-size:14px;color:var(--mut);margin-top:18px;max-width:80ch}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+section,footer{padding-block:clamp(64px,9vw,128px)}
+.w{max-width:1240px;margin:auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.k{background:var(--ink);color:#fff}.k p,.k li{color:#d6cfc6}.k .src{color:#aaa29a}
+.alt{background:var(--paper)}
+.r{background:var(--red);color:#fff}.r .src{color:#ffdfe2}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:start}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--red);color:#fff}
+.btn:hover{background:var(--deep)}
+.btn.i{background:#fff;color:var(--red)}.btn.i:hover{background:var(--sand)}
+.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.o:hover{background:#ffffff22}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+figure{margin:0;position:relative}
+figure img{width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;right:0;bottom:0;background:#0c0c0ccc;color:#fff;font-size:13px;padding:3px 10px}
+.full{height:clamp(220px,32vw,460px)}.faixa{height:clamp(200px,24vw,320px);margin-top:clamp(64px,9vw,128px);border-radius:16px;overflow:hidden}
+
+header{position:sticky;top:0;z-index:20;background:#fff}
+header .w{display:flex;align-items:center;gap:22px;height:68px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font:700 15px/1 "Space Grotesk",sans-serif;margin-right:auto}
+.brand img{height:42px}.brand b{display:block;color:var(--red)}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;font-size:15px;font-weight:500;padding:12px 10px;border-radius:6px}
+nav a:hover{background:var(--sand)}
+@media(max-width:1100px){nav{gap:0}nav a{padding:12px 7px}}
+header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}header .btn{white-space:nowrap;min-height:44px;padding:8px 18px;font-size:15px}
+.menu{display:none}
+
+.hero{padding:0;overflow:hidden;position:relative}
+.hero .w{min-height:min(660px,calc(100vh - 170px));display:flex;align-items:center;position:relative}
+.hero .t{width:44%;padding-block:40px;position:relative;z-index:1}
+#cut{position:absolute;inset:0;width:100%;height:100%}
+.cv{display:flex;flex-wrap:wrap;gap:0 24px;max-width:520px;margin-top:24px;padding:16px 20px 10px;border-radius:12px;background:var(--deep)}
+.cv p{flex:1 0 100%;margin:0;font:700 clamp(20px,1.7vw,23px)/1.25 "Space Grotesk",sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.cv a{padding:8px 0;font-size:15.5px;text-underline-offset:4px}.cv a::after{content:" ↓"}.cv a:hover{text-decoration-thickness:2px}
+.facts{background:#fff}
+.facts .w{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:20px 28px;padding-block:28px}
+.facts .n{color:var(--red);font-size:clamp(26px,2.5vw,34px);white-space:nowrap}
+.facts span{display:block;font-size:15px;line-height:1.35;color:var(--mut);max-width:20ch;margin-top:6px}
+.facts .src{grid-column:1/-1;margin:0}
+
+.make{margin-top:36px}
+.fluxo{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.fluxo li{position:relative}
+.fluxo li:not(:last-child)::before,.fluxo li:not(:last-child)::after{content:"";position:absolute;background:var(--cinza);transition:background .3s}
+.fluxo li:not(:last-child)::before{top:28px;left:66px;right:14px;height:4px;border-radius:2px}
+.fluxo li:not(:last-child)::after{top:21px;right:4px;width:14px;height:18px;clip-path:polygon(0 0,100% 50%,0 100%)}
+.fluxo li.ok::before,.fluxo li.ok::after{background:var(--red)}
+.fluxo button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-radius:14px;padding:6px 18px 12px 6px;cursor:pointer}
+.fluxo i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 3px var(--cinza);color:var(--mut);font:700 19px "Space Grotesk",sans-serif;margin-bottom:14px;transition:background .3s,color .3s}
+.fluxo .ok i{background:var(--rosa);box-shadow:inset 0 0 0 3px var(--red);color:var(--red)}
+.fluxo [aria-pressed=true] i{background:var(--red);box-shadow:0 0 0 6px var(--rosa);color:#fff}
+.fluxo h3{font-size:17px}.fluxo [aria-pressed=true] h3,.fluxo button:hover h3{color:var(--red)}
+.fluxo span{display:block;margin-top:6px;font-size:15px;line-height:1.45;color:var(--mut)}
+.stage{background:#EFE8DC;border-radius:16px;overflow:hidden;height:440px;position:relative}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.abre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px)}
+.vids{display:flex;flex-wrap:wrap;gap:clamp(20px,4vw,48px);margin-top:36px}.vids .vd{width:290px}
+.vd{aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--sand);box-shadow:0 24px 60px -28px #0c0c0c66}
+.vd video{display:block;width:100%;height:100%;object-fit:cover}
+.vd button{position:absolute;inset:0;border:0;padding:22px;cursor:pointer;background:linear-gradient(#0000 58%,#0c0c0ce6);color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:end;font:600 17px/1.3 "Space Grotesk",sans-serif}
+.vd button::before{content:"";width:58px;height:58px;margin-bottom:14px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19v26l22-13z' fill='%23fff'/%3E%3C/svg%3E")}
+.vd button:hover::before{background-color:var(--hot)}
+.vd small{font:500 14px Inter,sans-serif;margin-top:5px}.vd.on button{display:none}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;margin-top:20px}
+.four>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center}
+.four canvas{width:96px;height:88px}.four p{margin-top:3px;color:var(--mut);font-size:15.5px;line-height:1.45}
+
+.trio{margin-top:30px;display:grid;gap:10px}
+.trio>div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:26px;align-items:center;background:var(--paper);border-radius:16px;padding:14px 24px 14px 14px}
+.trio>.on{background:var(--rosa)}.trio canvas{width:100%;height:130px}.trio p{margin-top:5px;color:var(--mut)}.trio .on p{color:#4b2b2e}
+.parte{display:flex;align-items:center;gap:14px;font-size:clamp(23px,2.2vw,29px);margin-top:clamp(56px,7vw,96px);padding-top:28px;border-top:1px solid var(--line)}
+.parte span{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:10px;background:var(--red);color:#fff;font-size:20px}
+.parte+.s{margin-top:28px}.s{font-size:21px}
+.tres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);margin-top:64px;align-items:center}
+.tres .trio{margin:0}.tres .bar{grid-template-columns:minmax(0,1fr)}
+.sala{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;background:var(--rosa);border-radius:16px;padding:26px 32px;margin-top:24px}
+.sala .n{font-size:clamp(52px,6vw,80px);color:var(--red)}.sala p{max-width:80ch}
+.venn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center;margin-top:28px}
+.venn ul{list-style:none;margin:0;padding:0}
+.venn li{padding:12px 0;border-top:1px solid var(--line);cursor:default;color:var(--mut)}
+.venn li b{display:block;color:var(--ink)}.venn li.m b{color:var(--red)}
+.vg{transition:opacity .2s}.venn.f .vg:not(.h1){opacity:.18}
+.vk,.lt{display:none}
+.bars{margin-top:24px}
+.bar{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:6px 24px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.bar small{display:block;font-size:14px;line-height:1.4;color:var(--mut)}
+.bar i{display:flex;align-items:center;justify-content:flex-end;height:38px;border-radius:0 8px 8px 0;background:var(--red);color:#fff;font:700 17px "Space Grotesk",sans-serif;padding-inline:12px;white-space:nowrap}
+.bar i.g{background:#6b645d}.bar i.b{background:var(--ink)}
+.dupla{margin-top:26px}.dupla p{color:var(--mut);margin-top:4px;min-height:3.2em}.conc{margin-top:12px}
+.conc .bar{grid-template-columns:104px minmax(0,1fr);gap:14px}.conc .bar>div{display:grid;grid-template-columns:minmax(0,1fr) 46px;gap:12px;align-items:center}.conc .bar b{font:700 20px "Space Grotesk",sans-serif}.conc .bar i{padding:0}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px}
+.split{gap:10px}.split>div{padding:28px;border-radius:16px}
+.split ul{list-style:none;padding:0;margin:14px 0 0;columns:2 180px;column-gap:28px}.split li{break-inside:avoid}.split li{padding:6px 0}
+.split .a{background:var(--rosa)}.split .p{background:var(--sand)}
+.idea{margin-top:28px}
+.idea ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.idea li{background:var(--paper);border-radius:14px;padding:16px;font-weight:600;line-height:1.3}
+.idea canvas{width:100%;height:104px;margin-bottom:12px}.idea .hs{display:none}
+.fo{display:flex;align-items:center;min-height:50px;margin-top:10px;border-radius:10px;padding:8px 16px;font-weight:600;gap:14px}
+.fo.m{background:linear-gradient(90deg,var(--red) 45%,#bc162618);color:#fff}
+.fo.q{background:linear-gradient(270deg,#2f3a4a 45%,#2f3a4a18);color:#fff;justify-content:flex-end;text-align:right}
+
+.gt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-top:44px}
+.seg{display:flex;background:var(--sand);border-radius:10px;padding:4px}
+.seg button{font:600 15px Inter,sans-serif;min-height:44px;border:0;background:none;color:var(--ink);padding:8px 16px;border-radius:7px;cursor:pointer}
+.seg [aria-pressed=true]{background:var(--ink);color:#fff}
+.leg{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;margin-top:18px}
+.leg span::before{content:"";display:inline-block;width:14px;height:14px;background:var(--c);margin-right:8px;vertical-align:-2px}
+#sems{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 12px;margin-top:22px}
+.sem .top{display:flex;justify-content:space-between;align-items:baseline;color:#fff;background:var(--c);padding:7px 14px;border-radius:8px}
+.sem .top .n{font-size:23px}.sem .top span{font-size:14px}
+.sem ul{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.35}
+.sem li{padding:9px 2px;border-bottom:1px solid var(--line)}
+.sem .e{color:var(--mut)}
+.mp li.c{color:#6d665f}.mp li.m,.mp li.pr{padding-inline:10px;border-radius:6px;margin-top:3px}.mp li.m{background:var(--red);color:#fff;font-weight:600}.mp li.pr{background:var(--ink);color:#fff;font-weight:600}
+.note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:72px;background:var(--rosa);border-radius:16px;overflow:hidden}
+.note>div{padding:clamp(26px,4vw,56px);align-self:center}.note figure{min-height:280px}.note figure img{position:absolute;inset:0}
+
+.lab{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) minmax(0,1fr);gap:10px 36px;padding:26px 0;border-top:1px solid var(--line)}
+.lab .code{font-size:24px;color:var(--red)}.lab p,.lab ul{color:var(--mut)}.lab ul{margin:0;padding-left:18px}
+.ph3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin-top:40px}.ph3 figure{height:clamp(200px,24vw,320px);border-radius:14px;overflow:hidden}
+
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}
+.job{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.job>span{width:64px;height:48px;background:#fff;display:grid;place-items:center;padding:6px;border-radius:6px;font:700 22px "Space Grotesk"}
+.job img{max-height:36px;object-fit:contain}.job p{margin:2px 0 0;color:var(--mut);font-size:16px}
+
+.egs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;margin-top:44px}
+.egs div{border:1px solid var(--line);border-radius:12px;padding:12px 3px 10px;text-align:center}.egs img{padding-inline:6px}
+.egs img{width:100%;height:66px;object-fit:contain}.egs small{display:block;margin-top:8px;font-size:13px;color:var(--mut)}
+
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 28px;margin-top:34px}
+.nums .n{font-size:clamp(28px,2.8vw,38px);color:var(--red);white-space:nowrap}.nums p{margin-top:4px;line-height:1.4}
+.sob{margin-top:28px;gap:20px;grid-template-columns:1.35fr 1fr 1fr}.sob .n{font-size:clamp(26px,2.4vw,32px)}.apos{margin-top:26px;color:var(--mut)}
+.inst{height:54px;width:auto;margin-bottom:22px;mix-blend-mode:multiply}
+.vid{display:block;position:relative;text-decoration:none;color:#fff;margin-top:26px}
+.vid img{width:100%;height:clamp(240px,42vw,560px);object-fit:cover}
+.vid::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#0000,#000c)}
+.vid b{position:absolute;left:24px;bottom:22px;z-index:1;display:flex;align-items:center;gap:16px;font:700 clamp(19px,2vw,26px)/1.2 "Space Grotesk"}
+.vid b::before{content:"";flex:none;width:64px;height:64px;border-radius:50%;background:var(--red) conic-gradient(from 60deg at 68% 50%,#0000 60deg,#0000 0) ;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19v26l22-13z' fill='%23fff'/%3E%3C/svg%3E")}
+.yt{margin-top:26px;aspect-ratio:16/9;background:var(--ink);border-radius:16px;overflow:hidden}.yt iframe{display:block;width:100%;height:100%;border:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 36px;margin-top:40px}
+.three>div{border-top:2px solid var(--red);padding-top:16px}
+.orgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 36px;margin-top:30px}
+.org{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px}.org img{width:84px;height:84px;border-radius:50%}
+.cargos{gap:34px 36px;margin-top:30px}@media(min-width:701px){.cargos{grid-template-columns:repeat(6,minmax(0,1fr))}.cargos>div{grid-column:span 2}.cargos>div:nth-child(n+4){grid-column:span 3}}
+.cargos .gr{font-size:15px;line-height:1.45;color:var(--mut)}.cargos .gr b{font-weight:600}
+.org .q{margin-top:8px}.org .q b{color:var(--red);font-weight:600}
+.org small{color:var(--red);font-weight:600;font-size:14px}.org p{font-size:16px;line-height:1.45;margin-top:4px}
+
+.op figure{height:clamp(240px,28vw,380px);margin-bottom:26px}
+.op .n{font-size:25px}.op figure,.two figure{border-radius:16px;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1.5px solid currentColor;border-radius:99px;padding:5px 14px;font-size:15px}
+.rows{margin-top:22px}.rows>div{border-top:1px solid var(--line);padding:16px 0}.rows p{margin-top:4px}
+.path{counter-reset:p}.path>div{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px}.path>div::before{counter-increment:p;content:counter(p);grid-row:1/3;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px "Space Grotesk"}
+
+.seats{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:clamp(3px,.5vw,7px);margin-top:36px}
+.seats i{aspect-ratio:1;border-radius:3px;box-shadow:inset 0 0 0 2px #ffffff99}
+.seats .v,.sk .v::before{background:#fff}.seats .c,.sk .c::before{background:radial-gradient(circle,var(--red) 0 30%,#fff 34%)}.seats .e,.sk .e::before{background:#ff97a1;box-shadow:none}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 36px;margin-top:22px}
+.sk .n{font-size:clamp(28px,2.8vw,38px)}section:not(.r) .sk .n{color:var(--red)}.sk p{margin-top:4px}
+.sk .x::before{content:"";display:inline-block;width:16px;height:16px;border-radius:3px;margin-right:8px;vertical-align:-2px}
+.nota{display:flex;margin-top:14px;color:var(--ink);font-weight:600;font-size:14px;line-height:1.25}.nota span{background:var(--rosa);padding:10px;border-right:3px solid #fff}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:30px}
+.cal div{border-top:3px solid var(--red);padding:20px 14px 0 0;position:relative}
+.cal div::before{content:"";position:absolute;top:-12px;left:0;width:20px;height:20px;border-radius:50%;background:var(--red)}
+.cal b{display:block;font:700 19px/1.2 "Space Grotesk"}.cal span{display:block;margin-top:6px;line-height:1.4}.cal em{font-size:14px;font-style:normal;color:var(--mut)}
+.loc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,5vw,64px);margin-top:28px;align-items:start}
+.loc ul{list-style:none;margin:10px 0 0;padding:0}.loc h4{margin-top:20px}.loc>div:last-child ul{columns:3 170px;column-gap:24px}.loc>div:last-child li{padding:4px 0 4px 20px;position:relative;break-inside:avoid}
+.loc>div:last-child li::before{content:"";position:absolute;left:1px;top:12px;width:9px;height:9px;border-radius:50%;background:var(--red)}.loc .so li::before{background:none!important;box-shadow:inset 0 0 0 2px var(--red)}
+.fora{background:var(--paper);border-radius:16px;padding:26px}.fora ul{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-top:18px}.fora b{display:block;font-size:14px;font-weight:500;color:var(--mut)}.fora li{font-weight:600}
+
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.ask{background:var(--rosa);border-radius:16px;padding:26px;margin-top:32px}
+summary{cursor:pointer}
+.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;font:600 19px/1.3 "Space Grotesk";padding:19px 44px 19px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;font-weight:500;color:var(--red)}
+.faq [open] summary::after{content:"–"}.faq details p{margin:0 0 22px}
+footer{font-size:16px}footer a{color:#fff}
+.slo{font:700 clamp(28px,3.6vw,46px)/1.05 "Space Grotesk";letter-spacing:-.02em;margin-bottom:44px}
+.gl a{display:block;padding:7px 0}
+.off{border-top:1px solid #3a3633;padding-top:20px;margin-top:40px;max-width:none}
+
+.desa .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,56px);align-items:center}
+.dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.dg a{background:var(--paper);border-radius:16px;overflow:hidden;text-decoration:none;padding-bottom:18px}
+.dg video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#EFE8DC}.dg b{display:block;font:700 20px/1.2 "Space Grotesk",sans-serif;padding:16px 16px 0}.dg span{display:block;padding:4px 16px 0;font-size:15px;line-height:1.4;color:var(--mut)}.dg a:hover b{color:var(--red)}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:1020px){
+.abre,.tres,.venn,.desa .w{grid-template-columns:minmax(0,1fr)}.venn>div{max-width:620px}.egs{grid-template-columns:repeat(4,minmax(0,1fr))}.trio>div{grid-template-columns:120px minmax(0,1fr);gap:14px}.trio canvas{height:100px}
+nav{display:none}.menu{display:block;position:relative}
+.menu summary{list-style:none;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;border-radius:8px;background:var(--sand)}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:56px;background:#fff;box-shadow:0 14px 40px #0004;width:240px;padding:8px}
+.menu a{display:block;padding:12px 14px;text-decoration:none;font-weight:500}
+header .w{gap:10px}.fluxo h3{font-size:15.5px}.fluxo span{font-size:14px;line-height:1.4}.fluxo button{padding-right:8px}.stage{height:380px}
+#sems{grid-template-columns:repeat(2,minmax(0,1fr))}
+.facts .w{grid-template-columns:repeat(3,minmax(0,1fr))}
+.orgs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lab{grid-template-columns:minmax(0,150px) minmax(0,1fr)}.lab ul{grid-column:2}
+}
+@media(max-width:700px){
+body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}header .btn{padding:8px 14px}.brand{font-size:14px}.fo.m{background:linear-gradient(90deg,var(--red) 75%,#bc162640)}.fo.q{background:linear-gradient(270deg,#2f3a4a 85%,#2f3a4a40)}
+.two,.venn,.split,.loc,.note,.jobs,.three,.orgs,.faq,.lab{grid-template-columns:minmax(0,1fr)}
+.lab ul{grid-column:1}
+.hero .w{display:block;min-height:0;padding:0}.hero .t{width:auto;padding:36px 20px 8px}
+#cut{position:static;width:100%;height:350px}
+.facts .w{grid-template-columns:repeat(2,minmax(0,1fr))}
+.make{display:flex;flex-direction:column}.stage{order:-1;height:240px;position:sticky;top:76px;z-index:2;margin-bottom:22px}
+.fluxo{grid-template-columns:minmax(0,1fr);margin:0}.fluxo button{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;padding:0 0 30px}.fluxo i{grid-row:1/3}.fluxo h3{font-size:18px;align-self:end}.fluxo span{font-size:15.5px}
+.fluxo li:not(:last-child)::before{left:22px;right:auto;top:54px;bottom:14px;width:4px;height:auto}.fluxo li:not(:last-child)::after{left:15px;right:auto;top:auto;bottom:4px;width:18px;height:14px;clip-path:polygon(0 0,100% 0,50% 100%)}
+.dg{grid-template-columns:minmax(0,1fr)}.dg a{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:1fr 1fr;padding:0}.dg video{grid-row:1/3;height:112px;aspect-ratio:auto}.dg b{align-self:end}
+.sala{grid-template-columns:minmax(0,1fr);padding:22px}.vids{justify-content:center}
+.four{grid-template-columns:minmax(0,1fr);gap:16px}.loc>div:last-child ul{columns:2 120px}.trio>div{grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px}.trio canvas{height:96px}
+.bar{grid-template-columns:minmax(0,1fr)}.conc .bar{grid-template-columns:88px minmax(0,1fr)}.dupla p{min-height:0}
+.vg{display:none}.lt{display:block}.vk{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;margin-right:9px}
+.idea ol{gap:5px}.idea li{padding:10px 4px;font-size:13px;text-align:center}.idea canvas{height:52px;margin-bottom:6px}.idea .hl{display:none}.idea .hs{display:inline}
+.ph3{grid-template-columns:1fr 1fr}.ph3 figure:first-child{grid-column:1/-1}.ph3 figcaption{font-size:13px;left:0;line-height:1.3}
+.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.seats{grid-template-columns:repeat(12,minmax(0,1fr))}.sk{grid-template-columns:minmax(0,1fr)}
+.cal{grid-template-columns:minmax(0,1fr)}.cal div{border-top:0;border-left:3px solid var(--red);padding:0 0 22px 24px}.cal div::before{top:2px;left:-12px}
+.sem ul{font-size:14px}.sem li{padding:8px 6px}.sem .top{padding:9px 8px;flex-wrap:wrap}
+.seg{width:100%}.seg button{flex:1;padding:8px}
+}
+/* páginas dos desafios: base comum */
+:root{--palco:#EFE8DC}
+[hidden]{display:none!important}
+.btn{border:0;justify-content:center;font:600 16.5px Inter,sans-serif;cursor:pointer}
+.jogo h2,.capa h2,.lista3 h2,.mais h2{max-width:none}
+.volta{margin:0 0 18px;font-size:15px;font-weight:600}.volta a{display:inline-block;padding:8px 0;color:var(--red)}
+.uni .btn.o:hover,.fala .btn.o:hover{background:var(--sand)}
+.jogo{background:var(--paper);padding-block:clamp(48px,6vw,84px)}
+.fala{margin-top:18px;background:#fff;border-radius:14px;padding:18px 22px;min-height:66px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.fala p{margin:0;flex:1 1 320px;max-width:80ch}.fala.bom{background:var(--rosa)}
+@media(max-width:700px){.fim{grid-template-columns:minmax(0,1fr)!important}.fala .btn{width:100%}}
+.fim{margin-top:36px;background:var(--red);color:#fff;border-radius:16px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.uni{background:#fff;color:var(--ink);border-radius:14px;padding:22px 24px;align-self:start}
+.uni h3{color:var(--red);font-size:23px;margin-top:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.jogo{padding-block:clamp(28px,4vw,56px)}
+.fases{list-style:none;display:flex;gap:8px;margin:0 0 22px;padding:0;flex-wrap:wrap}
+.fases li{padding:6px 14px;border-radius:8px;background:#fff;color:var(--mut);font:600 15px "Space Grotesk",sans-serif}
+.fases .on{background:var(--red);color:#fff}.fases .ok{background:var(--rosa);color:var(--red)}
+.mesa{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:12px;margin-top:24px}
+.torno{background:var(--palco);border-radius:16px;overflow:hidden;position:relative}
+.torno canvas{width:100%;height:100%;min-height:340px}
+.conta{position:absolute;left:16px;top:14px;font:600 16px "Space Grotesk",sans-serif}
+.lupas{display:grid;gap:12px}
+.lupa{background:#fff;border-radius:16px;overflow:hidden}.lupa canvas{width:100%;height:122px}
+.lupa p{margin:0;padding:8px 16px 12px;font-size:14px;line-height:1.35;color:var(--mut)}.lupa b{display:block;color:var(--ink);font:700 16px "Space Grotesk",sans-serif}
+.painel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:16px 40px;align-items:end;background:#fff;border-radius:16px;padding:20px 24px;margin-top:12px}
+.reg label{display:flex;justify-content:space-between;gap:12px;font:700 17px "Space Grotesk",sans-serif}.reg output{color:var(--red);white-space:nowrap}
+.reg input{width:100%;height:44px;margin:0;accent-color:var(--red);cursor:pointer}.reg small{display:block;font-size:14px;line-height:1.4;color:var(--mut)}
+.reg input:disabled{cursor:not-allowed;opacity:.45}
+.btn:disabled{background:var(--cinza);color:var(--mut);cursor:default}
+.metas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.metas.d{grid-template-columns:repeat(2,minmax(0,1fr))}
+.meta{background:#fff;border-radius:14px;padding:14px 18px}.meta .n{font-size:26px;margin-top:4px}
+.meta span{display:block;font-size:14.5px;line-height:1.4;color:var(--mut)}.meta em{font:600 14.5px "Space Grotesk",sans-serif;color:var(--red)}
+.meta.ok{background:var(--rosa)}.meta.nao{box-shadow:inset 0 0 0 2px var(--red)}
+.barra{height:10px;margin:8px 0;border-radius:5px;background:var(--line);position:relative}.barra i{display:block;height:100%;border-radius:5px;background:#6d665f}.nao .barra i{background:var(--red)}
+.barra::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.perg{background:#fff;border-radius:16px;padding:22px 24px 24px;margin-top:12px}.perg h2{font-size:clamp(21px,2vw,26px)}.perg p{color:var(--mut)}
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.op{font:600 16.5px/1.4 Inter,sans-serif;text-align:left;color:inherit;background:var(--paper);border:0;border-radius:12px;box-shadow:inset 0 0 0 2px var(--line);padding:16px 18px;cursor:pointer;min-height:56px}
+.op:hover:enabled{box-shadow:inset 0 0 0 2px var(--red)}.op:disabled{cursor:default;color:var(--mut)}.op.minha{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}.op.certa{background:var(--rosa);box-shadow:inset 0 0 0 2px var(--red);color:var(--ink)}
+.op.certa::after{content:"Resposta certa";display:block;margin-top:6px;font-size:14px;color:var(--red)}
+.uni dl{margin:18px 0 0}.uni dt{font:700 16px "Space Grotesk",sans-serif}.uni dd{margin:2px 0 12px;font-size:15px;line-height:1.45;color:var(--mut)}
+.fim ul{margin:18px 0 0;padding-left:20px}.fim li{margin-top:8px}
+@media(max-width:900px){.mesa{grid-template-columns:minmax(0,1fr)}.torno canvas{min-height:0;height:250px}.lupas{grid-template-columns:repeat(2,minmax(0,1fr))}.lupa p{padding-inline:12px}.painel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.painel .btn{grid-column:1/-1}}
+@media(max-width:700px){.painel{grid-template-columns:minmax(0,1fr);padding:18px}.metas,.metas.d,.ops{grid-template-columns:minmax(0,1fr)}.meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px}.meta .n{grid-column:2;grid-row:1;font-size:22px;align-self:center;margin:0}.meta .barra,.meta span:last-child{grid-column:1/-1}.meta span:last-child{white-space:normal}.fases li{padding:5px 10px;font-size:14px}}
+.lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.mt{font:inherit;color:inherit;text-align:left;background:#fff;border:0;border-radius:14px;padding:14px 18px 16px;cursor:pointer;box-shadow:inset 0 0 0 2px var(--line)}
+.mt:hover:enabled{box-shadow:inset 0 0 0 2px var(--red)}.mt:disabled{cursor:default}
+.mt b{display:flex;align-items:center;gap:10px;font:700 18px/1.2 "Space Grotesk",sans-serif}.mt b i{width:22px;height:22px;border-radius:50%;border:2px solid var(--ink);flex:none}
+.mt span{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mut);margin-top:10px}.mt .barra{margin:4px 0 0}
+.mt u{display:block;margin-top:14px;text-decoration:none;font-size:14.5px;font-weight:600;color:var(--red)}
+.mt[aria-pressed=true]{background:none}.mt[aria-pressed=true] b{text-decoration:line-through;color:var(--mut)}
+.barra.l1::after{left:20%}.barra.l2::after{left:40%}
+.unico{grid-template-columns:minmax(0,1fr) auto}
+.pesos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+.pz{background:#fff;border-radius:14px;padding:14px 16px}.pz b{font:700 17px/1.2 "Space Grotesk",sans-serif}
+.pz div{display:flex;align-items:center;justify-content:space-between;margin-top:8px}.pz output{font:700 26px "Space Grotesk",sans-serif}
+.pz button{width:44px;height:44px;border:0;border-radius:10px;background:var(--rosa);color:var(--red);font:700 24px/1 "Space Grotesk",sans-serif;cursor:pointer}.pz button:hover:enabled{background:var(--red);color:#fff}.pz button:disabled{background:var(--sand);color:#a79d91;cursor:default}
+.matriz{background:#fff;border-radius:16px;margin-top:12px;padding:8px 22px 16px}
+table{width:100%;border-collapse:collapse}th,td{padding:11px 8px;text-align:center;border-bottom:1px solid var(--line);font-size:16px}tr:last-child :is(th,td){border:0}
+th{font:600 15px/1.25 "Space Grotesk",sans-serif}tbody th,thead th:first-child{text-align:left;padding-left:0}td:last-child,thead th:last-child{width:34%;text-align:left}
+.tot{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;align-items:center;font:700 17px "Space Grotesk",sans-serif}.tot i{display:block;height:18px;border-radius:0 5px 5px 0;background:var(--cinza);transition:width .3s}
+.v th,.v td{color:var(--red)}.v .tot i{background:var(--red)}
+.acao{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:14px;font:600 17px "Space Grotesk",sans-serif}
+@media(max-width:900px){.lista,.pesos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.lista{grid-template-columns:minmax(0,1fr)}.unico{grid-template-columns:minmax(0,1fr)}.matriz{padding:4px 12px 14px}th,td{font-size:14px;padding:10px 2px}th{font-size:13px;letter-spacing:-.02em}td:last-child,thead th:last-child{width:22%;padding-left:6px}.tot{grid-template-columns:minmax(0,1fr);gap:3px}.tot i{height:8px}.acao .btn{width:100%}.pz{padding:12px}.pz b{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="brand" href="index.html"><img src="img/icon-light-hi.png" alt="" width="39" height="42"><span>DESCUBRA<b>MANUFATURA</b></span></a>
+<nav aria-label="Seções"><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#campus">Campus</a><a href="index.html#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></nav>
+<a class="btn" href="index.html#como-entrar" aria-label="Como ingressar"><i>Como ingressar</i><u>Ingressar</u></a>
+<details class="menu"><summary>Menu</summary><div><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar engenharias</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#egressos">Egressos</a><a href="index.html#campus">Campus</a><a href="index.html#oportunidades">IC e intercâmbio</a><a href="index.html#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></div></details>
+</div></header>
+<main><section class="jogo"><div class="w">
+<p class="volta"><a href="desafios-de-manufatura.html">← Todos os desafios</a></p>
+<ol class="fases" id="fases"></ol>
+<h1 id="tit" style="font-size:clamp(28px,3.3vw,42px)"></h1><p id="sub" style="max-width:76ch"></p>
+<div class="mesa"><div class="torno"><canvas id="rua" role="img" aria-label="Uma bicicleta com carga passa por um buraco na rua. O quadro muda conforme o material escolhido."></canvas><div class="conta" id="conta"></div></div>
+<div class="lupas"><div class="lupa"><canvas id="tubo" role="img" aria-label="Tubo do quadro em corte"></canvas><p><b>Tubo em corte</b><span id="ttubo"></span></p></div>
+<div class="lupa"><canvas id="bal" role="img" aria-label="Balança com o quadro"></canvas><p><b>Peso do quadro</b><span id="tbal"></span></p></div></div></div>
+<div class="perg" id="perg"><h2 id="q"></h2><p>Qual é o seu palpite?</p><div class="ops" id="ops"></div></div>
+<div id="d0" hidden><div class="lista" id="lista"></div></div>
+<div id="d1" hidden><div class="painel unico"><div class="reg"><label for="d">Diâmetro do tubo de alumínio<output id="od" for="d"></output></label><input type="range" id="d" min="28" max="46" step="0.5"><small>O tubo de aço tem 28 mm. A parede cresce na mesma proporção.</small></div><span></span></div><div class="metas d" id="metas"></div></div>
+<div id="d2" hidden><div class="pesos" id="pesos"></div><div class="matriz"><table><thead><tr><th scope="col">Material</th><th scope="col">Leveza</th><th scope="col">Preço</th><th scope="col">Pancada</th><th scope="col">Conserto</th><th scope="col">Total</th></tr></thead><tbody id="mz"></tbody></table><p class="src">Notas de 1 a 5. O total soma cada nota multiplicada pelos pontos que você deu.</p></div></div>
+<div class="acao" id="acao" hidden><span id="resta"></span><button class="btn" id="vai" type="button"></button></div>
+<div class="fala" id="fala"><p id="msg" aria-live="polite"></p><button class="btn" id="prox" type="button" hidden></button></div>
+<div class="fim" id="fim" hidden tabindex="-1"><div><h2>Dois clientes, dois materiais</h2><p>A matriz e as notas eram as mesmas. O que mudou foi a importância de cada critério: o aço ganhou na bicicleta de entregas, e a fibra de carbono, na de competição.</p>
+<ul><li>Primeiro se elimina o que não atende ao mínimo.</li><li>Depois se compara o que cada material exige do projeto, como um tubo mais grosso.</li><li>Só então se pesa o que mais importa para quem vai usar.</li></ul></div>
+<div class="uni"><p style="margin:0">Na graduação, você vê isso em</p><h3>Seleção de Materiais para Engenharia</h3><p>Disciplina do 8º semestre de Engenharia de Manufatura na Unicamp. A ementa inclui a matriz de decisão ponderada e um trabalho prático de seleção de materiais junto à indústria.</p>
+<div class="btns"><a class="btn" href="index.html#como-entrar">Ver como ingressar</a><button class="btn o" id="denovo" type="button">Jogar de novo</button></div></div></div>
+<p class="src">Simulação simplificada: rigidez e densidade são valores típicos dos materiais. As notas, os limites e o peso do quadro são ilustrativos.</p>
+</div></section></main>
+<footer class="k"><div class="w"><div class="slo">Projete. Fabrique. Transforme.</div><div class="two">
+<div class="gl"><h3>Guias</h3><a href="engenharias-da-unicamp.html">Engenharias da Unicamp: lista de cursos</a><a href="engenharia-de-producao-unicamp.html">Engenharia de Produção na Unicamp</a><a href="o-que-faz-engenheiro-de-manufatura.html">O que faz um engenheiro de manufatura</a><a href="engenharia-de-manufatura-ou-producao.html">Manufatura ou Produção: qual a diferença</a><a href="vestibular-unicamp-engenharia-de-manufatura.html">Vestibular Unicamp: vagas e concorrência</a><a href="estudar-na-fca-unicamp-limeira.html">Como é estudar na FCA em Limeira</a></div>
+<div><h3>Fontes principais</h3><p>Projeto Pedagógico do Curso de Engenharia de Manufatura (PPC 2023, FCA Unicamp), Comvest (Manual do Ingresso 2027), site da FCA, Novo CAGED, Vagas.com e editais da PRP, DERI e DEAPE. Números mudam com o tempo: confira sempre as fontes oficiais.</p><p><a href="fontes.html">Ver todas as fontes e links oficiais</a></p><p>Fotos do campus: FCA Unicamp. Fotos com crédito indicado: Unsplash.</p><p>Instagram: <a href="https://www.instagram.com/descubramanufatura/">@descubramanufatura</a></p></div></div>
+<p class="off">O Descubra Manufatura é um projeto de divulgação independente e não é um site oficial da Unicamp ou da FCA.</p></div></footer>
+
+<script>
+{const mn=document.querySelector('.menu');mn.addEventListener('click',e=>{if(e.target.closest('a'))mn.open=false})}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,suave=still?'auto':'smooth';
+const K='#141414',R='#BC1626',RD='#8E0E1B',AL2='#a9aeb3',TAU=Math.PI*2;
+const lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),num=(x,c)=>x.toFixed(c).replace('.',',');
+
+// ---------- materiais: E em GPa, densidade em g/cm³, tenacidade em nível de 1 a 5 ----------
+const mat={
+ aco:{n:'Aço',e:205,r:7.85,t:5,c:'#8b9197',nota:[1,5,5,5]},
+ ceramica:{n:'Cerâmica (alumina)',e:370,r:3.9,t:1,c:'#fbf7ee'},
+ aluminio:{n:'Alumínio',e:69,r:2.7,t:4,c:'#dfe2e4',nota:[3,4,3,2]},
+ nylon:{n:'Polímero (náilon)',e:3,r:1.14,t:3,c:'#ecd8a6'},
+ titanio:{n:'Titânio',e:110,r:4.43,t:5,c:'#b7a58f',nota:[2,1,4,2]},
+ carbono:{n:'Fibra de carbono',e:60,r:1.6,t:3,c:'#33302e',nota:[5,2,2,2]}};
+const ordem=['aco','ceramica','aluminio','nylon','titanio','carbono'],vivos=['aco','aluminio','titanio','carbono'];
+const niveis=['','Muito baixa','Baixa','Média','Alta','Muito alta'];
+// quadro de aço: tubo de 28 mm e 2,0 kg. Com parede proporcional, a flexão cai com d⁴ e o peso sobe com d²
+const flexao=(m,d)=>205/mat[m].e*(28/d)**4,peso=(m,d)=>2*mat[m].r/7.85*(d/28)**2,ideal=m=>28*(205/mat[m].e)**.25;
+
+const fases=[
+ {n:'Eliminar',t:'Quais materiais aguentam a rua?',s:'Você vai escolher o material do quadro de uma bicicleta. Ele precisa ser rígido e também absorver a pancada de um buraco.',
+  q:'A cerâmica é mais rígida que o aço. Um quadro de cerâmica aguentaria o buraco?',ops:['Sim, porque o mais duro aguenta mais.','Não, porque ela trinca em vez de amassar.','Sim, mas ficaria pesado demais.'],certa:1,demo:['ceramica',28],
+  porque:'Rigidez e tenacidade são coisas diferentes. A cerâmica quase não se deforma, então uma trinca pequena atravessa o tubo inteiro.',bota:'Comparar os materiais',
+  tarefa:'O traço preto marca o mínimo de cada propriedade. Compare as barras e elimine os materiais que não chegam lá.'},
+ {n:'Dimensionar',t:'E se trocarmos o aço por alumínio?',s:'O alumínio pesa cerca de um terço do aço. Parece uma troca fácil para deixar a bicicleta mais leve.',
+  q:'Com tubos do mesmo tamanho dos de aço, o quadro de alumínio funciona bem?',ops:['Sim, fica igual e três vezes mais leve.','Sim, porque o tamanho do tubo é o que importa.','Não, ele flexiona demais com o peso.'],certa:2,demo:['aluminio',28],
+  porque:'O alumínio é quase três vezes mais leve, mas também flexiona três vezes mais. É por isso que os quadros de alumínio têm tubos mais grossos.',bota:'Ajustar o tubo',
+  tarefa:'Engrosse o tubo até o quadro flexionar no máximo o mesmo que o de aço. Mas cada milímetro pesa, e o limite é 1,4 kg.'},
+ {n:'Decidir',t:'Qual é o melhor material?',s:'Sobraram quatro materiais que funcionam. Agora entram o preço, a leveza, a resistência a pancadas e a facilidade de conserto.',
+  q:'Algum deles é o melhor para qualquer bicicleta?',ops:['Não, depende de quem vai usar.','Sim, a fibra de carbono, por ser a mais leve.','Sim, o titânio, por ser o mais caro.'],certa:0,
+  porque:'Cada material ganha em um critério e perde em outro. Para decidir, a engenharia dá pontos ao que importa em cada caso. Isso se chama matriz de decisão ponderada.',bota:'Atender o primeiro cliente'}];
+const crit=['Leveza','Preço baixo','Resistir a pancadas','Fácil de consertar'];
+const clientes=[
+ {t:'Cliente 1: bicicleta de entregas',s:'"Rodo o dia inteiro na cidade. Ela precisa ser barata, aguentar pancada e ter conserto em qualquer oficina." Distribua 10 pontos entre os critérios.',
+  erro:p=>{const f=[1,2,3].filter(i=>p[i]<2).map(i=>crit[i].toLowerCase());return f.length?`O cliente citou três critérios. Ainda falta dar peso a: ${f.join(', ')}.`:''},
+  bom:'O aço venceu. Ele é o mais pesado, mas é barato, aguenta pancada e solda em qualquer oficina.',b:'Próximo cliente'},
+ {t:'Cliente 2: bicicleta de competição',s:'"Corro em subida e cada grama conta. Aceito pagar mais por isso." As notas são as mesmas. Distribua os 10 pontos de novo.',
+  erro:p=>p[0]<5?'Para este cliente, a leveza é o que mais importa. Ela merece pelo menos metade dos pontos.':p[1]>2?'Ele aceita pagar mais. O preço pode ter menos pontos.':'',
+  bom:'Agora venceu a fibra de carbono: a mais leve, mesmo custando mais e sendo difícil de consertar.',b:'Ver o resultado'}];
+
+// ---------- desenhos ----------
+let c;
+const cor=(f,s=K,w=2.2)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin=c.lineCap='round';c.stroke()}};
+const cx=(x,y,w,h,r,f,s,l)=>{c.beginPath();c.roundRect(x,y,w,h,r);cor(f,s,l)};
+const ci=(x,y,r,f,s,l)=>{c.beginPath();c.arc(x,y,r,0,TAU);cor(f,s,l)};
+const ajusta=el=>{const q=Math.min(devicePixelRatio||1,2),b=el.getBoundingClientRect(),w=Math.round(b.width*q),h=Math.round(b.height*q);if(b.width&&(el.width!==w||el.height!==h)){el.width=w;el.height=h}
+ c=el.getContext('2d');c.setTransform(q,0,0,q,0,0);c.clearRect(0,0,b.width,b.height);return[b.width,b.height]};
+const linha=(p,col,w)=>{c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=col;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.stroke()};
+const cano=(a,b,w,col)=>{linha([a,b],K,w+4);linha([a,b],col,w)};
+// cena: anda = distância percorrida, bur = posição do buraco (em unidades), q = 0 a 1, o quanto quebrou
+const rua=()=>{const[W,H]=ajusta($('rua'));if(!W)return;const u=Math.min(W/400,H/300),ch=H-52*u,ox=W*.5,rr=60;
+ // prédios ao fundo
+ const bw=92*u;for(let i=-1;i<W/bw+2;i++){const n=i+Math.floor(E.anda*.25/92),x=i*bw-(E.anda*.25%92)*u,h=(70+((n*37%5)+5)%5*22)*u;c.fillStyle='#e3d9c9';c.fillRect(x,ch-h,bw*.8,h);c.fillStyle='#efe8dc';for(let a=0;a<3;a++)for(let b=0;b<h/(24*u)-1;b++)c.fillRect(x+(12+a*22)*u,ch-h+(12+b*24)*u,11*u,12*u)}
+ c.fillStyle='#4a4644';c.fillRect(0,ch,W,H);c.fillStyle='#2a2623';c.fillRect(0,ch+30*u,W,H);
+ for(let x=-(E.anda%90)*u;x<W;x+=90*u){c.fillStyle='#d3c9ba';c.fillRect(x,ch+15*u,44*u,5*u)}
+ const bx=E.bur;if(bx!==null){c.beginPath();c.ellipse(ox+bx*u,ch,30*u,11*u,0,0,Math.PI);c.fillStyle='#1b1816';c.fill();c.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--palco');c.fillRect(ox+(bx-30)*u,ch-1.5,60*u,1.5)}
+ const cai=x=>bx===null?0:9*Math.max(0,1-Math.abs(bx-x)/24),fT=cai(-105),fF=cai(112);
+ const m=mat[E.m],s=Math.min(38,flexao(E.m,E.d)*7)*(1+.35*Math.sin(E.anda*.09)*(E.anda>0?1:0)),q=E.q,tw=(8+(E.d-28)*.62);
+ c.save();c.translate(ox,ch-rr*u);c.scale(u,u);
+ const T=[-105,fT],D=[112,fF],bb=[-20,8+s+(fT+fF)/2+q*32],sl=[-48-q*8,-104+s*.9+fT*.7+q*40],hs=[70+q*14,-98+fF*.6+s*.15+q*10],hi=[79+q*12,-70+fF*.7+s*.1+q*8];
+ for(const[x,y]of[T,D]){ci(x,y,rr-4,null,K,8);ci(x,y,rr-10,null,AL2,2);for(let i=0;i<9;i++){const a=E.anda/rr+i*TAU/9;linha([[x,y],[x+Math.cos(a)*(rr-10),y+Math.sin(a)*(rr-10)]],AL2,1.4)}}
+ cano(hi,D,6,'#6d747a');
+ if(q>0){ // trincou: cada tubo vira dois pedaços
+  const meio=(a,b,k,dx,dy)=>[a[0]+(b[0]-a[0])*k+dx*q,a[1]+(b[1]-a[1])*k+dy*q];
+  for(const[a,b,dx,dy]of[[sl,hs,6,22],[bb,hi,-4,20],[bb,sl,-12,6]]){cano(a,meio(a,b,.42,-dx,dy),tw,m.c);cano(meio(a,b,.58,dx,dy*.5),b,tw,m.c)}
+  for(let i=0;i<14;i++){const a=i*2.4,r=q*(26+i*5);c.beginPath();c.rect(28+Math.cos(a)*r,-44+Math.sin(a)*r*.6+q*q*60,5+i%4*2,4+i%3*2);cor(m.c,K,1.6)}
+ }else{cano(sl,hs,tw,m.c);cano(bb,hi,tw*1.15,m.c);cano(bb,sl,tw,m.c)}
+ cano(sl,T,Math.max(5,tw*.55),m.c);cano(bb,T,Math.max(5,tw*.6),m.c);cano(hs,hi,tw*1.2,m.c);
+ linha([hs,[hs[0]-4,hs[1]-16],[hs[0]+18,hs[1]-22]],K,6);linha([sl,[sl[0]-5,sl[1]-16]],K,6);cx(sl[0]-26,sl[1]-24,44,9,4,K,null);
+ ci(bb[0],bb[1],14,'#6d747a',K,2.4);const pa=E.anda/40;linha([[bb[0]-Math.cos(pa)*22,bb[1]-Math.sin(pa)*22],[bb[0]+Math.cos(pa)*22,bb[1]+Math.sin(pa)*22]],K,5);
+ if(E.bau){linha([[T[0]-8,-66+fT],[sl[0]-6,-66+fT]],K,5);linha([[T[0],-66+fT],T],K,4);cx(T[0]-26,-122+fT,62,54,5,R,K,2.6);linha([[T[0]-26,-104+fT],[T[0]+36,-104+fT]],RD,3)}
+ else{const X=sl[0]-4,Y=sl[1]-25;c.beginPath();c.moveTo(X-25,Y);c.lineTo(X-18,Y-38);c.lineTo(X+18,Y-38);c.lineTo(X+25,Y);c.closePath();cor(R,K,2.6);ci(X,Y-46,7,null,K,4);c.fillStyle='#fff';c.font='700 14px "Space Grotesk",sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('80 kg',X,Y-17)}
+ c.restore()};
+const tubo=()=>{const[W,H]=ajusta($('tubo'));if(!W)return;c.fillStyle='#EFE8DC';c.fillRect(0,0,W,H);const k=H*.0195,r=E.d/2*k,x=W/2,y=H/2;ci(x,y,r,mat[E.m].c,K,2.6);ci(x,y,r*.74,'#EFE8DC',K,2);
+ if(E.d>28.2){c.setLineDash([5,5]);ci(x,y,14*k,null,R,2);c.setLineDash([])}
+ if(E.q>0){c.beginPath();for(const a of[.6,2.3,4.1]){let q=a;c.moveTo(x+Math.cos(q)*r*.74,y+Math.sin(q)*r*.74);c.lineTo(x+Math.cos(q+.1)*r*.86,y+Math.sin(q+.1)*r*.86);c.lineTo(x+Math.cos(q-.03)*r,y+Math.sin(q-.03)*r)}cor(null,R,3.4)}};
+const balanca=()=>{const[W,H]=ajusta($('bal'));if(!W)return;c.fillStyle='#EFE8DC';c.fillRect(0,0,W,H);const x=W/2,s=H/122,p=peso(E.m,E.d),g=lim(p/2.4)*2.2-1.1;
+ const f=[[x-26*s,27*s],[x-34*s,8*s],[x+14*s,8*s],[x+18*s,14*s],[x-4*s,27*s]];linha([...f.slice(0,3),f[3],f[4],f[0]],K,7*s);linha([f[4],f[1]],K,7*s);linha([...f,f[0]],mat[E.m].c,4*s);linha([f[4],f[1]],mat[E.m].c,4*s);
+ cx(x-54*s,32*s,108*s,8*s,3,'#6d747a',K,2);cx(x-44*s,42*s,88*s,74*s,10,R,K,2.4);ci(x,80*s,29*s,'#fff',K,2.2);for(let i=0;i<=6;i++){const a=-Math.PI/2-1.1+i*2.2/6;linha([[x+Math.cos(a)*22*s,80*s+Math.sin(a)*22*s],[x+Math.cos(a)*26*s,80*s+Math.sin(a)*26*s]],K,2)}
+ const a=-Math.PI/2+g;linha([[x,80*s],[x+Math.cos(a)*20*s,80*s+Math.sin(a)*20*s]],R,3.4);ci(x,80*s,4*s,K,null)};
+
+// ---------- jogo ----------
+const E={m:'aco',d:28,anda:0,bur:null,q:0,bau:false};
+let fi=0,cl=0,modo='prever',roda=null,visivel=true,fora=new Set(),pt=[0,0,0,0];
+const desenha=()=>{rua();tubo();balanca()};
+const poe=(m,d=ideal(m))=>{E.m=m;E.d=d;$('ttubo').textContent=`${mat[m].n}, ${num(d,d%1?1:0)} mm${E.q?'. Trincou':d>28.2?'. O tracejado é o de aço.':''}`;$('tbal').textContent=`${num(peso(m,d),1)} kg`};
+const diz=(t,b)=>{$('fala').hidden=false;if($('msg').textContent!==t)$('msg').textContent=t;$('fala').classList.toggle('bom',!!b)};
+const segue=t=>{$('prox').textContent=t;$('prox').hidden=false;$('prox').focus({preventScroll:true});if(innerWidth<900)$('fala').scrollIntoView({block:'center',behavior:suave})};
+const anda=(lista,d,fim)=>{E.q=0;E.anda=0;roda={t:0,lista,d,fim,dur:lista.length>1?1.9*lista.length:3.6};$('vai').disabled=true;if(innerWidth<900)document.querySelector('.mesa').scrollIntoView({block:'start',behavior:suave});if(still)para()};
+const para=()=>{const x=roda;roda=null;const m=x.lista[x.lista.length-1];E.bur=null;if(m==='ceramica'){E.q=1;E.bur=112}poe(m,x.d||ideal(m));desenha();$('conta').textContent=mat[m].n;x.fim()};
+const etapa=i=>{fi=i;cl=0;modo='prever';roda=null;const x=fases[i];E.q=0;E.bur=null;E.bau=false;poe('aco',28);$('conta').textContent='Aço';
+ $('fases').innerHTML=fases.map((y,j)=>`<li class="${j===i?'on':j<i?'ok':''}"${j===i?' aria-current="step"':''}>${j+1}. ${y.n}</li>`).join('');
+ $('tit').textContent=x.t;$('sub').textContent=x.s;for(const k of['d0','d1','d2','acao','fala','prox','fim'])$(k).hidden=true;$('perg').hidden=false;$('q').textContent=x.q;
+ $('ops').innerHTML=x.ops.map((o,j)=>`<button type="button" class="op" data-j="${j}">${o}</button>`).join('');desenha()};
+$('ops').addEventListener('click',e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;const x=fases[fi],ok=+b.dataset.j===x.certa;[...$('ops').children].forEach(o=>o.disabled=true);b.classList.add('minha');
+ const mostra=()=>{$('ops').children[x.certa].classList.add('certa');diz((ok?'Isso mesmo. ':'Não é bem assim. ')+x.porque,ok);segue(x.bota)};
+ if(!x.demo){mostra();return}diz('Veja o que acontece na rua...');anda([x.demo[0]],x.demo[1],mostra)});
+
+const livre=(ok,t)=>{$('vai').disabled=!ok;diz(t,ok)};
+// etapa 1: eliminar
+const lista=()=>{$('lista').innerHTML=ordem.map(k=>{const m=mat[k],f=fora.has(k);return`<button type="button" class="mt" data-k="${k}" aria-pressed="${f}"${modo==='feito'||roda?' disabled':''}><b><i style="background:${m.c}"></i>${m.n}</b><span>Rigidez<em style="font-style:normal">${m.e} GPa</em></span><div class="barra l1"><i style="width:${Math.min(100,m.e/2)}%"></i></div><span>Tenacidade<em style="font-style:normal">${niveis[m.t]}</em></span><div class="barra l2"><i style="width:${m.t*20}%"></i></div><u>${f?'Eliminado. Desfazer':'Eliminar'}</u></button>`}).join('')};
+const ve0=()=>{const bom=[...fora].find(k=>vivos.includes(k)),falta=ordem.filter(k=>!vivos.includes(k)&&!fora.has(k)).length;
+ if(bom)livre(false,`${mat[bom].n} passa do mínimo nas duas barras, então continua na disputa.`);
+ else if(falta===2)livre(false,'Dois materiais ficam abaixo do mínimo em uma das barras.');
+ else if(falta)livre(false,fora.has('ceramica')?'A cerâmica sai pela tenacidade. Ainda falta um, que falha na outra barra.':'O náilon sai pela rigidez: o quadro dobraria. Ainda falta um, que falha na outra barra.');
+ else livre(true,'Ficaram só os que atendem aos dois mínimos. Coloque-os na rua.')};
+$('lista').addEventListener('click',e=>{const b=e.target.closest('.mt');if(!b||b.disabled)return;const k=b.dataset.k;fora.has(k)?fora.delete(k):fora.add(k);poe(k,28);$('conta').textContent=mat[k].n;lista();ve0();desenha();$('lista').querySelector(`[data-k="${k}"]`).focus({preventScroll:true})});
+// etapa 2: diâmetro
+const ve1=()=>{const d=+$('d').value,f=flexao('aluminio',d),p=peso('aluminio',d);$('od').textContent=num(d,1)+' mm';poe('aluminio',d);
+ $('metas').innerHTML=[['Flexão, comparada ao quadro de aço',Math.round(f*100)+'%','Até 100%',f,f<=1],['Peso do quadro',num(p,2)+' kg','Até 1,4 kg (o de aço tem 2,0 kg)',p/1.4,p<=1.4]].map(([n,v,m,q,o])=>`<div class="meta ${o?'ok':'nao'}"><span>${n}</span><div class="n">${v}</div><div class="barra"><i style="width:${Math.min(100,q*50)}%"></i></div><span>${m} <em>${o?'Dentro da meta':'Fora da meta'}</em></span></div>`).join('');
+ livre(f<=1&&p<=1.4,f>1?'O quadro ainda cede mais que o de aço. Um tubo mais grosso flexiona menos.':p>1.4?'Já está mais rígido que o necessário, e o peso passou do limite.':'Tão firme quanto o de aço e bem mais leve. Pode testar.');desenha()};
+$('d').addEventListener('input',()=>{if(!roda&&modo==='decidir')ve1()});
+// etapa 3: matriz
+const totais=()=>vivos.map(k=>[k,mat[k].nota.reduce((s,n,i)=>s+n*pt[i],0)]);
+const ve2=()=>{const resta=10-pt.reduce((a,b)=>a+b),t=totais(),mx=Math.max(...t.map(x=>x[1])),tr=!!roda||modo==='feito';
+ $('pesos').innerHTML=crit.map((n,i)=>`<div class="pz"><b>${n}</b><div><button type="button" data-i="${i}" data-s="-1" aria-label="Tirar ponto de ${n}"${tr||!pt[i]?' disabled':''}>−</button><output>${pt[i]}</output><button type="button" data-i="${i}" data-s="1" aria-label="Dar ponto para ${n}"${tr||!resta?' disabled':''}>+</button></div></div>`).join('');
+ $('mz').innerHTML=t.map(([k,v])=>`<tr class="${mx&&v===mx?'v':''}"><th scope="row">${mat[k].n}</th>${mat[k].nota.map(n=>`<td>${n}</td>`).join('')}<td><div class="tot">${v}<i style="width:${v*2}%"></i></div></td></tr>`).join('');
+ $('resta').textContent=resta?`Faltam ${resta} pontos`.replace('Faltam 1 pontos','Falta 1 ponto'):'10 pontos distribuídos';
+ if(tr)return;const er=clientes[cl].erro(pt);livre(!resta&&!er,resta?'Dê mais pontos ao que o cliente mais valoriza.':er||'Os pontos refletem o pedido do cliente. Veja quem venceu na matriz.')};
+$('pesos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const{i,s}=b.dataset;pt[i]+=+s;ve2();const n=$('pesos').querySelector(`[data-i="${i}"][data-s="${s}"]`);(n.disabled?$('pesos').querySelector(`[data-i="${i}"]:not(:disabled)`):n)?.focus({preventScroll:true})});
+
+const decidir=()=>{modo='decidir';E.q=0;E.bur=null;E.anda=0;$('perg').hidden=$('prox').hidden=true;$('d'+fi).hidden=$('acao').hidden=false;$('resta').textContent='';
+ $('vai').textContent=fi===2?'Montar a bicicleta':'Testar na rua';
+ if(fi===0){fora.clear();$('sub').textContent=fases[0].tarefa;poe('aco',28);lista();ve0()}
+ if(fi===1){$('sub').textContent=fases[1].tarefa;$('d').disabled=false;$('d').value=28;$('conta').textContent='Alumínio';ve1()}
+ if(fi===2){pt=[0,0,0,0];$('tit').textContent=clientes[cl].t;$('sub').textContent=clientes[cl].s;E.bau=cl===0;poe('aco');$('conta').textContent='';ve2()}
+ desenha();$('tit').scrollIntoView({block:'start',behavior:suave})};
+$('vai').addEventListener('click',()=>{if(roda||$('vai').disabled)return;diz('Testando...');
+ if(fi===0){anda(vivos,0,()=>{modo='feito';lista();diz('Os quatro passaram pelo buraco sem quebrar nem ceder. Cada um usa um tubo de tamanho diferente, e a próxima etapa mostra o motivo.',true);segue('Próxima etapa')});lista()}
+ else if(fi===1){$('d').disabled=true;const d=+$('d').value;anda(['aluminio'],d,()=>{modo='feito';diz(`Com ${num(d,1)} mm, o quadro de alumínio fica tão firme quanto o de aço e pesa ${num(peso('aluminio',d),2)} kg em vez de 2,0 kg. É um bom ganho, mas longe de ficar três vezes mais leve.`,true);segue('Próxima etapa')})}
+ else{const v=totais().sort((a,b)=>b[1]-a[1])[0][0];anda([v],0,()=>{modo='feito';ve2();diz(clientes[cl].bom,true);segue(clientes[cl].b)});ve2()}});
+$('prox').addEventListener('click',()=>{if(modo==='prever'){decidir();return}
+ if(fi<2){etapa(fi+1);$('fases').scrollIntoView({block:'start',behavior:suave});return}
+ if(cl===0){cl=1;decidir();return}
+ $('fala').hidden=$('acao').hidden=true;$('fim').hidden=false;$('fim').focus({preventScroll:true});$('fim').scrollIntoView({block:'start',behavior:suave})});
+$('denovo').addEventListener('click',()=>{etapa(0);scrollTo({top:0,behavior:suave})});
+
+etapa(0);
+const ro=new ResizeObserver(desenha);for(const i of['rua','tubo','bal'])ro.observe($(i));
+const io=new IntersectionObserver(e=>{visivel=e[0].isIntersecting});io.observe($('rua'));
+document.fonts?.ready.then(desenha);
+if(!still){let u=0;const passo=a=>{const dt=Math.min(.05,(a-u)/1000);u=a;
+ if(roda){const x=roda;x.t+=dt;const n=x.lista.length,p=lim(x.t/x.dur),i=Math.min(n-1,Math.floor(p*n)),f=p*n-i,m=x.lista[i],quebra=m==='ceramica';
+  if(E.m!==m||x.t<=dt){poe(m,x.d||ideal(m));$('conta').textContent=mat[m].n}
+  const trava=quebra&&f>.5;if(!trava)E.anda+=dt*330/(n>1?1:1.6);
+  E.bur=trava?112:quebra?112+(.5-f)*640:340-f*680;if(trava){E.q=1-(1-lim((f-.5)/.22))**3;if(!x.tr){x.tr=1;poe(m,x.d)}}
+  if(p>=1)para();if(visivel)desenha()}
+ requestAnimationFrame(passo)};requestAnimationFrame(passo)}
+}
+</script>
+<!-- ga:start -->
+<style>#ck{position:fixed;left:16px;bottom:16px;z-index:60;max-width:340px;background:#0C0C0C;color:#e8e2da;font:14px/1.45 Inter,system-ui,sans-serif;padding:14px 16px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.25)}#ck p{margin:0 0 10px}#ck div{display:flex;gap:8px}#ck button{font:600 13.5px Inter,system-ui,sans-serif;border-radius:999px;padding:7px 16px;cursor:pointer;border:1px solid rgba(255,255,255,.25)}#ck .a{background:#BC1626;border-color:#BC1626;color:#fff}#ck .r{background:transparent;color:#fff}#ck button:focus-visible{outline:2px solid #E83444;outline-offset:2px}@media(max-width:520px){#ck{left:10px;right:10px;bottom:10px;max-width:none}}</style>
+<script>
+(function(){if(location.hostname!=='descubramanufatura.github.io')return;
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;
+var k='dm-consent',c=null;try{c=localStorage.getItem(k)}catch(e){}
+gtag('consent','default',{analytics_storage:c==='yes'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-Z4VKFEJXKD');
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-Z4VKFEJXKD';document.head.appendChild(s);
+if(c)return;
+var b=document.createElement('div');b.id='ck';b.setAttribute('role','region');b.setAttribute('aria-label','Aviso de cookies');
+b.innerHTML='<p>Usamos cookies do Google Analytics só para contar as visitas e melhorar o site.</p><div><button class="a" type="button">Aceitar</button><button class="r" type="button">Recusar</button></div>';
+function done(v){try{localStorage.setItem(k,v)}catch(e){}if(v==='yes')gtag('consent','update',{analytics_storage:'granted'});b.remove()}
+b.querySelector('.a').onclick=function(){done('yes')};b.querySelector('.r').onclick=function(){done('no')};
+document.body.appendChild(b)})();
+</script>
+<!-- ga:end -->
+</body>
+</html>

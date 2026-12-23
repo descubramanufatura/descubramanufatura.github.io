@@ -75,6 +75,7 @@ header .w{display:flex;align-items:center;gap:22px;height:68px}
 nav{display:flex;gap:4px}
 nav a{text-decoration:none;font-size:15px;font-weight:500;padding:12px 10px;border-radius:6px}
 nav a:hover{background:var(--sand)}
+@media(max-width:1100px){nav{gap:0}nav a{padding:12px 7px}}
 header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}header .btn{white-space:nowrap;min-height:44px;padding:8px 18px;font-size:15px}
 .menu{display:none}
 
@@ -236,9 +237,13 @@ footer{font-size:16px}footer a{color:#fff}
 .gl a{display:block;padding:7px 0}
 .off{border-top:1px solid #3a3633;padding-top:20px;margin-top:40px;max-width:none}
 
+.desa .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,56px);align-items:center}
+.dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.dg a{background:var(--paper);border-radius:16px;overflow:hidden;text-decoration:none;padding-bottom:18px}
+.dg video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#EFE8DC}.dg b{display:block;font:700 20px/1.2 "Space Grotesk",sans-serif;padding:16px 16px 0}.dg span{display:block;padding:4px 16px 0;font-size:15px;line-height:1.4;color:var(--mut)}.dg a:hover b{color:var(--red)}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:1020px){
-.abre,.tres,.venn{grid-template-columns:minmax(0,1fr)}.venn>div{max-width:620px}.egs{grid-template-columns:repeat(4,minmax(0,1fr))}.trio>div{grid-template-columns:120px minmax(0,1fr);gap:14px}.trio canvas{height:100px}
+.abre,.tres,.venn,.desa .w{grid-template-columns:minmax(0,1fr)}.venn>div{max-width:620px}.egs{grid-template-columns:repeat(4,minmax(0,1fr))}.trio>div{grid-template-columns:120px minmax(0,1fr);gap:14px}.trio canvas{height:100px}
 nav{display:none}.menu{display:block;position:relative}
 .menu summary{list-style:none;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;border-radius:8px;background:var(--sand)}
 .menu summary::-webkit-details-marker{display:none}
@@ -260,6 +265,7 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 .make{display:flex;flex-direction:column}.stage{order:-1;height:240px;position:sticky;top:76px;z-index:2;margin-bottom:22px}
 .fluxo{grid-template-columns:minmax(0,1fr);margin:0}.fluxo button{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;padding:0 0 30px}.fluxo i{grid-row:1/3}.fluxo h3{font-size:18px;align-self:end}.fluxo span{font-size:15.5px}
 .fluxo li:not(:last-child)::before{left:22px;right:auto;top:54px;bottom:14px;width:4px;height:auto}.fluxo li:not(:last-child)::after{left:15px;right:auto;top:auto;bottom:4px;width:18px;height:14px;clip-path:polygon(0 0,100% 0,50% 100%)}
+.dg{grid-template-columns:minmax(0,1fr)}.dg a{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:1fr 1fr;padding:0}.dg video{grid-row:1/3;height:112px;aspect-ratio:auto}.dg b{align-self:end}
 .sala{grid-template-columns:minmax(0,1fr);padding:22px}.vids{justify-content:center}
 .four{grid-template-columns:minmax(0,1fr);gap:16px}.loc>div:last-child ul{columns:2 120px}.trio>div{grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px}.trio canvas{height:96px}
 .bar{grid-template-columns:minmax(0,1fr)}.conc .bar{grid-template-columns:88px minmax(0,1fr)}.dupla p{min-height:0}
@@ -350,9 +356,9 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 <body>
 <header><div class="w">
 <a class="brand" href="index.html"><img src="img/icon-light-hi.png" alt="" width="39" height="42"><span>DESCUBRA<b>MANUFATURA</b></span></a>
-<nav aria-label="Seções"><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#campus">Campus</a><a href="index.html#faq">Dúvidas</a></nav>
+<nav aria-label="Seções"><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#campus">Campus</a><a href="index.html#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></nav>
 <a class="btn" href="index.html#como-entrar" aria-label="Como ingressar"><i>Como ingressar</i><u>Ingressar</u></a>
-<details class="menu"><summary>Menu</summary><div><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar engenharias</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#egressos">Egressos</a><a href="index.html#campus">Campus</a><a href="index.html#oportunidades">IC e intercâmbio</a><a href="index.html#faq">Dúvidas</a></div></details>
+<details class="menu"><summary>Menu</summary><div><a href="index.html#o-que-e">O curso</a><a href="index.html#comparar">Comparar engenharias</a><a href="index.html#grade">Grade</a><a href="index.html#laboratorios">Laboratórios</a><a href="index.html#carreira">Carreira</a><a href="index.html#egressos">Egressos</a><a href="index.html#campus">Campus</a><a href="index.html#oportunidades">IC e intercâmbio</a><a href="index.html#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></div></details>
 </div></header>
 <main>
 <section class="r gh"><div class="w"><div><p class="crumb"><a href="index.html">Engenharia de Manufatura na Unicamp</a> › Engenharia de Produção na Unicamp</p>
