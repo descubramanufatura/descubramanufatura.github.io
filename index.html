@@ -196,6 +196,9 @@ header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}
 .three>div{border-top:2px solid var(--red);padding-top:16px}
 .orgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 36px;margin-top:30px}
 .org{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px}.org img{width:84px;height:84px;border-radius:50%}
+.cargos{gap:34px 36px;margin-top:30px}@media(min-width:701px){.cargos{grid-template-columns:repeat(6,minmax(0,1fr))}.cargos>div{grid-column:span 2}.cargos>div:nth-child(n+4){grid-column:span 3}}
+.cargos .gr{font-size:15px;line-height:1.45;color:var(--mut)}.cargos .gr b{font-weight:600}
+.org .q{margin-top:8px}.org .q b{color:var(--red);font-weight:600}
 .org small{color:var(--red);font-weight:600;font-size:14px}.org p{font-size:16px;line-height:1.45;margin-top:4px}
 
 .op figure{height:clamp(240px,28vw,380px);margin-bottom:26px}
@@ -346,13 +349,15 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 <div id="labs" style="margin-top:44px"></div><p class="src">Fontes: site da FCA e PPC 2023. Fotos ilustrativas de processos de fabricação.</p></div></section>
 
 <section class="alt" id="carreira"><div class="w">
-<h2>O cargo de engenheiro de manufatura</h2><p class="lead">Quanto ganha quem já trabalha no cargo e quem contrata.</p>
+<h2>O cargo de engenheiro de manufatura</h2><p class="lead">Quanto ganha quem já trabalha no cargo, quem contrata e que outros cargos o curso abre.</p>
 <p>Os valores abaixo são de quem já trabalha como engenheiro de manufatura, somando todos os níveis de experiência. Não é o salário de quem acaba de se formar: a carreira costuma começar com estágio, trainee ou cargo júnior, e o salário cresce com a experiência.</p>
 <div class="bars" id="sal"></div>
 <p class="src">Valores brutos, só de referência, não uma promessa de salário.</p></div></section>
 <figure class="full"><img src="img/fotos/fabrica.webp" alt="Linha de montagem de carros com robôs industriais" loading="lazy"><figcaption>Foto: Lenny Kuhne / Unsplash</figcaption></figure>
 <section class="alt"><div class="w"><h3 class="h" style="margin:0">Quem anunciou vagas para o cargo em 2026</h3><div class="jobs" id="vagas"></div>
-<p class="src">Fonte: Jooble, Glassdoor, Vagas.com e SEESP. Não indica parceria com o curso.</p></div></section>
+<p class="src">Fonte: Jooble, Glassdoor, Vagas.com e SEESP. Não indica parceria com o curso.</p>
+<h3 class="h">O curso também abre portas para outros cargos da indústria</h3><p>Engenheiro de manufatura é só uma das opções. A mesma formação prepara para outras áreas da fábrica, e várias disciplinas da grade já apontam para elas.</p>
+<div class="three cargos" id="cargos"></div><p class="src">Disciplinas do PPC 2023. Os nomes dos cargos e os requisitos mudam de empresa para empresa.</p></div></section>
 
 <section id="egressos"><div class="w"><div class="two" style="align-items:center"><div>
 <h2>Onde estão os formados do curso</h2><p class="lead">A formação vai além do cargo de engenheiro de manufatura. Segundo o PPC, o egresso pode atuar em qualquer campo que produza bens, e muitos formados também seguem para tecnologia, finanças, consultoria e consumo.</p></div>
@@ -379,7 +384,7 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 <div class="three"><div><h3>Restaurante universitário</h3><p>Serve café da manhã, almoço e jantar nos campi de Limeira.</p></div><div><h3>Circular</h3><p>Liga os dois campi de Limeira: a FCA (campus 2) e a FT e o Cotil (campus 1).</p></div><div><h3>Intercamp até Campinas</h3><p>Fretado gratuito para atividades no campus de Barão Geraldo. Alunos de Limeira têm 60 viagens por semestre, até 2 por dia.</p></div></div>
 <h3 class="h">Conheça a FCA em vídeo</h3><a class="vid" data-yt="qatQOzWjCBo" href="https://www.youtube.com/watch?v=qatQOzWjCBo" target="_blank" rel="noopener"><img src="img/fotos/fca-patio.webp" alt="Pátio da FCA da Unicamp, em Limeira" loading="lazy"><b>Vídeo institucional da FCA Unicamp</b></a>
 <p class="src">Vídeo da Faculdade de Ciências Aplicadas (Unicamp), no YouTube.</p>
-<h3 class="h">Muito além da sala de aula</h3><p>Organizações estudantis da FCA que você pode conhecer. Algumas delas valem créditos como disciplina de Extensão.</p>
+<h3 class="h">Muito além da sala de aula</h3><p>Entrar em uma organização estudantil ajuda a testar uma área e a direcionar a carreira ainda na graduação. Quer seguir na engenharia? O Baja é um bom começo. Quer ir para o mercado financeiro? A Liga do Mercado Financeiro faz sentido. Prefere trabalhar com dados? Vale entrar na Liga de Data Science.</p><p>Nada disso é definitivo: dá para experimentar e mudar de caminho. Algumas organizações também valem créditos como disciplina de Extensão.</p>
 <div class="orgs" id="orgs"></div><p class="src">Fontes: site da FCA (Organizações Estudantis), Manual do Ingressante da FCA e Prefeitura Universitária de Limeira.</p></div></section>
 
 <section class="alt op" id="oportunidades"><div class="w"><h2>Pesquisa e intercâmbio já na graduação</h2>
@@ -464,15 +469,23 @@ const eg=[['Indústria e engenharia',[['bosch','Bosch'],['hyundai','Hyundai'],['
 const vagas=[['Emerson','Engenheiro(a) de Manufatura','São Paulo, SP'],['GM','Engenheiro(a) de Manufatura','São José dos Campos, SP'],['BorgWarner','Engenheiro de Manufatura','Montagem e testes de baterias'],['Camaco','Eng. de Manufatura Avançada','Atibaia, SP'],['Bosch','Estágio em Eng. de Manufatura','Sorocaba, SP'],['ZF','Engenheiro(a) de Processos','Limeira, SP'],['Benteler','Estágio em Eng. de Manufatura','Campinas, SP'],['GE Vernova','Eng. de Processos Industriais','Campinas, SP']];
 const vlogo={'Emerson':'v_emerson','GM':'v_gm','BorgWarner':'v_borgwarner','Bosch':'bosch','ZF':'v_zf','Benteler':'v_benteler','GE Vernova':'v_gevernova'};
 
-const orgs=[['camp','C.A.M.P.','Centro acadêmico','Centro Acadêmico de Manufatura e Produção. Representa os alunos e divulga os cursos em escolas públicas.'],
- ['baja','Equipe Torque Baja','Competição','Projeta e constrói veículos off-road para competições Baja SAE há mais de 15 anos.'],
- ['aaaki','AAAKI','Atlética','Associação Atlética Acadêmica Kamal Ismail: esporte, jogos universitários e eventos.'],
- ['integra','Integra','Empresa júnior','Consultoria em engenharia e gestão, com mais de 70 projetos realizados.'],
- ['esf','Engenheiros Sem Fronteiras','Comunidade','Primeiro núcleo do ESF no estado de São Paulo, com projetos para a comunidade de Limeira.'],
- ['enactus','Enactus','Empreendedorismo social','Projetos de negócio para melhorar a vida da comunidade.'],
- ['liga','Liga do Mercado Financeiro','Liga acadêmica','Palestras, cursos e networking com o mercado financeiro.'],
- ['ds','Liga de Data Science','Liga acadêmica','Programação, análise de dados e inteligência artificial.'],
- ['mte','MTE','Desenvolvimento profissional','Mercado de Trabalho em Engenharia: workshops, palestras e visitas técnicas.']];
+// Outros cargos que o curso abre: cargo, o que faz, disciplinas da grade ligadas a ele.
+const cargos=[['Engenheiro de processos','Define e melhora a forma de fabricar cada peça.','Usinagem, Conformação Mecânica, Fundição e Soldagem'],
+ ['Engenheiro de produto','Desenvolve o produto e cuida para que ele possa ser fabricado.','Metodologia de Projeto, Gestão do Desenvolvimento de Produto'],
+ ['Engenheiro da qualidade','Mede, controla e reduz os defeitos da produção.','Gestão da Qualidade, Metrologia Industrial'],
+ ['Engenheiro de manutenção','Mantém as máquinas funcionando e evita paradas.','Manutenção Industrial, Tecnologia Mecânica'],
+ ['Engenheiro de projetos','Coordena prazo, custo e equipe, como na instalação de uma linha nova.','Gestão de Projetos, Fundamentos de Finanças e Custos']];
+
+// Último campo: "Para quem quer ..." (o caminho de carreira ligado à organização).
+const orgs=[['camp','C.A.M.P.','Centro acadêmico','Centro Acadêmico de Manufatura e Produção. Representa os alunos e divulga os cursos em escolas públicas.','representar pessoas e liderar'],
+ ['baja','Equipe Torque Baja','Competição','Projeta e constrói veículos off-road para competições Baja SAE há mais de 15 anos.','seguir na engenharia e projetar veículos'],
+ ['aaaki','AAAKI','Atlética','Associação Atlética Acadêmica Kamal Ismail: esporte, jogos universitários e eventos.','organizar eventos e trabalhar em equipe'],
+ ['integra','Integra','Empresa júnior','Consultoria em engenharia e gestão, com mais de 70 projetos realizados.','trabalhar com consultoria e gestão'],
+ ['esf','Engenheiros Sem Fronteiras','Comunidade','Primeiro núcleo do ESF no estado de São Paulo, com projetos para a comunidade de Limeira.','usar a engenharia em projetos sociais'],
+ ['enactus','Enactus','Empreendedorismo social','Projetos de negócio para melhorar a vida da comunidade.','empreender com impacto social'],
+ ['liga','Liga do Mercado Financeiro','Liga acadêmica','Palestras, cursos e networking com o mercado financeiro.','ir para o mercado financeiro'],
+ ['ds','Liga de Data Science','Liga acadêmica','Programação, análise de dados e inteligência artificial.','trabalhar com dados e tecnologia'],
+ ['mte','MTE','Desenvolvimento profissional','Mercado de Trabalho em Engenharia: workshops, palestras e visitas técnicas.','conhecer empresas e se preparar para vagas']];
 
 const cal=[['Maio e junho','Pedido de isenção da taxa'],['Agosto','Inscrições do Vestibular'],['Outubro','1ª fase e inscrição no Enem-Unicamp'],['Fim de novembro','2ª fase, em dois dias'],['Janeiro','1ª chamada e matrícula'],['Fevereiro','Início das aulas']];
 
@@ -499,7 +512,8 @@ const sal=[['Início de carreira','Vagas.com',7100,'abaixo de R$ 7.100','g'],['M
 $('sal').innerHTML=sal.map(([a,f,v,t,c])=>`<div class="bar"><span><b>${a}</b><small>${f}</small></span><div><i class="${c}" style="width:${v/120}%">${t}</i></div></div>`).join('');
 $('egs').innerHTML=eg.flatMap(([s,l])=>l.map(([f,n])=>`<div><img src="img/empresas/${f}.webp" alt="${esc(n)}" loading="lazy"><small>${esc(s.split(' e ')[0])}</small></div>`)).join('');
 $('vagas').innerHTML=vagas.map(([e,c,l])=>`<div class="job"><span>${vlogo[e]?`<img src="img/empresas/${vlogo[e]}.webp" alt="" loading="lazy">`:esc(e[0])}</span><div><h3>${esc(e)}</h3><p>${esc(c)} · ${esc(l)}</p></div></div>`).join('');
-$('orgs').innerHTML=orgs.map(([f,n,k,d])=>`<div class="org"><img src="img/orgs/${f}.webp" alt="" loading="lazy"><div><small>${esc(k)}</small><h3>${esc(n)}</h3><p>${esc(d)}</p></div></div>`).join('');
+$('cargos').innerHTML=cargos.map(([n,d,g])=>`<div><h3>${esc(n)}</h3><p>${esc(d)}</p><p class="gr"><b>Na grade:</b> ${esc(g)}</p></div>`).join('');
+$('orgs').innerHTML=orgs.map(([f,n,k,d,q])=>`<div class="org"><img src="img/orgs/${f}.webp" alt="" loading="lazy"><div><small>${esc(k)}</small><h3>${esc(n)}</h3><p>${esc(d)}</p><p class="q"><b>Para quem quer</b> ${esc(q)}</p></div></div>`).join('');
 $('cal').innerHTML=cal.map(([m,t],i)=>`<div><b>${esc(m)}</b><span>${esc(t)}</span>${i>3?'<em>Ano seguinte</em>':''}</div>`).join('');
 $('seats').innerHTML=Array.from({length:60},(_,i)=>`<i class="${i<36?'v':i<45?'c':i<51?'e':''}"></i>`).join('');
 $('faqs').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
