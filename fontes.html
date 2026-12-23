@@ -193,6 +193,9 @@ header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}
 .three>div{border-top:2px solid var(--red);padding-top:16px}
 .orgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 36px;margin-top:30px}
 .org{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px}.org img{width:84px;height:84px;border-radius:50%}
+.cargos{gap:34px 36px;margin-top:30px}@media(min-width:701px){.cargos{grid-template-columns:repeat(6,minmax(0,1fr))}.cargos>div{grid-column:span 2}.cargos>div:nth-child(n+4){grid-column:span 3}}
+.cargos .gr{font-size:15px;line-height:1.45;color:var(--mut)}.cargos .gr b{font-weight:600}
+.org .q{margin-top:8px}.org .q b{color:var(--red);font-weight:600}
 .org small{color:var(--red);font-weight:600;font-size:14px}.org p{font-size:16px;line-height:1.45;margin-top:4px}
 
 .op figure{height:clamp(240px,28vw,380px);margin-bottom:26px}
