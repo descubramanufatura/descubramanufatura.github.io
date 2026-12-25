@@ -202,6 +202,10 @@ header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}
 .org .q{margin-top:8px}.org .q b{color:var(--red);font-weight:600}
 .org small{color:var(--red);font-weight:600;font-size:14px}.org p{font-size:16px;line-height:1.45;margin-top:4px}
 
+.mapa{width:100%;height:auto}.mapa .c{font:700 28px "Space Grotesk",sans-serif}.mapa .d{font:500 22px Inter,sans-serif;fill:var(--mut)}
+.fab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}.fab>div{background:#fff;border-radius:16px;padding:20px}
+.fab canvas{width:100%;height:150px;margin-bottom:16px}.fab p{margin-top:5px;color:var(--mut);font-size:15.5px;line-height:1.45}
+
 .op figure{height:clamp(240px,28vw,380px);margin-bottom:26px}
 .op .n{font-size:25px}.op figure,.two figure{border-radius:16px;overflow:hidden}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1.5px solid currentColor;border-radius:99px;padding:5px 14px;font-size:15px}
@@ -243,6 +247,7 @@ footer{font-size:16px}footer a{color:#fff}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:1020px){
+.fab{grid-template-columns:repeat(2,minmax(0,1fr))}
 .abre,.tres,.venn,.desa .w{grid-template-columns:minmax(0,1fr)}.venn>div{max-width:620px}.egs{grid-template-columns:repeat(4,minmax(0,1fr))}.trio>div{grid-template-columns:120px minmax(0,1fr);gap:14px}.trio canvas{height:100px}
 nav{display:none}.menu{display:block;position:relative}
 .menu summary{list-style:none;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;border-radius:8px;background:var(--sand)}
@@ -266,6 +271,7 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 .fluxo{grid-template-columns:minmax(0,1fr);margin:0}.fluxo button{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;padding:0 0 30px}.fluxo i{grid-row:1/3}.fluxo h3{font-size:18px;align-self:end}.fluxo span{font-size:15.5px}
 .fluxo li:not(:last-child)::before{left:22px;right:auto;top:54px;bottom:14px;width:4px;height:auto}.fluxo li:not(:last-child)::after{left:15px;right:auto;top:auto;bottom:4px;width:18px;height:14px;clip-path:polygon(0 0,100% 0,50% 100%)}
 .dg{grid-template-columns:minmax(0,1fr)}.dg a{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:1fr 1fr;padding:0}.dg video{grid-row:1/3;height:112px;aspect-ratio:auto}.dg b{align-self:end}
+.fab{grid-template-columns:minmax(0,1fr)}.fab>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:center;padding:14px}.fab canvas{height:96px;margin:0}
 .sala{grid-template-columns:minmax(0,1fr);padding:22px}.vids{justify-content:center}
 .four{grid-template-columns:minmax(0,1fr);gap:16px}.loc>div:last-child ul{columns:2 120px}.trio>div{grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px}.trio canvas{height:96px}
 .bar{grid-template-columns:minmax(0,1fr)}.conc .bar{grid-template-columns:88px minmax(0,1fr)}.dupla p{min-height:0}
@@ -393,7 +399,30 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 <h3 class="h">Muito além da sala de aula</h3><p>Entrar em uma organização estudantil ajuda a testar uma área e a direcionar a carreira ainda na graduação. Quer seguir na engenharia? O Baja é um bom começo. Quer ir para o mercado financeiro? A Liga do Mercado Financeiro faz sentido. Prefere trabalhar com dados? Vale entrar na Liga de Data Science.</p><p>Nada disso é definitivo: dá para experimentar e mudar de caminho. Algumas organizações também valem créditos como disciplina de Extensão.</p>
 <div class="orgs" id="orgs"></div><p class="src">Fontes: site da FCA (Organizações Estudantis), Manual do Ingressante da FCA e Prefeitura Universitária de Limeira.</p></div></section>
 
-<section class="alt op" id="oportunidades"><div class="w"><h2>Pesquisa e intercâmbio já na graduação</h2>
+<section class="alt" id="limeira"><div class="w"><div class="two" style="align-items:center"><div>
+<h2>Limeira</h2>
+<p class="lead">Muita gente só ouve falar de Limeira quando escolhe o curso. É uma cidade de cerca de 300 mil habitantes no interior de São Paulo, com fábricas de rodas, câmeras automotivas, papel e joias.</p>
+<div class="rows"><div><h3>Campinas a 55 km</h3><p>O Intercamp, ônibus gratuito da Unicamp, leva até o campus de Barão Geraldo.</p></div><div><h3>São Paulo a cerca de 150 km</h3><p>A ligação é direta, pelas rodovias Anhanguera e Bandeirantes.</p></div><div><h3>Aeroporto de Viracopos a cerca de 65 km</h3><p>Para quem vem de avião de outros estados.</p></div></div></div>
+<div><svg class="mapa" viewBox="-52 0 634 640" role="img" aria-label="Mapa esquemático: Limeira fica a 55 km de Campinas, a cerca de 65 km do aeroporto de Viracopos e a cerca de 150 km de São Paulo">
+<rect x="-52" width="634" height="640" rx="16" fill="#EFE8DC"/>
+<g fill="none" stroke-linecap="round"><path d="M150 70L40 151M295 194L267 283" stroke="#b9ad9b" stroke-width="4" stroke-dasharray="2 11"/>
+<path d="M150 70Q245 115 295 194Q370 384 489 542" stroke="#BC1626" stroke-width="7"/></g>
+<g stroke="#0C0C0C" stroke-width="4"><circle cx="40" cy="151" r="9" fill="#fff"/><circle cx="295" cy="194" r="12" fill="#fff"/><circle cx="267" cy="283" r="9" fill="#fff"/><circle cx="489" cy="542" r="15" fill="#fff"/></g>
+<circle cx="150" cy="70" r="28" fill="#BC1626" opacity=".18"/><circle cx="150" cy="70" r="15" fill="#BC1626" stroke="#0C0C0C" stroke-width="4"/>
+<text x="188" y="52" text-anchor="start"><tspan class="c" fill="#BC1626">Limeira</tspan><tspan class="d" x="188" dy="26">FCA Unicamp</tspan></text><text x="40" y="193" text-anchor="middle"><tspan class="c" fill="#0C0C0C">Piracicaba</tspan></text><text x="323" y="196" text-anchor="start"><tspan class="c" fill="#0C0C0C">Campinas</tspan><tspan class="d" x="323" dy="26">55 km</tspan></text><text x="243" y="285" text-anchor="end"><tspan class="c" fill="#0C0C0C">Viracopos</tspan><tspan class="d" x="243" dy="26">aeroporto, 65 km</tspan></text><text x="489" y="588" text-anchor="middle"><tspan class="c" fill="#0C0C0C">São Paulo</tspan><tspan class="d" x="489" dy="26">cerca de 150 km</tspan></text>
+</svg></div></div>
+<h3 class="h">O que se fabrica em Limeira</h3><p>Alguns exemplos do que sai das fábricas da cidade onde você vai estudar.</p>
+<div class="fab"><div><canvas data-i="roda"></canvas><div><h4>Rodas de carro</h4><p>A Maxion faz rodas de aço e, desde 2016, também de alumínio.</p></div></div><div><canvas data-i="camera"></canvas><div><h4>Câmeras para carros</h4><p>A ZF produz câmeras frontais inteligentes, que antes eram importadas.</p></div></div><div><canvas data-i="papel"></canvas><div><h4>Papel e celulose</h4><p>A Suzano tem fábrica e centro de tecnologia na cidade.</p></div></div><div><canvas data-i="joia"></canvas><div><h4>Joias folheadas</h4><p>São mais de 3,6 mil empresas e cerca de 20 mil empregos diretos.</p></div></div></div>
+<p class="src">Fontes: <a href="https://www.iochpe.com.br/en/the-company/locations/limeira/">Iochpe-Maxion</a>, <a href="https://www.autodata.com.br/noticias/2025/10/14/zf-nacionaliza-a-producao-de-camaras-frontais-inteligentes-em-limeira/95412/">AutoData</a>, <a href="https://www.suzano.com.br/en/sustainability/people/neighboring-communities/sao-paulo">Suzano</a> e <a href="https://www.limeira.sp.gov.br/imprensa/noticias/desenvolvimento-economico/limeira-comemora-o-dia-do-joalheiro-e-consolida-posicao-como-polo-nacional-da-joia-folheada">Prefeitura de Limeira</a>. A presença de uma empresa não indica parceria com o curso.</p>
+<h3 class="h">Como é morar em Limeira</h3>
+<div class="two" style="margin-top:24px;align-items:center"><figure style="aspect-ratio:1500/920"><img src="img/fotos/fca-bairro.webp" alt="Campus da FCA visto do alto, com as casas do bairro em volta" loading="lazy"><figcaption>O campus da FCA e o bairro em volta</figcaption></figure>
+<div class="rows" style="margin-top:0"><div><h3>Moradia</h3><p>Há kitnets, apartamentos e casas para alugar nos bairros em volta do campus. Para ajudar com o aluguel, a Unicamp oferece auxílio-moradia de R$&nbsp;725 por mês, por seleção socioeconômica.</p></div><div><h3>Alimentação</h3><p>O restaurante universitário fica no próprio campus da FCA. A refeição custa R$&nbsp;3 para estudantes, e há café da manhã, almoço e jantar.</p></div></div></div>
+<h3 class="h">O que fazer no tempo livre</h3>
+<div class="three" style="margin-top:24px"><div><h3>Shoppings e cinema</h3><p>São dois shoppings com cinema, lojas e praça de alimentação: o Pátio Limeira e o Limeira Shopping.</p></div><div><h3>Parques</h3><p>O Horto Florestal tem trilhas, lagos e entrada gratuita. O Parque Cidade tem ciclovia, pista de caminhada e espaços para esporte.</p></div><div><h3>Bares, cultura e festas</h3><p>Há bares e restaurantes em vários bairros, shows e peças no Teatro Vitória e eventos como a Festa Alemã.</p></div></div>
+<p class="src">Valores de 2026, que mudam com o tempo. Fontes: <a href="https://deape.unicamp.br/valores-de-bolsas/">DEAPE</a>, <a href="https://www.unicamp.br/en/noticias/2026/05/06/alimentacao-saudavel-e-acessivel-e-pilar-da-politica-de-permanencia-estudantil-na-unicamp/">Unicamp</a>, <a href="https://www.quintoandar.com.br/guias/?p=2475618">QuintoAndar</a>, <a href="https://maishm.com.br/blog/shopping-patio-limeira/">Mais HM</a>, <a href="https://www.adorocinema.com/programacao/cinema-F0498/">AdoroCinema</a> e <a href="https://gazetadelimeira.com.br/noticia/regiao/2025/08/populacao-de-limeira-ultrapassa-300-mil-habitantes/jN0Y">IBGE, pela Gazeta de Limeira</a>. Mapa esquemático.</p>
+</div></section>
+
+<section class="op" id="oportunidades"><div class="w"><h2>Pesquisa e intercâmbio já na graduação</h2>
 <div class="two" style="margin-top:44px"><div><figure><img src="img/fotos/microscope.webp" alt="Estudante usando um microscópio" loading="lazy" style="object-position:50% 40%"><figcaption>Foto: Chidera Faustina Okeke / Unsplash</figcaption></figure>
 <h3 class="n">Iniciação científica</h3><p>A IC coloca você num projeto de pesquisa de verdade, orientado por um docente. Não é obrigatória, mas enriquece muito a graduação, e os resultados são apresentados no Congresso de IC da Unicamp.</p>
 <div class="tags"><span>PIBIC · CNPq</span><span>PIBITI · CNPq</span><span>Pesquisa DEAPE/Unicamp</span><span>FAPESP</span><span>IC voluntária</span></div>
@@ -625,6 +654,7 @@ import { use, g, clamp } from './desenhos/lib2d.js';
 import { lathe } from './desenhos/parts.js';
 import { I, linha } from './desenhos/cenas.js';
 import { E } from './desenhos/engenharias.js';
+import { L } from './desenhos/limeira.js';
 const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const arte = {
   eletrica: { w: 560, h: 390, f: t => E.eletrica(t) },
@@ -637,7 +667,7 @@ const arte = {
   desenho: { f: t => I.desenho(t, parado ? 5 : t % 5) },
 };
 const telas = [...document.querySelectorAll('canvas[data-i]')].map(el => {
-  const n = el.dataset.i, a = { w: 480, h: 430, f: t => (I[n] || E[n])(t, 5), ...arte[n] };
+  const n = el.dataset.i, a = { w: 480, h: 430, f: t => (I[n] || E[n] || L[n])(t, 5), ...arte[n] };
   el.setAttribute('aria-hidden', 'true');
   return { el, a, x: el.getContext('2d'), vis: true, w: 0, h: 0 };
 });
