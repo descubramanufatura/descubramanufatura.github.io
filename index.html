@@ -179,8 +179,8 @@ header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}
 .job>span{width:64px;height:48px;background:#fff;display:grid;place-items:center;padding:6px;border-radius:6px;font:700 22px "Space Grotesk"}
 .job img{max-height:36px;object-fit:contain}.job p{margin:2px 0 0;color:var(--mut);font-size:16px}
 
-.egs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px;margin-top:44px}
-.egs div{border:1px solid var(--line);border-radius:12px;padding:12px 3px 10px;text-align:center}.egs img{padding-inline:6px}
+.egs{--n:7;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:44px}
+.egs div{flex:0 0 calc((100% - 12px*(var(--n) - 1))/var(--n) - .01px);border:1px solid var(--line);border-radius:12px;padding:12px 3px 10px;text-align:center}.egs img{padding-inline:6px}
 .egs img{width:100%;height:66px;object-fit:contain}.egs small{display:block;margin-top:8px;font-size:13px;color:var(--mut)}
 
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 28px;margin-top:34px}
@@ -259,7 +259,7 @@ footer{font-size:16px}footer a{color:#fff}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:1020px){
 .fab{grid-template-columns:repeat(2,minmax(0,1fr))}
-.abre,.tres,.venn,.desa .w{grid-template-columns:minmax(0,1fr)}.venn>div{max-width:620px}.egs{grid-template-columns:repeat(4,minmax(0,1fr))}.trio>div{grid-template-columns:120px minmax(0,1fr);gap:14px}.trio canvas{height:100px}
+.abre,.tres,.venn,.desa .w{grid-template-columns:minmax(0,1fr)}.venn>div{max-width:620px}.trio>div{grid-template-columns:120px minmax(0,1fr);gap:14px}.trio canvas{height:100px}
 nav{display:none}.menu{display:block;position:relative}
 .menu summary{list-style:none;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;border-radius:8px;background:var(--sand)}
 .menu summary::-webkit-details-marker{display:none}
@@ -272,7 +272,7 @@ header .w{gap:10px}.fluxo h3{font-size:15.5px}.fluxo span{font-size:14px;line-he
 .lab{grid-template-columns:minmax(0,150px) minmax(0,1fr)}.lab ul{grid-column:2}
 }
 @media(max-width:700px){
-body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}header .btn{padding:8px 14px}.brand{font-size:14px}.fo.m{background:linear-gradient(90deg,var(--red) 75%,#bc162640)}.fo.q{background:linear-gradient(270deg,#2f3a4a 85%,#2f3a4a40)}
+.egs{--n:3}body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}header .btn{padding:8px 14px}.brand{font-size:14px}.fo.m{background:linear-gradient(90deg,var(--red) 75%,#bc162640)}.fo.q{background:linear-gradient(270deg,#2f3a4a 85%,#2f3a4a40)}
 .rel,.rd>div>div,.two,.venn,.split,.loc,.note,.jobs,.three,.orgs,.faq,.lab{grid-template-columns:minmax(0,1fr)}
 .lab ul{grid-column:1}
 .hero .w{display:block;min-height:0;padding:0}.hero .t{width:auto;padding:36px 20px 8px}
@@ -528,9 +528,9 @@ const labs=[
  ['LAD2','Análise de Dados e Apoio à Decisão','Desenvolve e aplica métodos guiados por dados para apoiar decisões, inclusive em indústrias inteligentes.',['Inteligência artificial e aprendizado de máquina','Apoio à decisão multicritério e decisão em grupo','Otimização para análise de dados']],
  ['MIO','Modelagem Industrial e Otimização','Faz pesquisa aplicada e extensão em pesquisa operacional, com foco em problemas da indústria e da agroindústria.',['Modelagem de problemas industriais','Otimização e pesquisa operacional','Soluções para diversos setores da economia']]];
 
-const eg=[['Indústria e engenharia',[['bosch','Bosch'],['hyundai','Hyundai'],['maxion','Maxion Wheels'],['trw','TRW'],['siemens','Siemens'],['boeing','Boeing'],['embraer','Embraer'],['benteler','Benteler'],['3m','3M']]],
+const eg=[['Indústria e engenharia',[['bosch','Bosch'],['hyundai','Hyundai'],['maxion','Maxion Wheels'],['siemens','Siemens'],['boeing','Boeing'],['embraer','Embraer'],['benteler','Benteler'],['3m','3M'],['zf','ZF']]],
  ['Tecnologia',[['oracle','Oracle'],['ifood','iFood'],['99','99']]],
- ['Finanças',[['itau','Itaú'],['nubank','Nubank'],['xp','XP']]],
+ ['Finanças',[['itau','Itaú'],['nubank','Nubank'],['xp','XP'],['pagbank','PagBank']]],
  ['Consultoria',[['aem','Alvarez & Marsal'],['accenture','Accenture']]],
  ['Consumo',[['ambev','Ambev'],['boticario','O Boticário'],['unilever','Unilever']]]];
 
