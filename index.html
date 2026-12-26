@@ -245,6 +245,17 @@ footer{font-size:16px}footer a{color:#fff}
 .dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.dg a{background:var(--paper);border-radius:16px;overflow:hidden;text-decoration:none;padding-bottom:18px}
 .dg video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#EFE8DC}.dg b{display:block;font:700 20px/1.2 "Space Grotesk",sans-serif;padding:16px 16px 0}.dg span{display:block;padding:4px 16px 0;font-size:15px;line-height:1.4;color:var(--mut)}.dg a:hover b{color:var(--red)}
 
+.rel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:stretch;margin-top:26px}
+.rq{background:var(--rosa);border-radius:16px;padding:clamp(26px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.rq blockquote{margin:0;font:700 clamp(27px,2.8vw,38px)/1.16 "Space Grotesk",sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.rq p{margin:0;line-height:1.45}.rq b{display:block;color:var(--red)}
+.rel .rows{margin:0}.rel .rows>div:first-child{border-top:0;padding-top:0}.rel .rows>div:last-child{padding-bottom:0}
+.rt{margin-top:10px}.rt .bar{border:0;padding:4px 0}.rt .bar i{height:26px}.rt .bar b{white-space:nowrap}
+.rd{margin-top:28px;border-block:1px solid var(--line)}
+.rd summary{list-style:none;font:600 19px/1.3 "Space Grotesk",sans-serif;padding:19px 44px 19px 0;position:relative}.rd summary::-webkit-details-marker{display:none}
+.rd summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;font-weight:500;color:var(--red)}.rd[open] summary::after{content:"–"}
+.rd>div{display:grid;gap:26px;padding:6px 0 30px}.rd>div>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px clamp(28px,5vw,72px)}.rd p{margin:0}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:1020px){
 .fab{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -262,7 +273,7 @@ header .w{gap:10px}.fluxo h3{font-size:15.5px}.fluxo span{font-size:14px;line-he
 }
 @media(max-width:700px){
 body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}header .btn{padding:8px 14px}.brand{font-size:14px}.fo.m{background:linear-gradient(90deg,var(--red) 75%,#bc162640)}.fo.q{background:linear-gradient(270deg,#2f3a4a 85%,#2f3a4a40)}
-.two,.venn,.split,.loc,.note,.jobs,.three,.orgs,.faq,.lab{grid-template-columns:minmax(0,1fr)}
+.rel,.rd>div>div,.two,.venn,.split,.loc,.note,.jobs,.three,.orgs,.faq,.lab{grid-template-columns:minmax(0,1fr)}
 .lab ul{grid-column:1}
 .hero .w{display:block;min-height:0;padding:0}.hero .t{width:auto;padding:36px 20px 8px}
 #cut{position:static;width:100%;height:350px}
@@ -377,7 +388,21 @@ body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}head
 <div class="egs" id="egs"></div>
 <p class="src">Fonte: levantamento de egressos do Descubra Manufatura. A presença de uma empresa não indica parceria com o curso.</p>
 <h3 style="margin-top:40px">Campos de atuação previstos no PPC 2023</h3>
-<div class="tags"><span>Aeronáutica</span><span>Automobilística</span><span>Eletroeletrônica</span><span>Têxtil</span><span>Cerâmicas</span><span>Polímeros</span><span>Embalagens</span><span>Brinquedos</span></div></div></section>
+<div class="tags"><span>Aeronáutica</span><span>Automobilística</span><span>Eletroeletrônica</span><span>Têxtil</span><span>Cerâmicas</span><span>Polímeros</span><span>Embalagens</span><span>Brinquedos</span></div>
+<h3 class="h" id="relatos">Quem fez, conta</h3>
+<div class="rel"><div class="rq"><blockquote>“Estudei em Limeira e abracei tudo o que a Unicamp me ofereceu.”</blockquote><p><b>Egresso nº 1</b>Hoje, engenharia de dados</p></div>
+<div class="rows"><div><h3>A escolha</h3><p>Estava em dúvida, abriu o catálogo da Unicamp e viu curso por curso. Tinha interesse em produção e em mecânica, e Manufatura foi a 1ª opção.</p></div>
+<div><h3>O trabalho hoje</h3><p>Desenvolve pipelines, o caminho que prepara e leva os dados até quem toma as decisões do negócio.</p></div>
+<div><h3>O que levou do curso</h3><p>Observou um processo de dados, encontrou o gargalo e propôs rodar em paralelo as tarefas que esperavam na fila sem precisar.</p>
+<div class="bars conc rt"><div class="bar"><span>Antes</span><div><i class="g" style="width:100%"></i><b>12 h</b></div></div><div class="bar"><span>Depois</span><div><i style="width:66.7%"></i><b>8 h</b></div></div></div></div></div></div>
+<details class="rd"><summary>Ler o relato completo</summary><div>
+<div><h4>Por que escolheu Manufatura?</h4><p>“Estava em dúvida sobre qual curso seguir. Então abri o catálogo de cursos da Unicamp e vi um por um. Como tinha interesse tanto em produção quanto em mecânica, senti que esse era o curso para mim. Ia misturar os dois mundos e sair com um conhecimento de ponta a ponta, da escolha do material e do processamento até a gestão.”</p></div>
+<div><h4>O que mais marcou no curso?</h4><p>“As matérias de fabricação eram bem interessantes, especialmente usinagem e conformação. Elas me fizeram olhar para produtos do dia a dia, como celular e notebook, e me perguntar qual processo foi utilizado. Mas as que eu mais gostei foram as de gestão, como Noções de Administração e Gestão e Sistemas Produtivos.”</p></div>
+<div><h4>Como foi o começo e o que faz hoje?</h4><p>“Fiz estágio em dados e hoje trabalho com engenharia de dados. Desenvolvo pipelines para que o negócio consiga utilizar os dados e tomar decisões.”</p></div>
+<div><h4>O que aprendeu no curso e usa de verdade?</h4><p>“Gestão de projetos, com o gráfico de Gantt. Estatística, para identificar anomalias: uso box plot e IQR para entender se um dado está dentro ou fora do padrão. E sistemas produtivos: observando um processo de dados, encontrei o gargalo. Tudo rodava em sequência, mas muitas tarefas não dependiam umas das outras. Propus separar e rodar em paralelo, e o tempo caiu de 12 para 8 horas.”</p></div>
+<div><h4>Como aproveitou a graduação?</h4><p>“Aproveitei ao máximo o que a faculdade me proporcionava. Participei da monitoria da UPA (Unicamp de Portas Abertas), fiz matérias no campus de Campinas, entrei em organizações estudantis e disputei competições universitárias.”</p></div>
+</div></details>
+<p class="src">Relato real, com falas editadas para leitura e identidade preservada a pedido. É um dos caminhos possíveis: também há formados na indústria, em consultoria e em consumo.</p></div></section>
 
 <section class="alt" id="unicamp"><div class="w two" style="align-items:center"><div>
 <img class="inst" src="img/unicamp.webp" alt="Unicamp"><h2>Uma das três melhores universidades da América Latina</h2>
