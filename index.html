@@ -115,7 +115,7 @@ header .btn i{font-style:normal}header .btn u{display:none;text-decoration:none}
 .vd button::before,.vd .cap::before{content:"";width:58px;height:58px;margin-bottom:14px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19v26l22-13z' fill='%23fff'/%3E%3C/svg%3E")}
 .vd button:hover::before,.vd:hover .cap::before{background-color:var(--hot)}
 .vd small{font:500 14px Inter,sans-serif;margin-top:5px}.vd.on button{display:none}
-.vcurso{text-align:center}.vcurso p{margin-left:auto;margin-right:auto}.vcurso .vd{display:block;position:relative;width:min(320px,100%);margin:28px auto 0}
+#videos{text-align:center}#videos h2,#videos .lead{margin-left:auto;margin-right:auto}#videos .vids{justify-content:center;gap:28px;margin:36px 0 32px}#videos .vd{flex:none;display:block;position:relative;width:min(270px,100%)}
 .four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;margin-top:20px}
 .four>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center}
 .four canvas{width:96px;height:88px}.four p{margin-top:3px;color:var(--mut);font-size:15.5px;line-height:1.45}
@@ -271,6 +271,7 @@ header .w{gap:10px}.fluxo h3{font-size:15.5px}.fluxo span{font-size:14px;line-he
 .orgs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .lab{grid-template-columns:minmax(0,150px) minmax(0,1fr)}.lab ul{grid-column:2}
 }
+@media(max-width:700px){#videos .vids:has(.vd+.vd){flex-wrap:nowrap;justify-content:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 30px;scroll-padding:20px}#videos .vids:has(.vd+.vd) .vd{width:240px;scroll-snap-align:start}}
 @media(max-width:700px){
 .egs{--n:3}body{font-size:16px}header .btn i{display:none}header .btn u{display:inline}header .btn{padding:8px 14px}.brand{font-size:14px}.fo.m{background:linear-gradient(90deg,var(--red) 75%,#bc162640)}.fo.q{background:linear-gradient(270deg,#2f3a4a 85%,#2f3a4a40)}
 .rel,.rd>div>div,.two,.venn,.split,.loc,.note,.jobs,.three,.orgs,.faq,.lab{grid-template-columns:minmax(0,1fr)}
@@ -300,9 +301,9 @@ header .w{gap:10px}.fluxo h3{font-size:15.5px}.fluxo span{font-size:14px;line-he
 <body>
 <header><div class="w">
 <a class="brand" href="#inicio"><img src="img/icon-light-hi.png" alt="" width="39" height="42"><span>DESCUBRA<b>MANUFATURA</b></span></a>
-<nav aria-label="Seções"><a href="#o-que-e">O curso</a><a href="#comparar">Comparar</a><a href="#grade">Grade</a><a href="#laboratorios">Laboratórios</a><a href="#carreira">Carreira</a><a href="#egressos">Egressos</a><a href="#campus">Campus</a><a href="#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></nav>
+<nav aria-label="Seções"><a href="#o-que-e">O curso</a><a href="#videos">Vídeos</a><a href="#comparar">Comparar</a><a href="#grade">Grade</a><a href="#laboratorios">Laboratórios</a><a href="#carreira">Carreira</a><a href="#egressos">Egressos</a><a href="#campus">Campus</a><a href="#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></nav>
 <a class="btn" href="#como-entrar" aria-label="Como ingressar"><i>Como ingressar</i><u>Ingressar</u></a>
-<details class="menu"><summary>Menu</summary><div><a href="#o-que-e">O curso</a><a href="#comparar">Comparar engenharias</a><a href="#grade">Grade</a><a href="#laboratorios">Laboratórios</a><a href="#carreira">Carreira</a><a href="#egressos">Egressos</a><a href="#campus">Campus</a><a href="#oportunidades">IC e intercâmbio</a><a href="#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></div></details>
+<details class="menu"><summary>Menu</summary><div><a href="#o-que-e">O curso</a><a href="#videos">Vídeos</a><a href="#comparar">Comparar engenharias</a><a href="#grade">Grade</a><a href="#laboratorios">Laboratórios</a><a href="#carreira">Carreira</a><a href="#egressos">Egressos</a><a href="#campus">Campus</a><a href="#oportunidades">IC e intercâmbio</a><a href="#faq">Dúvidas</a><a href="desafios-de-manufatura.html">Desafios</a></div></details>
 </div></header>
 <main>
 <section class="hero r" id="inicio">
@@ -324,9 +325,11 @@ header .w{gap:10px}.fluxo h3{font-size:15.5px}.fluxo span{font-size:14px;line-he
 </div>
 <h3 class="h">Na prática, da <span style="white-space:nowrap">matéria-prima</span> ao produto pronto</h3><p>Acompanhe a mesma peça, etapa por etapa. Clique em uma delas para ver de perto.</p>
 <div class="make"><ol class="fluxo"><li><button type="button"><i>1</i><h3>Projetar e simular antes de fabricar</h3><span>Desenha a peça em 3D (CAD), testa por simulação e prepara o programa da máquina (CAM).</span></button></li><li><button type="button"><i>2</i><h3>Escolher o material certo</h3><span>Metal, polímero ou cerâmica? Cada um muda resistência, peso, custo e durabilidade.</span></button></li><li><button type="button"><i>3</i><h3>Definir como fabricar</h3><span>A mesma peça pode ser usinada, conformada ou injetada, e cada caminho muda custo e qualidade.</span></button></li><li><button type="button"><i>4</i><h3>Planejar as máquinas</h3><span>Escolhe equipamentos e automatiza etapas para produzir com precisão e em escala.</span></button></li><li><button type="button"><i>5</i><h3>Garantir qualidade com custo viável</h3><span>Entregar a peça com as propriedades do projeto, no prazo e por um preço que faça sentido.</span></button></li></ol><div class="stage"><canvas id="stage" role="img" aria-label="Desenho animado da etapa selecionada"></canvas></div></div>
-<div class="vcurso" id="video"><h3 class="h">O curso em 51 segundos</h3><p>O que é Engenharia de Manufatura, no vídeo do nosso Instagram.</p>
-<a class="vd" href="https://www.instagram.com/p/DhgX3aUtjum/" target="_blank" rel="noopener"><img src="video/o-que-e.webp" alt="Capa do vídeo: O que é Engenharia de Manufatura?" width="720" height="1280" loading="lazy"><span class="cap"><span>Assistir no Instagram</span><small>51 segundos, com narração</small></span></a></div>
 </div></section>
+
+<section id="videos"><div class="w"><h2>O curso em vídeo</h2><p class="lead">Vídeos curtos sobre o curso e a profissão, direto do nosso Instagram.</p>
+<div class="vids" id="vids"></div>
+<a class="btn" href="https://www.instagram.com/descubramanufatura/" target="_blank" rel="noopener">Seguir @descubramanufatura</a></div></section>
 
 <div class="w"><figure class="faixa"><img src="img/fotos/faiscas.webp" alt="Faíscas saindo de uma peça metálica sendo cortada"><figcaption>Foto: Clayton Cardinalli / Unsplash</figcaption></figure></div>
 <section id="comparar"><div class="w">
@@ -506,6 +509,9 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Conteúdo da página principal. c = disciplina em comum com Produção.
 const C='c';
+// vídeos já publicados no Instagram, o mais novo primeiro: [link do post, capa em site/video/ (.webp, 720x1280), título, duração]
+const videos=[
+ ['https://www.instagram.com/p/DhgX3aUtjum/','o-que-e','O que é Engenharia de Manufatura?','51 segundos']];
 const sems=[
  ['p1',26,[['Desenho Técnico Assistido por Computador',C],['Cálculo I',C],['Introdução à Engenharia',C],['Geometria Analítica e Álgebra Linear',C],['Química Geral',C],['Natureza e Tecnologia na Sociedade Contemporânea',C]]],
  ['p1',28,[['Física Geral I',C],['Física Experimental I',C],['Cálculo II',C],['Algoritmos e Programação de Computadores',C],['Mecânica Geral',C],['Introdução à Ciência dos Dados e à Informação',C]],4],
@@ -583,6 +589,7 @@ $('egs').innerHTML=eg.flatMap(([s,l])=>l.map(([f,n])=>`<div><img src="img/empres
 $('vagas').innerHTML=vagas.map(([e,c,l])=>`<div class="job"><span>${vlogo[e]?`<img src="img/empresas/${vlogo[e]}.webp" alt="" loading="lazy">`:esc(e[0])}</span><div><h3>${esc(e)}</h3><p>${esc(c)} · ${esc(l)}</p></div></div>`).join('');
 $('cargos').innerHTML=cargos.map(([n,d,g])=>`<div><h3>${esc(n)}</h3><p>${esc(d)}</p><p class="gr"><b>Na grade:</b> ${esc(g)}</p></div>`).join('');
 $('orgs').innerHTML=orgs.map(([f,n,k,d,q])=>`<div class="org"><img src="img/orgs/${f}.webp" alt="" loading="lazy"><div><small>${esc(k)}</small><h3>${esc(n)}</h3><p>${esc(d)}</p><p class="q"><b>Para quem quer</b> ${esc(q)}</p></div></div>`).join('');
+$('vids').innerHTML=videos.map(([u,f,t,d])=>`<a class="vd" href="${u}" target="_blank" rel="noopener"><img src="video/${f}.webp" alt="${esc(t)}" width="720" height="1280" loading="lazy"><span class="cap"><span>Assistir no Instagram</span><small>${esc(d)}, com narração</small></span></a>`).join('');
 $('cal').innerHTML=cal.map(([m,t],i)=>`<div><b>${esc(m)}</b><span>${esc(t)}</span>${i>3?'<em>Ano seguinte</em>':''}</div>`).join('');
 $('seats').innerHTML=Array.from({length:60},(_,i)=>`<i class="${i<36?'v':i<45?'c':i<51?'e':''}"></i>`).join('');
 $('faqs').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
